@@ -5,25 +5,25 @@
     "benchmark": "SPY"
   },
   "start": "2026-06-30",
-  "end": "2026-12-03",
-  "trading_days": 110,
-  "days_invested": 109,
-  "trades": 618,
+  "end": "2026-12-04",
+  "trading_days": 111,
+  "days_invested": 110,
+  "trades": 644,
   "distinct_names": 115,
-  "skipped_entries": 22,
-  "strategy_return_%": NaN,
-  "benchmark_return_%": 0.0,
-  "alpha_%": NaN,
-  "max_drawdown_%": -30.78,
+  "skipped_entries": 1,
+  "strategy_return_%": -4.91,
+  "benchmark_return_%": -1.5,
+  "alpha_%": -3.41,
+  "max_drawdown_%": -34.73,
   "benchmark_max_drawdown_%": -11.46,
-  "trade_win_rate": 0.447,
-  "avg_trade_%": NaN,
+  "trade_win_rate": 0.449,
+  "avg_trade_%": -1.79,
   "best_trade": {
     "ticker": "SNDK",
-    "entry_date": "2026-08-03",
-    "exit_date": "2026-08-17",
-    "return_%": 38.33,
-    "score": 77.0
+    "entry_date": "2026-11-25",
+    "exit_date": "2026-12-04",
+    "return_%": 38.79,
+    "score": 76.0
   },
   "worst_trade": {
     "ticker": "SNDK",
@@ -581,123 +581,129 @@
     },
     {
       "date": "2026-11-06",
-      "strategy": 0.92399,
+      "strategy": 0.92398,
       "benchmark": 0.99476,
       "positions": 70
     },
     {
       "date": "2026-11-09",
-      "strategy": 1.00372,
+      "strategy": 1.00368,
       "benchmark": 1.0183,
       "positions": 70
     },
     {
       "date": "2026-11-10",
-      "strategy": 0.99607,
+      "strategy": 0.99504,
       "benchmark": 1.01455,
-      "positions": 67
+      "positions": 70
     },
     {
       "date": "2026-11-11",
-      "strategy": 1.07056,
+      "strategy": 1.07298,
       "benchmark": 1.02793,
-      "positions": 66
+      "positions": 70
     },
     {
       "date": "2026-11-12",
-      "strategy": 1.0517,
+      "strategy": 1.0525,
       "benchmark": 1.02429,
-      "positions": 61
+      "positions": 65
     },
     {
       "date": "2026-11-13",
-      "strategy": 1.01423,
+      "strategy": 1.01333,
       "benchmark": 1.02057,
-      "positions": 60
+      "positions": 65
     },
     {
       "date": "2026-11-16",
-      "strategy": 0.95551,
+      "strategy": 0.952,
       "benchmark": 1.00106,
-      "positions": 59
+      "positions": 65
     },
     {
       "date": "2026-11-17",
-      "strategy": 0.95244,
+      "strategy": 0.9474,
       "benchmark": 0.9909,
-      "positions": 56
+      "positions": 65
     },
     {
       "date": "2026-11-18",
-      "strategy": 0.94945,
+      "strategy": 0.94104,
       "benchmark": 0.98787,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-19",
-      "strategy": 0.92685,
+      "strategy": 0.91816,
       "benchmark": 0.96849,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-20",
-      "strategy": NaN,
+      "strategy": 0.83368,
       "benchmark": 0.93323,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-23",
-      "strategy": NaN,
+      "strategy": 0.92724,
       "benchmark": 0.97717,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-24",
-      "strategy": NaN,
+      "strategy": 0.88306,
       "benchmark": 0.97242,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-25",
-      "strategy": NaN,
+      "strategy": 0.86253,
       "benchmark": 0.96961,
-      "positions": 55
+      "positions": 65
     },
     {
       "date": "2026-11-27",
-      "strategy": NaN,
+      "strategy": 0.90065,
       "benchmark": 0.98533,
-      "positions": 59
+      "positions": 70
     },
     {
       "date": "2026-11-30",
-      "strategy": NaN,
+      "strategy": 0.91859,
       "benchmark": 0.99155,
-      "positions": 63
+      "positions": 75
     },
     {
       "date": "2026-12-01",
-      "strategy": NaN,
+      "strategy": 0.94556,
       "benchmark": 0.99985,
-      "positions": 71
+      "positions": 85
     },
     {
       "date": "2026-12-02",
-      "strategy": NaN,
+      "strategy": 0.93649,
       "benchmark": 0.99959,
-      "positions": 59
+      "positions": 70
     },
     {
       "date": "2026-12-03",
-      "strategy": NaN,
+      "strategy": 0.96246,
       "benchmark": 1.00002,
-      "positions": 59
+      "positions": 70
+    },
+    {
+      "date": "2026-12-04",
+      "strategy": 0.95093,
+      "benchmark": 0.985,
+      "positions": 70
     }
   ],
   "sweep": {
     "split_date": "2026-09-29",
     "train_days": 65,
-    "test_days": 65,
+    "test_days": 66,
     "grid": [
       {
         "top_n": 5,
@@ -763,18 +769,18 @@
     "out_of_sample": {
       "top_n": 5,
       "hold_days": 20,
-      "alpha_%": NaN,
-      "strategy_return_%": NaN,
-      "benchmark_return_%": -3.45,
-      "trades": 293
+      "alpha_%": -11.86,
+      "strategy_return_%": -16.76,
+      "benchmark_return_%": -4.9,
+      "trades": 320
     },
     "shipped_defaults_out_of_sample": {
       "top_n": 5,
       "hold_days": 10,
-      "alpha_%": NaN,
-      "trades": 294
+      "alpha_%": -19.15,
+      "trades": 320
     },
     "held_up": false
   },
-  "generated": "2026-12-04T09:35:43+00:00"
+  "generated": "2026-12-05T21:46:13+00:00"
 }
