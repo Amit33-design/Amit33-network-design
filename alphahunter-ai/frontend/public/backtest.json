@@ -701,86 +701,86 @@
     }
   ],
   "sweep": {
-    "split_date": "2026-09-29",
-    "train_days": 65,
+    "split_date": "2026-09-30",
+    "train_days": 66,
     "test_days": 66,
     "grid": [
       {
+        "top_n": 3,
+        "hold_days": 20,
+        "alpha_%": 18.14,
+        "trades": 197
+      },
+      {
         "top_n": 5,
         "hold_days": 20,
-        "alpha_%": 19.15,
-        "trades": 324
+        "alpha_%": 16.33,
+        "trades": 329
       },
       {
         "top_n": 3,
         "hold_days": 5,
-        "alpha_%": 18.27,
-        "trades": 194
-      },
-      {
-        "top_n": 3,
-        "hold_days": 20,
-        "alpha_%": 18.26,
-        "trades": 194
+        "alpha_%": 15.76,
+        "trades": 197
       },
       {
         "top_n": 5,
         "hold_days": 10,
-        "alpha_%": 16.16,
-        "trades": 324
+        "alpha_%": 15.54,
+        "trades": 329
       },
       {
         "top_n": 3,
         "hold_days": 10,
-        "alpha_%": 15.74,
-        "trades": 194
+        "alpha_%": 13.59,
+        "trades": 197
       },
       {
         "top_n": 5,
         "hold_days": 5,
-        "alpha_%": 12.52,
-        "trades": 324
-      },
-      {
-        "top_n": 10,
-        "hold_days": 20,
-        "alpha_%": 11.86,
-        "trades": 512
+        "alpha_%": 11.2,
+        "trades": 329
       },
       {
         "top_n": 10,
         "hold_days": 10,
-        "alpha_%": 9.51,
-        "trades": 512
+        "alpha_%": 9.53,
+        "trades": 520
+      },
+      {
+        "top_n": 10,
+        "hold_days": 20,
+        "alpha_%": 9.05,
+        "trades": 520
       },
       {
         "top_n": 10,
         "hold_days": 5,
-        "alpha_%": 1.71,
-        "trades": 512
+        "alpha_%": 1.09,
+        "trades": 520
       }
     ],
     "best_in_sample": {
-      "top_n": 5,
+      "top_n": 3,
       "hold_days": 20,
-      "alpha_%": 19.15,
-      "trades": 324
+      "alpha_%": 18.14,
+      "trades": 197
     },
     "out_of_sample": {
-      "top_n": 5,
+      "top_n": 3,
       "hold_days": 20,
-      "alpha_%": -11.86,
-      "strategy_return_%": -16.76,
-      "benchmark_return_%": -4.9,
-      "trades": 320
+      "alpha_%": -13.93,
+      "strategy_return_%": -18.66,
+      "benchmark_return_%": -4.73,
+      "trades": 189
     },
     "shipped_defaults_out_of_sample": {
       "top_n": 5,
       "hold_days": 10,
-      "alpha_%": -19.15,
-      "trades": 320
+      "alpha_%": -18.35,
+      "trades": 315
     },
     "held_up": false
   },
-  "generated": "2026-12-05T21:46:13+00:00"
+  "generated": "2026-12-06T21:57:28+00:00"
 }
