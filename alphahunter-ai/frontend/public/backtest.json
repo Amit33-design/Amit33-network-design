@@ -5,25 +5,25 @@
     "benchmark": "SPY"
   },
   "start": "2026-06-30",
-  "end": "2026-12-04",
-  "trading_days": 111,
-  "days_invested": 110,
-  "trades": 644,
+  "end": "2026-12-07",
+  "trading_days": 112,
+  "days_invested": 111,
+  "trades": 649,
   "distinct_names": 115,
   "skipped_entries": 1,
-  "strategy_return_%": -4.91,
-  "benchmark_return_%": -1.5,
-  "alpha_%": -3.41,
+  "strategy_return_%": -9.69,
+  "benchmark_return_%": -2.44,
+  "alpha_%": -7.25,
   "max_drawdown_%": -34.73,
   "benchmark_max_drawdown_%": -11.46,
-  "trade_win_rate": 0.449,
-  "avg_trade_%": -1.79,
+  "trade_win_rate": 0.411,
+  "avg_trade_%": -2.37,
   "best_trade": {
     "ticker": "SNDK",
-    "entry_date": "2026-11-25",
-    "exit_date": "2026-12-04",
-    "return_%": 38.79,
-    "score": 76.0
+    "entry_date": "2026-08-03",
+    "exit_date": "2026-08-17",
+    "return_%": 38.33,
+    "score": 77.0
   },
   "worst_trade": {
     "ticker": "SNDK",
@@ -695,15 +695,21 @@
     },
     {
       "date": "2026-12-04",
-      "strategy": 0.95093,
+      "strategy": 0.9526,
       "benchmark": 0.985,
+      "positions": 70
+    },
+    {
+      "date": "2026-12-07",
+      "strategy": 0.90307,
+      "benchmark": 0.97562,
       "positions": 70
     }
   ],
   "sweep": {
     "split_date": "2026-09-30",
     "train_days": 66,
-    "test_days": 66,
+    "test_days": 67,
     "grid": [
       {
         "top_n": 3,
@@ -769,18 +775,18 @@
     "out_of_sample": {
       "top_n": 3,
       "hold_days": 20,
-      "alpha_%": -13.93,
-      "strategy_return_%": -18.66,
-      "benchmark_return_%": -4.73,
-      "trades": 189
+      "alpha_%": -18.1,
+      "strategy_return_%": -23.74,
+      "benchmark_return_%": -5.63,
+      "trades": 192
     },
     "shipped_defaults_out_of_sample": {
       "top_n": 5,
       "hold_days": 10,
-      "alpha_%": -18.35,
-      "trades": 315
+      "alpha_%": -21.31,
+      "trades": 320
     },
     "held_up": false
   },
-  "generated": "2026-12-06T21:57:28+00:00"
+  "generated": "2026-12-08T03:29:59+00:00"
 }
