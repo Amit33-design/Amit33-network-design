@@ -1,46 +1,51 @@
 {
-  "generated_at": "2026-12-06T16:09:36.644307-05:00",
-  "date": "2026-12-06",
-  "as_of": "2026-12-06 16:09 EST",
+  "generated_at": "2026-12-07T21:51:06.539498-05:00",
+  "date": "2026-12-07",
+  "as_of": "2026-12-07 21:51 EST",
   "count": 44,
   "missing": [],
   "market_regime": {
     "regime": "risk-off",
-    "score": 20.2,
+    "score": 19.3,
     "position_scale": 0.5,
     "factors": [
       "index BELOW its 200-day \u2014 the tape is not on your side",
       "50-day above 200-day",
-      "mixed participation (45% above the 200-day)",
+      "mixed participation (43% above the 200-day)",
       "elevated volatility (28%)",
-      "offensive sectors lagging defensives by 17.9pp"
+      "offensive sectors lagging defensives by 18.6pp"
     ],
     "detail": {
-      "index_last": 728.08,
+      "index_last": 721.14,
       "above_200": false,
       "golden_cross": true,
-      "index_1m_%": -0.67,
-      "breadth": 0.45,
-      "realized_vol_%": 27.8,
-      "offense_minus_defense_pp": -17.9
+      "index_1m_%": -1.92,
+      "breadth": 0.43,
+      "realized_vol_%": 27.9,
+      "offense_minus_defense_pp": -18.6
     }
   },
   "concentration": {
     "top_picks": {
       "count": 8,
-      "effective_bets": 2.91,
+      "effective_bets": 4.0,
       "top_sector": "Technology",
-      "top_sector_share": 0.5,
+      "top_sector_share": 0.375,
       "by_sector": [
         {
           "sector": "Technology",
-          "count": 4,
-          "share": 0.5
+          "count": 3,
+          "share": 0.375
         },
         {
           "sector": "Energy",
           "count": 2,
           "share": 0.25
+        },
+        {
+          "sector": "Communication Services",
+          "count": 1,
+          "share": 0.125
         },
         {
           "sector": "Healthcare",
@@ -53,8 +58,8 @@
           "share": 0.125
         }
       ],
-      "concentrated": true,
-      "note": "8 picks, but 4 of them are Technology (50%) \u2014 about 2.91 independent bets. If Technology sells off, most of this list goes together."
+      "concentrated": false,
+      "note": "8 picks spread across 5 sectors \u2014 about 4 independent bets."
     },
     "whole_board": {
       "count": 44,
@@ -112,18 +117,18 @@
       {
         "ticker": "PLTR",
         "company": "Palantir Technologies Inc.",
-        "price": 177.92,
-        "day_%": -2.1180645942796628,
-        "score": 75.9,
+        "price": 177.56,
+        "day_%": -0.20233847462707433,
+        "score": 75.2,
         "action": "Buy",
         "quality_grade": "A",
-        "rsi": 53.9,
+        "rsi": 53.6,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 25.4,
+        "analyst_upside_%": 25.6,
         "rel_strength": {
-          "vs_spy": 12.5,
-          "vs_sector": 21.3,
+          "vs_spy": 11.8,
+          "vs_sector": 22.4,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -131,8 +136,8 @@
           "technical": 73.0,
           "fundamental": 100.0,
           "options": 50.0,
-          "momentum": 78.0,
-          "sentiment": 65.9
+          "momentum": 62.0,
+          "sentiment": 66.1
         },
         "sentiment_detail": {
           "coverage": 0.81,
@@ -145,10 +150,10 @@
               ]
             },
             "targets": {
-              "score": 63.4,
+              "score": 64.1,
               "confidence": 0.45,
               "why": [
-                "+25% to the $223.06 mean target"
+                "+26% to the $223.06 mean target"
               ]
             },
             "revisions": {
@@ -173,11 +178,11 @@
               ]
             },
             "news": {
-              "score": 0.0,
-              "confidence": 0.17,
+              "score": 12.5,
+              "confidence": 0.08,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 1 negative words)",
-                "e.g. \"AEVEX Heads These 3 Top Growth Stocks To Watch\""
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
+                "e.g. \"Global arms industry revenues reach record high, with military AI comp\""
               ]
             }
           }
@@ -187,25 +192,25 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 177.9199981689453,
-          "display_date": "2026-12-04"
+          "display_close": 177.55999755859375,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.694,
+          "position_in_range": 0.691,
           "range_low": 107.27,
           "range_high": 209.05,
-          "net_move_%": 4.9,
+          "net_move_%": 4.0,
           "range_width_%": 94.9,
-          "trend_r2": 0.046,
+          "trend_r2": 0.051,
           "midline_crossings": 12,
           "action": "wait",
           "entry_target": 142.89,
-          "upside_to_range_high_%": 17.5,
+          "upside_to_range_high_%": 17.7,
           "typical_wait_sessions": 21,
           "reason": "Sideways for the window and already 69% of the way up its $107.27-$209.05 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $142.89. It has revisited that area roughly every 21 sessions.",
           "factors": [
-            "+5% over the window against a 95%-wide range",
+            "+4% over the window against a 95%-wide range",
             "trend line explains 5% of the move",
             "crossed the midline 12 times",
             "sitting 69% of the way up the range"
@@ -213,7 +218,6 @@
         },
         "domain": "AI",
         "spark": [
-          196.75,
           198.84,
           198.73,
           196.81,
@@ -242,24 +246,25 @@
           180.55,
           183.84,
           181.77,
-          177.92
+          177.92,
+          177.56
         ]
       },
       {
         "ticker": "NVDA",
         "company": "NVIDIA Corporation",
-        "price": 138.81,
-        "day_%": -7.810326886882894,
-        "score": 66.3,
+        "price": 130.87,
+        "day_%": -5.720050847241502,
+        "score": 66.4,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 34.6,
+        "rsi": 31.9,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 72.3,
+        "analyst_upside_%": 80.8,
         "rel_strength": {
-          "vs_spy": -31.1,
-          "vs_sector": -22.3,
+          "vs_spy": -34.3,
+          "vs_sector": -23.7,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -268,13 +273,13 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 55.0
+          "sentiment": 55.5
         },
         "sentiment_detail": {
           "coverage": 0.76,
           "sources": {
             "consensus": {
-              "score": 66.7,
+              "score": 66.4,
               "confidence": 1.0,
               "why": [
                 "strong buy consensus (1.67) from 58 analysts"
@@ -284,15 +289,15 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+72% to the $239.11 mean target",
+                "+81% to the $236.59 mean target",
                 "but targets range $130\u2013$369 \u2014 little agreement"
               ]
             },
             "revisions": {
-              "score": -38.4,
+              "score": -35.0,
               "confidence": 1.0,
               "why": [
-                "ratings cut: 1.90 \u2192 2.10 over the last quarter"
+                "ratings cut: 1.90 \u2192 2.08 over the last quarter"
               ]
             },
             "insiders": {
@@ -314,7 +319,7 @@
               "confidence": 0.08,
               "why": [
                 "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the\""
+                "e.g. \"Nvidia's 'secret agreement,' shareholder lawsuit send stock lower\""
               ]
             }
           }
@@ -324,33 +329,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 138.80999755859375,
-          "display_date": "2026-12-04"
+          "display_close": 130.8699951171875,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.119,
+          "position_in_range": 0.049,
           "range_low": 125.33,
           "range_high": 238.86,
-          "net_move_%": 14.0,
+          "net_move_%": 11.6,
           "range_width_%": 90.6,
-          "trend_r2": 0.059,
-          "midline_crossings": 21,
+          "trend_r2": 0.043,
+          "midline_crossings": 20,
           "action": "buy_zone",
           "entry_target": 165.06,
-          "upside_to_range_high_%": 72.1,
+          "upside_to_range_high_%": 82.5,
           "typical_wait_sessions": 159,
-          "reason": "Sideways for the window and trading in the bottom 12% of its $125.33-$238.86 range. This is where a range-bound name is worth buying \u2014 about 72% back to the top of the range.",
+          "reason": "Sideways for the window and trading in the bottom 5% of its $125.33-$238.86 range. This is where a range-bound name is worth buying \u2014 about 82% back to the top of the range.",
           "factors": [
-            "+14% over the window against a 91%-wide range",
-            "trend line explains 6% of the move",
-            "crossed the midline 21 times",
-            "sitting 12% of the way up the range"
+            "+12% over the window against a 91%-wide range",
+            "trend line explains 4% of the move",
+            "crossed the midline 20 times",
+            "sitting 5% of the way up the range"
           ]
         },
         "domain": "AI",
         "spark": [
-          210.62,
           215.66,
           217.59,
           215.04,
@@ -379,290 +383,37 @@
           156.42,
           151.72,
           150.57,
-          138.81
-        ]
-      },
-      {
-        "ticker": "ARM",
-        "company": "Arm Holdings plc",
-        "price": 161.39,
-        "day_%": -10.15420864964265,
-        "score": 57.5,
-        "action": "Hold",
-        "quality_grade": "A",
-        "rsi": 40.1,
-        "above_ema200": false,
-        "cycle": "bear",
-        "analyst_upside_%": 65.7,
-        "rel_strength": {
-          "vs_spy": -31.3,
-          "vs_sector": -22.5,
-          "sector": "Technology",
-          "sector_etf": "XLK"
-        },
-        "subscores": {
-          "technical": 47.0,
-          "fundamental": 84.0,
-          "options": 50.0,
-          "momentum": 54.0,
-          "sentiment": 49.6
-        },
-        "sentiment_detail": {
-          "coverage": 0.5,
-          "sources": {
-            "consensus": {
-              "score": 0.0,
-              "confidence": 0.0,
-              "why": [
-                "no analyst consensus published"
-              ]
-            },
-            "targets": {
-              "score": 100.0,
-              "confidence": 0.2,
-              "why": [
-                "+66% to the $267.42 mean target",
-                "but targets range $125\u2013$500 \u2014 little agreement"
-              ]
-            },
-            "revisions": {
-              "score": 4.7,
-              "confidence": 1.0,
-              "why": [
-                "ratings upgraded: 2.21 \u2192 2.19 over the last quarter"
-              ]
-            },
-            "insiders": {
-              "score": -33.0,
-              "confidence": 1.0,
-              "why": [
-                "insiders net sellers (339,877 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 21 open-market transactions"
-              ]
-            },
-            "short_interest": {
-              "score": -11.8,
-              "confidence": 0.8,
-              "why": [
-                "11.5% of float short"
-              ]
-            },
-            "news": {
-              "score": -25.0,
-              "confidence": 0.17,
-              "why": [
-                "10 recent headlines lean negative (0 positive / 2 negative words)",
-                "e.g. \"Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss\""
-              ]
-            }
-          }
-        },
-        "quality": {
-          "data_quality": "ok",
-          "bars": 260,
-          "dropped": 0,
-          "flags": [],
-          "display_close": 161.38999938964844,
-          "display_date": "2026-12-04"
-        },
-        "entry_timing": null,
-        "domain": "AI",
-        "spark": [
-          210.33,
-          223.35,
-          226.6,
-          235.9,
-          228.77,
-          205.97,
-          196.79,
-          202.49,
-          191.8,
-          166.72,
-          174.62,
-          186.3,
-          181.49,
-          203.36,
-          199.78,
-          190.53,
-          175.05,
-          183.39,
-          182.76,
-          177.17,
-          152.2,
-          176.67,
-          161.56,
-          161.51,
-          171.55,
-          171.32,
-          179.48,
-          173.82,
-          179.63,
-          161.39
-        ]
-      },
-      {
-        "ticker": "SMCI",
-        "company": "Super Micro Computer, Inc.",
-        "price": 24.53,
-        "day_%": -5.3991500272016015,
-        "score": 57.0,
-        "action": "Hold",
-        "quality_grade": "A",
-        "rsi": 41.6,
-        "above_ema200": false,
-        "cycle": "bull",
-        "analyst_upside_%": 77.7,
-        "rel_strength": {
-          "vs_spy": -29.1,
-          "vs_sector": -20.3,
-          "sector": "Technology",
-          "sector_etf": "XLK"
-        },
-        "subscores": {
-          "technical": 53.0,
-          "fundamental": 80.0,
-          "options": 50.0,
-          "momentum": 38.0,
-          "sentiment": 46.4
-        },
-        "sentiment_detail": {
-          "coverage": 0.78,
-          "sources": {
-            "consensus": {
-              "score": 2.8,
-              "confidence": 1.0,
-              "why": [
-                "hold consensus (2.94) from 15 analysts"
-              ]
-            },
-            "targets": {
-              "score": 100.0,
-              "confidence": 0.2,
-              "why": [
-                "+78% to the $43.60 mean target",
-                "but targets range $18\u2013$65 \u2014 little agreement"
-              ]
-            },
-            "revisions": {
-              "score": -9.4,
-              "confidence": 1.0,
-              "why": [
-                "ratings cut: 2.84 \u2192 2.89 over the last quarter"
-              ]
-            },
-            "insiders": {
-              "score": -33.0,
-              "confidence": 1.0,
-              "why": [
-                "insiders net sellers (2,274,700 sold vs 1,715 bought) \u2014 weak evidence, selling has many innocent reasons across 20 open-market transactions"
-              ]
-            },
-            "short_interest": {
-              "score": -33.8,
-              "confidence": 0.8,
-              "why": [
-                "14.1% of float short"
-              ]
-            },
-            "news": {
-              "score": -37.5,
-              "confidence": 0.42,
-              "why": [
-                "10 recent headlines lean negative (1 positive / 4 negative words)",
-                "e.g. \"Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d \""
-              ]
-            }
-          }
-        },
-        "quality": {
-          "data_quality": "ok",
-          "bars": 260,
-          "dropped": 0,
-          "flags": [],
-          "display_close": 24.530000686645508,
-          "display_date": "2026-12-04"
-        },
-        "entry_timing": {
-          "regime": "lateral",
-          "position_in_range": 0.135,
-          "range_low": 20.53,
-          "range_high": 50.17,
-          "net_move_%": 4.1,
-          "range_width_%": 144.4,
-          "trend_r2": 0.02,
-          "midline_crossings": 16,
-          "action": "range_low",
-          "entry_target": 30.9,
-          "upside_to_range_high_%": 104.5,
-          "typical_wait_sessions": 9,
-          "reason": "Near the bottom of its sideways range, but the verdict is Hold \u2014 a low price alone is not a reason to buy.",
-          "factors": [
-            "+4% over the window against a 144%-wide range",
-            "trend line explains 2% of the move",
-            "crossed the midline 16 times",
-            "sitting 13% of the way up the range"
-          ]
-        },
-        "domain": "AI",
-        "spark": [
-          32.94,
-          32.69,
-          35.09,
-          35.81,
-          34.43,
-          32.95,
-          30.44,
-          31.39,
-          29.6,
-          27.08,
-          28.76,
-          28.6,
-          27.79,
-          30.43,
-          26.99,
-          26.87,
-          25.03,
-          24.14,
-          24.37,
-          23.84,
-          21.65,
-          24.53,
-          22.62,
-          23.31,
-          23.76,
-          23.78,
-          25.63,
-          25.58,
-          25.93,
-          24.53
+          138.81,
+          130.87
         ]
       },
       {
         "ticker": "AI",
         "company": "C3.ai, Inc.",
-        "price": 6.73,
-        "day_%": -6.397775166705652,
-        "score": 54.6,
+        "price": 6.1,
+        "day_%": -9.36107151048195,
+        "score": 57.7,
         "action": "Hold",
         "quality_grade": "D",
-        "rsi": 25.7,
+        "rsi": 23.7,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 19.6,
+        "analyst_upside_%": 27.9,
         "rel_strength": {
-          "vs_spy": -30.5,
-          "vs_sector": -21.7,
+          "vs_spy": -36.5,
+          "vs_sector": -25.9,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
         "subscores": {
-          "technical": 66.0,
+          "technical": 74.0,
           "fundamental": 52.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 46.3
+          "sentiment": 47.5
         },
         "sentiment_detail": {
-          "coverage": 0.79,
+          "coverage": 0.76,
           "sources": {
             "consensus": {
               "score": -26.9,
@@ -672,10 +423,10 @@
               ]
             },
             "targets": {
-              "score": 49.0,
-              "confidence": 0.52,
+              "score": 69.7,
+              "confidence": 0.47,
               "why": [
-                "+20% to the $8.05 mean target"
+                "+28% to the $7.80 mean target"
               ]
             },
             "revisions": {
@@ -701,10 +452,10 @@
               ]
             },
             "news": {
-              "score": -25.0,
-              "confidence": 0.33,
+              "score": 12.5,
+              "confidence": 0.08,
               "why": [
-                "10 recent headlines lean negative (1 positive / 3 negative words)",
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
                 "e.g. \"AI Stock Sees Worst Day On Record On Withdrawing FY27 Outlook, But Dan\""
               ]
             }
@@ -715,33 +466,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 6.730000019073486,
-          "display_date": "2026-12-04"
+          "display_close": 6.099999904632568,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
           "position_in_range": 0.0,
-          "range_low": 6.73,
+          "range_low": 6.1,
           "range_high": 16.03,
-          "net_move_%": -17.5,
-          "range_width_%": 138.2,
-          "trend_r2": 0.055,
-          "midline_crossings": 11,
+          "net_move_%": -17.0,
+          "range_width_%": 162.8,
+          "trend_r2": 0.056,
+          "midline_crossings": 15,
           "action": "range_low",
-          "entry_target": 9.99,
-          "upside_to_range_high_%": 138.2,
-          "typical_wait_sessions": 17,
+          "entry_target": 9.58,
+          "upside_to_range_high_%": 162.8,
+          "typical_wait_sessions": 21,
           "reason": "Near the bottom of its sideways range, but the verdict is Hold \u2014 a low price alone is not a reason to buy.",
           "factors": [
-            "-18% over the window against a 138%-wide range",
-            "trend line explains 5% of the move",
-            "crossed the midline 11 times",
+            "-17% over the window against a 163%-wide range",
+            "trend line explains 6% of the move",
+            "crossed the midline 15 times",
             "sitting 0% of the way up the range"
           ]
         },
         "domain": "AI",
         "spark": [
-          12.46,
           12.79,
           12.29,
           12.33,
@@ -770,82 +520,80 @@
           10.79,
           10.97,
           7.19,
-          6.73
+          6.73,
+          6.1
         ]
-      }
-    ],
-    "Semiconductors": [
+      },
       {
-        "ticker": "AMD",
-        "company": "Advanced Micro Devices, Inc.",
-        "price": 451.14,
-        "day_%": -8.011332629347976,
-        "score": 71.6,
-        "action": "Accumulate",
+        "ticker": "ARM",
+        "company": "Arm Holdings plc",
+        "price": 153.85,
+        "day_%": -4.671908615557271,
+        "score": 57.6,
+        "action": "Hold",
         "quality_grade": "A",
-        "rsi": 45.6,
-        "above_ema200": true,
-        "cycle": "bull",
-        "analyst_upside_%": 43.4,
+        "rsi": 38.0,
+        "above_ema200": false,
+        "cycle": "bear",
+        "analyst_upside_%": 73.8,
         "rel_strength": {
-          "vs_spy": -5.2,
-          "vs_sector": 3.6,
+          "vs_spy": -36.3,
+          "vs_sector": -25.7,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
         "subscores": {
-          "technical": 73.0,
-          "fundamental": 89.0,
+          "technical": 47.0,
+          "fundamental": 84.0,
           "options": 50.0,
-          "momentum": 60.0,
-          "sentiment": 63.4
+          "momentum": 54.0,
+          "sentiment": 50.0
         },
         "sentiment_detail": {
-          "coverage": 0.77,
+          "coverage": 0.5,
           "sources": {
             "consensus": {
-              "score": 82.4,
-              "confidence": 1.0,
+              "score": 0.0,
+              "confidence": 0.0,
               "why": [
-                "strong buy consensus (1.35) from 49 analysts"
+                "no analyst consensus published"
               ]
             },
             "targets": {
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+43% to the $646.82 mean target",
-                "but targets range $500\u2013$1250 \u2014 little agreement"
+                "+74% to the $267.42 mean target",
+                "but targets range $125\u2013$500 \u2014 little agreement"
               ]
             },
             "revisions": {
-              "score": 14.0,
+              "score": 4.7,
               "confidence": 1.0,
               "why": [
-                "ratings upgraded: 2.11 \u2192 2.04 over the last quarter"
+                "ratings upgraded: 2.21 \u2192 2.19 over the last quarter"
               ]
             },
             "insiders": {
-              "score": -32.4,
+              "score": -33.0,
               "confidence": 1.0,
               "why": [
-                "insiders net sellers (1,557,257 sold vs 13,445 bought) \u2014 weak evidence, selling has many innocent reasons across 54 open-market transactions"
+                "insiders net sellers (339,877 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 21 open-market transactions"
               ]
             },
             "short_interest": {
-              "score": -40.0,
+              "score": -11.8,
               "confidence": 0.8,
               "why": [
-                "3.0% of float short",
-                "short base grew 29% month over month"
+                "11.5% of float short"
               ]
             },
             "news": {
-              "score": -25.0,
-              "confidence": 0.33,
+              "score": 12.5,
+              "confidence": 0.08,
               "why": [
-                "10 recent headlines lean negative (1 positive / 3 negative words)",
-                "e.g. \"Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a B\""
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
+                "e.g. \"Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%\""
               ]
             }
           }
@@ -855,59 +603,198 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 451.1400146484375,
-          "display_date": "2026-12-04"
+          "display_close": 153.85000610351562,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
-        "domain": "Semiconductors",
+        "domain": "AI",
         "spark": [
-          516.79,
-          531.28,
-          560.26,
-          578.44,
-          566.42,
-          504.8,
-          466.84,
-          483.9,
-          488.78,
-          404.4,
-          449.04,
-          508.58,
-          515.21,
-          552.9,
-          585.3,
-          534.06,
-          504.28,
-          503.41,
-          530.14,
-          489.19,
-          424.39,
-          453.46,
-          413.27,
-          406.03,
-          424.54,
-          427.78,
-          463.7,
-          457.75,
-          490.43,
-          451.14
+          223.35,
+          226.6,
+          235.9,
+          228.77,
+          205.97,
+          196.79,
+          202.49,
+          191.8,
+          166.72,
+          174.62,
+          186.3,
+          181.49,
+          203.36,
+          199.78,
+          190.53,
+          175.05,
+          183.39,
+          182.76,
+          177.17,
+          152.2,
+          176.67,
+          161.56,
+          161.51,
+          171.55,
+          171.32,
+          179.48,
+          173.82,
+          179.63,
+          161.39,
+          153.85
         ]
       },
       {
+        "ticker": "SMCI",
+        "company": "Super Micro Computer, Inc.",
+        "price": 23.08,
+        "day_%": -5.911132174280185,
+        "score": 54.4,
+        "action": "Hold",
+        "quality_grade": "A",
+        "rsi": 38.0,
+        "above_ema200": false,
+        "cycle": "bear",
+        "analyst_upside_%": 88.9,
+        "rel_strength": {
+          "vs_spy": -36.8,
+          "vs_sector": -26.2,
+          "sector": "Technology",
+          "sector_etf": "XLK"
+        },
+        "subscores": {
+          "technical": 47.0,
+          "fundamental": 80.0,
+          "options": 50.0,
+          "momentum": 38.0,
+          "sentiment": 44.1
+        },
+        "sentiment_detail": {
+          "coverage": 0.8,
+          "sources": {
+            "consensus": {
+              "score": 2.8,
+              "confidence": 1.0,
+              "why": [
+                "hold consensus (2.94) from 15 analysts"
+              ]
+            },
+            "targets": {
+              "score": 100.0,
+              "confidence": 0.2,
+              "why": [
+                "+89% to the $43.60 mean target",
+                "but targets range $18\u2013$65 \u2014 little agreement"
+              ]
+            },
+            "revisions": {
+              "score": -9.4,
+              "confidence": 1.0,
+              "why": [
+                "ratings cut: 2.84 \u2192 2.89 over the last quarter"
+              ]
+            },
+            "insiders": {
+              "score": -33.0,
+              "confidence": 1.0,
+              "why": [
+                "insiders net sellers (2,274,700 sold vs 1,715 bought) \u2014 weak evidence, selling has many innocent reasons across 20 open-market transactions"
+              ]
+            },
+            "short_interest": {
+              "score": -33.8,
+              "confidence": 0.8,
+              "why": [
+                "14.1% of float short"
+              ]
+            },
+            "news": {
+              "score": -100.0,
+              "confidence": 0.7,
+              "why": [
+                "10 recent headlines lean negative (0 positive / 9 negative words)",
+                "e.g. \"Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% U\""
+              ]
+            }
+          }
+        },
+        "quality": {
+          "data_quality": "ok",
+          "bars": 260,
+          "dropped": 0,
+          "flags": [],
+          "display_close": 23.079999923706055,
+          "display_date": "2026-12-07"
+        },
+        "entry_timing": {
+          "regime": "lateral",
+          "position_in_range": 0.086,
+          "range_low": 20.53,
+          "range_high": 50.17,
+          "net_move_%": 2.7,
+          "range_width_%": 144.4,
+          "trend_r2": 0.017,
+          "midline_crossings": 16,
+          "action": "range_low",
+          "entry_target": 30.9,
+          "upside_to_range_high_%": 117.4,
+          "typical_wait_sessions": 9,
+          "reason": "Near the bottom of its sideways range, but the verdict is Hold \u2014 a low price alone is not a reason to buy.",
+          "factors": [
+            "+3% over the window against a 144%-wide range",
+            "trend line explains 2% of the move",
+            "crossed the midline 16 times",
+            "sitting 9% of the way up the range"
+          ]
+        },
+        "domain": "AI",
+        "spark": [
+          32.69,
+          35.09,
+          35.81,
+          34.43,
+          32.95,
+          30.44,
+          31.39,
+          29.6,
+          27.08,
+          28.76,
+          28.6,
+          27.79,
+          30.43,
+          26.99,
+          26.87,
+          25.03,
+          24.14,
+          24.37,
+          23.84,
+          21.65,
+          24.53,
+          22.62,
+          23.31,
+          23.76,
+          23.78,
+          25.63,
+          25.58,
+          25.93,
+          24.53,
+          23.08
+        ]
+      }
+    ],
+    "Semiconductors": [
+      {
         "ticker": "MU",
         "company": "Micron Technology, Inc.",
-        "price": 727.08,
-        "day_%": -4.469840965361124,
-        "score": 67.7,
+        "price": 678.12,
+        "day_%": -6.733787316645007,
+        "score": 67.4,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 47.9,
+        "rsi": 43.9,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 106.3,
+        "analyst_upside_%": 117.2,
         "rel_strength": {
-          "vs_spy": -20.4,
-          "vs_sector": -11.6,
+          "vs_spy": -24.8,
+          "vs_sector": -14.2,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -916,31 +803,31 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 60.0,
-          "sentiment": 64.4
+          "sentiment": 63.4
         },
         "sentiment_detail": {
           "coverage": 0.76,
           "sources": {
             "consensus": {
-              "score": 83.7,
+              "score": 81.6,
               "confidence": 1.0,
               "why": [
-                "strong buy consensus (1.33) from 45 analysts"
+                "strong buy consensus (1.37) from 45 analysts"
               ]
             },
             "targets": {
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+106% to the $1499.69 mean target",
+                "+117% to the $1472.80 mean target",
                 "but targets range $361\u2013$3000 \u2014 little agreement"
               ]
             },
             "revisions": {
-              "score": 4.1,
+              "score": 0.0,
               "confidence": 1.0,
               "why": [
-                "ratings upgraded: 1.94 \u2192 1.92 over the last quarter"
+                "ratings steady at 1.94"
               ]
             },
             "insiders": {
@@ -963,7 +850,7 @@
               "confidence": 0.08,
               "why": [
                 "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Anthropic Just Overtook Meta in Market Value. One Posted an Operating \""
+                "e.g. \"Nvidia stock leads chip sector lower as Micron gets a downgrade\""
               ]
             }
           }
@@ -973,13 +860,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 727.0800170898438,
-          "display_date": "2026-12-04"
+          "display_close": 678.1199951171875,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Semiconductors",
         "spark": [
-          877.55,
           903.7,
           928.76,
           983.23,
@@ -1008,24 +894,25 @@
           731.58,
           719.51,
           761.1,
-          727.08
+          727.08,
+          678.12
         ]
       },
       {
         "ticker": "LRCX",
         "company": "Lam Research Corporation",
-        "price": 196.5,
-        "day_%": -6.845549575366727,
+        "price": 190.42,
+        "day_%": -3.0941485145316476,
         "score": 66.0,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 42.7,
+        "rsi": 40.9,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 81.9,
+        "analyst_upside_%": 87.7,
         "rel_strength": {
-          "vs_spy": -28.7,
-          "vs_sector": -19.9,
+          "vs_spy": -30.4,
+          "vs_sector": -19.8,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -1034,10 +921,10 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 54.0,
-          "sentiment": 67.6
+          "sentiment": 67.3
         },
         "sentiment_detail": {
-          "coverage": 0.79,
+          "coverage": 0.78,
           "sources": {
             "consensus": {
               "score": 80.9,
@@ -1048,9 +935,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.36,
+              "confidence": 0.34,
               "why": [
-                "+82% to the $357.40 mean target",
+                "+88% to the $357.40 mean target",
                 "but targets range $248\u2013$500 \u2014 little agreement"
               ]
             },
@@ -1076,11 +963,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
+              "score": -12.5,
               "confidence": 0.08,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"Micron and Sandisk Can't Make AI Memory Chips Without This Equipment C\""
+                "10 recent headlines lean mixed (0 positive / 1 negative words)",
+                "e.g. \"Micron Sinks 10% as Bernstein Downgrades It, Saying Its Edge Has \u201cBeen\""
               ]
             }
           }
@@ -1090,33 +977,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 196.5,
-          "display_date": "2026-12-04"
+          "display_close": 190.4199981689453,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.152,
+          "position_in_range": 0.13,
           "range_low": 154.28,
           "range_high": 432.18,
-          "net_move_%": 12.8,
+          "net_move_%": 9.9,
           "range_width_%": 180.1,
-          "trend_r2": 0.194,
+          "trend_r2": 0.175,
           "midline_crossings": 16,
           "action": "buy_zone",
           "entry_target": 251.54,
-          "upside_to_range_high_%": 119.9,
+          "upside_to_range_high_%": 127.0,
           "typical_wait_sessions": 122,
-          "reason": "Sideways for the window and trading in the bottom 15% of its $154.28-$432.18 range. This is where a range-bound name is worth buying \u2014 about 120% back to the top of the range.",
+          "reason": "Sideways for the window and trading in the bottom 13% of its $154.28-$432.18 range. This is where a range-bound name is worth buying \u2014 about 127% back to the top of the range.",
           "factors": [
-            "+13% over the window against a 180%-wide range",
-            "trend line explains 19% of the move",
+            "+10% over the window against a 180%-wide range",
+            "trend line explains 18% of the move",
             "crossed the midline 16 times",
-            "sitting 15% of the way up the range"
+            "sitting 13% of the way up the range"
           ]
         },
         "domain": "Semiconductors",
         "spark": [
-          229.73,
           237.12,
           240.47,
           253.42,
@@ -1145,23 +1031,24 @@
           206.81,
           199.11,
           210.94,
-          196.5
+          196.5,
+          190.42
         ]
       },
       {
         "ticker": "AVGO",
         "company": "Broadcom Inc.",
-        "price": 317.18,
-        "day_%": -7.817947845343422,
-        "score": 65.6,
+        "price": 310.22,
+        "day_%": -2.194334956742549,
+        "score": 65.5,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 45.9,
+        "rsi": 44.0,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 63.7,
+        "analyst_upside_%": 67.4,
         "rel_strength": {
-          "vs_spy": -6.7,
+          "vs_spy": -8.5,
           "vs_sector": 2.1,
           "sector": "Technology",
           "sector_etf": "XLK"
@@ -1171,10 +1058,10 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 44.0,
-          "sentiment": 67.8
+          "sentiment": 67.5
         },
         "sentiment_detail": {
-          "coverage": 0.85,
+          "coverage": 0.84,
           "sources": {
             "consensus": {
               "score": 86.0,
@@ -1185,9 +1072,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.59,
+              "confidence": 0.58,
               "why": [
-                "+64% to the $519.17 mean target"
+                "+67% to the $519.17 mean target"
               ]
             },
             "revisions": {
@@ -1213,11 +1100,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
-              "confidence": 0.25,
+              "score": -25.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean mixed (2 positive / 1 negative words)",
-                "e.g. \"Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing\""
+                "10 recent headlines lean negative (0 positive / 2 negative words)",
+                "e.g. \"Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Dis\""
               ]
             }
           }
@@ -1227,33 +1114,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 317.17999267578125,
-          "display_date": "2026-12-04"
+          "display_close": 310.2200012207031,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.136,
+          "position_in_range": 0.099,
           "range_low": 291.53,
           "range_high": 479.94,
-          "net_move_%": 0.7,
+          "net_move_%": 0.8,
           "range_width_%": 64.6,
           "trend_r2": 0.002,
-          "midline_crossings": 18,
+          "midline_crossings": 17,
           "action": "buy_zone",
           "entry_target": 357.47,
-          "upside_to_range_high_%": 51.3,
+          "upside_to_range_high_%": 54.7,
           "typical_wait_sessions": 6,
-          "reason": "Sideways for the window and trading in the bottom 14% of its $291.53-$479.94 range. This is where a range-bound name is worth buying \u2014 about 51% back to the top of the range.",
+          "reason": "Sideways for the window and trading in the bottom 10% of its $291.53-$479.94 range. This is where a range-bound name is worth buying \u2014 about 55% back to the top of the range.",
           "factors": [
             "+1% over the window against a 65%-wide range",
             "trend line explains 0% of the move",
-            "crossed the midline 18 times",
-            "sitting 14% of the way up the range"
+            "crossed the midline 17 times",
+            "sitting 10% of the way up the range"
           ]
         },
         "domain": "Semiconductors",
         "spark": [
-          321.68,
           329.17,
           342.33,
           351.81,
@@ -1282,24 +1168,143 @@
           341.86,
           340.36,
           344.08,
-          317.18
+          317.18,
+          310.22
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices, Inc.",
+        "price": 428.69,
+        "day_%": -4.976284851284141,
+        "score": 64.7,
+        "action": "Accumulate",
+        "quality_grade": "A",
+        "rsi": 42.9,
+        "above_ema200": false,
+        "cycle": "bull",
+        "analyst_upside_%": 50.9,
+        "rel_strength": {
+          "vs_spy": -11.3,
+          "vs_sector": -0.7,
+          "sector": "Technology",
+          "sector_etf": "XLK"
+        },
+        "subscores": {
+          "technical": 53.0,
+          "fundamental": 89.0,
+          "options": 50.0,
+          "momentum": 60.0,
+          "sentiment": 63.5
+        },
+        "sentiment_detail": {
+          "coverage": 0.77,
+          "sources": {
+            "consensus": {
+              "score": 82.4,
+              "confidence": 1.0,
+              "why": [
+                "strong buy consensus (1.35) from 49 analysts"
+              ]
+            },
+            "targets": {
+              "score": 100.0,
+              "confidence": 0.2,
+              "why": [
+                "+51% to the $646.82 mean target",
+                "but targets range $500\u2013$1250 \u2014 little agreement"
+              ]
+            },
+            "revisions": {
+              "score": 14.0,
+              "confidence": 1.0,
+              "why": [
+                "ratings upgraded: 2.11 \u2192 2.04 over the last quarter"
+              ]
+            },
+            "insiders": {
+              "score": -32.4,
+              "confidence": 1.0,
+              "why": [
+                "insiders net sellers (1,557,257 sold vs 13,445 bought) \u2014 weak evidence, selling has many innocent reasons across 54 open-market transactions"
+              ]
+            },
+            "short_interest": {
+              "score": -40.0,
+              "confidence": 0.8,
+              "why": [
+                "3.0% of float short",
+                "short base grew 29% month over month"
+              ]
+            },
+            "news": {
+              "score": -37.5,
+              "confidence": 0.25,
+              "why": [
+                "10 recent headlines lean negative (0 positive / 3 negative words)",
+                "e.g. \"Warning for Nvidia: \u201cIf We Believe\u201d A800 Is a National Security Risk, \""
+              ]
+            }
+          }
+        },
+        "quality": {
+          "data_quality": "ok",
+          "bars": 260,
+          "dropped": 0,
+          "flags": [],
+          "display_close": 428.69000244140625,
+          "display_date": "2026-12-07"
+        },
+        "entry_timing": null,
+        "domain": "Semiconductors",
+        "spark": [
+          531.28,
+          560.26,
+          578.44,
+          566.42,
+          504.8,
+          466.84,
+          483.9,
+          488.78,
+          404.4,
+          449.04,
+          508.58,
+          515.21,
+          552.9,
+          585.3,
+          534.06,
+          504.28,
+          503.41,
+          530.14,
+          489.19,
+          424.39,
+          453.46,
+          413.27,
+          406.03,
+          424.54,
+          427.78,
+          463.7,
+          457.75,
+          490.43,
+          451.14,
+          428.69
         ]
       },
       {
         "ticker": "TSM",
         "company": "Taiwan Semiconductor Manufactur",
-        "price": 358.41,
-        "day_%": -4.690861508702115,
-        "score": 65.1,
+        "price": 340.8,
+        "day_%": -4.913371750009089,
+        "score": 64.6,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 44.2,
+        "rsi": 40.2,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 64.6,
+        "analyst_upside_%": 73.1,
         "rel_strength": {
-          "vs_spy": -10.8,
-          "vs_sector": -2.0,
+          "vs_spy": -15.5,
+          "vs_sector": -4.9,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -1307,11 +1312,11 @@
           "technical": 53.0,
           "fundamental": 100.0,
           "options": 50.0,
-          "momentum": 60.0,
-          "sentiment": 54.1
+          "momentum": 54.0,
+          "sentiment": 53.3
         },
         "sentiment_detail": {
-          "coverage": 0.38,
+          "coverage": 0.37,
           "sources": {
             "consensus": {
               "score": 0.0,
@@ -1322,9 +1327,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.22,
+              "confidence": 0.2,
               "why": [
-                "+65% to the $590.09 mean target",
+                "+73% to the $590.09 mean target",
                 "but targets range $440\u2013$1000 \u2014 little agreement"
               ]
             },
@@ -1351,11 +1356,11 @@
               ]
             },
             "news": {
-              "score": 25.0,
+              "score": 0.0,
               "confidence": 0.17,
               "why": [
-                "10 recent headlines lean positive (2 positive / 0 negative words)",
-                "e.g. \"Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is So\""
+                "10 recent headlines lean mixed (1 positive / 1 negative words)",
+                "e.g. \"Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% U\""
               ]
             }
           }
@@ -1365,13 +1370,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 358.4100036621094,
-          "display_date": "2026-12-04"
+          "display_close": 340.79998779296875,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Semiconductors",
         "spark": [
-          418.51,
           424.37,
           436.87,
           439.51,
@@ -1400,36 +1404,37 @@
           378.32,
           370.61,
           376.05,
-          358.41
+          358.41,
+          340.8
         ]
       },
       {
         "ticker": "QCOM",
         "company": "QUALCOMM Incorporated",
-        "price": 161.97,
-        "day_%": -4.176771939643694,
-        "score": 61.8,
+        "price": 155.93,
+        "day_%": -3.729090880657372,
+        "score": 60.9,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 45.4,
+        "rsi": 41.8,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 14.5,
+        "analyst_upside_%": 18.9,
         "rel_strength": {
-          "vs_spy": -2.7,
-          "vs_sector": 6.1,
+          "vs_spy": -8.2,
+          "vs_sector": 2.4,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
         "subscores": {
-          "technical": 53.0,
+          "technical": 48.0,
           "fundamental": 93.0,
           "options": 50.0,
-          "momentum": 50.0,
-          "sentiment": 50.1
+          "momentum": 44.0,
+          "sentiment": 54.6
         },
         "sentiment_detail": {
-          "coverage": 0.8,
+          "coverage": 0.79,
           "sources": {
             "consensus": {
               "score": 18.9,
@@ -1439,10 +1444,10 @@
               ]
             },
             "targets": {
-              "score": 36.2,
-              "confidence": 0.37,
+              "score": 47.3,
+              "confidence": 0.34,
               "why": [
-                "+14% to the $185.43 mean target",
+                "+19% to the $185.43 mean target",
                 "but targets range $100\u2013$305 \u2014 little agreement"
               ]
             },
@@ -1454,10 +1459,10 @@
               ]
             },
             "insiders": {
-              "score": -33.0,
+              "score": 20.9,
               "confidence": 1.0,
               "why": [
-                "insiders net sellers (333,977 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 57 open-market transactions"
+                "insiders net buyers (128,865 bought vs 84,331 sold) across 14 open-market transactions"
               ]
             },
             "short_interest": {
@@ -1469,11 +1474,11 @@
               ]
             },
             "news": {
-              "score": 37.5,
-              "confidence": 0.25,
+              "score": 25.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean positive (3 positive / 0 negative words)",
-                "e.g. \"Microsoft Raised Its Dividend Nearly 8%. These 3 Tech Stocks Keep Payi\""
+                "10 recent headlines lean positive (2 positive / 0 negative words)",
+                "e.g. \"Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%\""
               ]
             }
           }
@@ -1483,33 +1488,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 161.97000122070312,
-          "display_date": "2026-12-04"
+          "display_close": 155.92999267578125,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.317,
+          "position_in_range": 0.269,
           "range_low": 122.27,
           "range_high": 247.37,
-          "net_move_%": 3.0,
+          "net_move_%": 4.1,
           "range_width_%": 102.3,
-          "trend_r2": 0.1,
+          "trend_r2": 0.099,
           "midline_crossings": 10,
           "action": "buy_zone",
           "entry_target": 166.05,
-          "upside_to_range_high_%": 52.7,
+          "upside_to_range_high_%": 58.6,
           "typical_wait_sessions": 42,
-          "reason": "Sideways for the window and trading in the bottom 32% of its $122.27-$247.37 range. This is where a range-bound name is worth buying \u2014 about 53% back to the top of the range.",
+          "reason": "Sideways for the window and trading in the bottom 27% of its $122.27-$247.37 range. This is where a range-bound name is worth buying \u2014 about 59% back to the top of the range.",
           "factors": [
-            "+3% over the window against a 102%-wide range",
+            "+4% over the window against a 102%-wide range",
             "trend line explains 10% of the move",
             "crossed the midline 10 times",
-            "sitting 32% of the way up the range"
+            "sitting 27% of the way up the range"
           ]
         },
         "domain": "Semiconductors",
         "spark": [
-          174.94,
           178.61,
           183.15,
           181.96,
@@ -1538,288 +1542,36 @@
           169.73,
           165.68,
           169.03,
-          161.97
+          161.97,
+          155.93
         ]
       }
     ],
     "FAANG / Mega-cap": [
       {
-        "ticker": "MSFT",
-        "company": "Microsoft Corporation",
-        "price": 450.0,
-        "day_%": -3.6629457489942023,
-        "score": 70.2,
-        "action": "Accumulate",
-        "quality_grade": "A",
-        "rsi": 27.2,
-        "above_ema200": false,
-        "cycle": "bull",
-        "analyst_upside_%": 41.4,
-        "rel_strength": {
-          "vs_spy": -3.2,
-          "vs_sector": 5.6,
-          "sector": "Technology",
-          "sector_etf": "XLK"
-        },
-        "subscores": {
-          "technical": 60.0,
-          "fundamental": 100.0,
-          "options": 50.0,
-          "momentum": 56.0,
-          "sentiment": 65.6
-        },
-        "sentiment_detail": {
-          "coverage": 0.83,
-          "sources": {
-            "consensus": {
-              "score": 82.8,
-              "confidence": 1.0,
-              "why": [
-                "strong buy consensus (1.34) from 54 analysts"
-              ]
-            },
-            "targets": {
-              "score": 100.0,
-              "confidence": 0.52,
-              "why": [
-                "+41% to the $636.18 mean target"
-              ]
-            },
-            "revisions": {
-              "score": -5.7,
-              "confidence": 1.0,
-              "why": [
-                "ratings cut: 1.78 \u2192 1.81 over the last quarter"
-              ]
-            },
-            "insiders": {
-              "score": -32.0,
-              "confidence": 1.0,
-              "why": [
-                "insiders net sellers (548,940 sold vs 8,842 bought) \u2014 weak evidence, selling has many innocent reasons across 27 open-market transactions"
-              ]
-            },
-            "short_interest": {
-              "score": -3.0,
-              "confidence": 0.8,
-              "why": [
-                "0.9% of float short"
-              ]
-            },
-            "news": {
-              "score": -12.5,
-              "confidence": 0.25,
-              "why": [
-                "10 recent headlines lean mixed (1 positive / 2 negative words)",
-                "e.g. \"Billionaire Louis Bacon\u2019s Moore Capital Opened a $206 Million Meta Sta\""
-              ]
-            }
-          }
-        },
-        "quality": {
-          "data_quality": "ok",
-          "bars": 260,
-          "dropped": 0,
-          "flags": [],
-          "display_close": 450.0,
-          "display_date": "2026-12-04"
-        },
-        "entry_timing": {
-          "regime": "lateral",
-          "position_in_range": 0.485,
-          "range_low": 351.49,
-          "range_high": 554.73,
-          "net_move_%": 10.5,
-          "range_width_%": 57.8,
-          "trend_r2": 0.23,
-          "midline_crossings": 9,
-          "action": "wait",
-          "entry_target": 422.62,
-          "upside_to_range_high_%": 23.3,
-          "typical_wait_sessions": 7,
-          "reason": "Sideways for the window, mid-range at 48%. Neither cheap nor extended \u2014 a patient entry near $422.62 is worth more than the 23% left to the top of the range.",
-          "factors": [
-            "+10% over the window against a 58%-wide range",
-            "trend line explains 23% of the move",
-            "crossed the midline 9 times",
-            "sitting 48% of the way up the range"
-          ]
-        },
-        "domain": "FAANG / Mega-cap",
-        "spark": [
-          523.5,
-          531.57,
-          530.31,
-          529.99,
-          529.12,
-          520.9,
-          506.14,
-          519.99,
-          554.73,
-          534.9,
-          529.59,
-          544.13,
-          532.13,
-          520.13,
-          521.99,
-          522.87,
-          516.99,
-          505.26,
-          507.31,
-          498.3,
-          484.52,
-          492.5,
-          496.13,
-          489.93,
-          492.85,
-          487.2,
-          475.46,
-          476.54,
-          467.11,
-          450.0
-        ]
-      },
-      {
-        "ticker": "AAPL",
-        "company": "Apple Inc.",
-        "price": 345.87,
-        "day_%": -0.2825460484598192,
-        "score": 69.4,
-        "action": "Accumulate",
-        "quality_grade": "A",
-        "rsi": 46.9,
-        "above_ema200": true,
-        "cycle": "bull",
-        "analyst_upside_%": 0.4,
-        "rel_strength": {
-          "vs_spy": 11.2,
-          "vs_sector": 20.0,
-          "sector": "Technology",
-          "sector_etf": "XLK"
-        },
-        "subscores": {
-          "technical": 68.0,
-          "fundamental": 93.0,
-          "options": 50.0,
-          "momentum": 78.0,
-          "sentiment": 53.9
-        },
-        "sentiment_detail": {
-          "coverage": 0.87,
-          "sources": {
-            "consensus": {
-              "score": 42.0,
-              "confidence": 1.0,
-              "why": [
-                "buy consensus (2.16) from 38 analysts"
-              ]
-            },
-            "targets": {
-              "score": 1.1,
-              "confidence": 0.75,
-              "why": [
-                "+0% to the $347.36 mean target"
-              ]
-            },
-            "revisions": {
-              "score": 4.5,
-              "confidence": 1.0,
-              "why": [
-                "ratings upgraded: 2.50 \u2192 2.48 over the last quarter"
-              ]
-            },
-            "insiders": {
-              "score": -33.0,
-              "confidence": 1.0,
-              "why": [
-                "insiders net sellers (1,540,217 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 43 open-market transactions"
-              ]
-            },
-            "short_interest": {
-              "score": -14.4,
-              "confidence": 0.8,
-              "why": [
-                "1.0% of float short",
-                "short base grew 9% month over month"
-              ]
-            },
-            "news": {
-              "score": 12.5,
-              "confidence": 0.08,
-              "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"Apple\u2019s First Folding iPhone Is an \u201cInsane, Imperfect Device,\u201d Says NY\""
-              ]
-            }
-          }
-        },
-        "quality": {
-          "data_quality": "ok",
-          "bars": 260,
-          "dropped": 0,
-          "flags": [],
-          "display_close": 345.8699951171875,
-          "display_date": "2026-12-04"
-        },
-        "entry_timing": null,
-        "domain": "FAANG / Mega-cap",
-        "spark": [
-          347.47,
-          343.65,
-          346.84,
-          343.57,
-          348.65,
-          344.37,
-          338.06,
-          331.65,
-          349.24,
-          343.91,
-          342.11,
-          350.42,
-          348.25,
-          355.36,
-          354.88,
-          356.27,
-          352.78,
-          351.91,
-          352.45,
-          349.21,
-          342.56,
-          349.08,
-          354.07,
-          355.58,
-          358.54,
-          354.0,
-          351.19,
-          350.95,
-          346.85,
-          345.87
-        ]
-      },
-      {
         "ticker": "META",
         "company": "Meta Platforms, Inc.",
-        "price": 625.7,
-        "day_%": -0.2884412249088718,
-        "score": 67.8,
+        "price": 650.6,
+        "day_%": 3.9795369814804102,
+        "score": 74.8,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 48.8,
-        "above_ema200": false,
+        "rsi": 55.1,
+        "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 34.9,
+        "analyst_upside_%": 29.8,
         "rel_strength": {
-          "vs_spy": 2.4,
-          "vs_sector": 0.4,
+          "vs_spy": 6.1,
+          "vs_sector": 1.6,
           "sector": "Communication Services",
           "sector_etf": "XLC"
         },
         "subscores": {
-          "technical": 53.0,
+          "technical": 73.0,
           "fundamental": 100.0,
           "options": 50.0,
-          "momentum": 50.0,
-          "sentiment": 66.8
+          "momentum": 56.0,
+          "sentiment": 65.9
         },
         "sentiment_detail": {
           "coverage": 0.87,
@@ -1832,10 +1584,10 @@
               ]
             },
             "targets": {
-              "score": 87.3,
-              "confidence": 0.71,
+              "score": 74.4,
+              "confidence": 0.72,
               "why": [
-                "+35% to the $844.26 mean target"
+                "+30% to the $844.26 mean target"
               ]
             },
             "revisions": {
@@ -1861,11 +1613,11 @@
               ]
             },
             "news": {
-              "score": -12.5,
-              "confidence": 0.25,
+              "score": -25.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 2 negative words)",
-                "e.g. \"Billionaire Louis Bacon\u2019s Moore Capital Opened a $206 Million Meta Sta\""
+                "10 recent headlines lean negative (0 positive / 2 negative words)",
+                "e.g. \"Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy\""
               ]
             }
           }
@@ -1875,33 +1627,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 625.7000122070312,
-          "display_date": "2026-12-04"
+          "display_close": 650.5999755859375,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.399,
+          "position_in_range": 0.498,
           "range_low": 524.82,
           "range_high": 777.59,
           "net_move_%": -2.4,
           "range_width_%": 48.2,
-          "trend_r2": 0.002,
+          "trend_r2": 0.001,
           "midline_crossings": 27,
           "action": "wait",
           "entry_target": 613.29,
-          "upside_to_range_high_%": 24.3,
+          "upside_to_range_high_%": 19.5,
           "typical_wait_sessions": 16,
-          "reason": "Sideways for the window, mid-range at 40%. Neither cheap nor extended \u2014 a patient entry near $613.29 is worth more than the 24% left to the top of the range.",
+          "reason": "Sideways for the window, mid-range at 50%. Neither cheap nor extended \u2014 a patient entry near $613.29 is worth more than the 20% left to the top of the range.",
           "factors": [
             "-2% over the window against a 48%-wide range",
             "trend line explains 0% of the move",
             "crossed the midline 27 times",
-            "sitting 40% of the way up the range"
+            "sitting 50% of the way up the range"
           ]
         },
         "domain": "FAANG / Mega-cap",
         "spark": [
-          642.62,
           630.56,
           620.19,
           612.49,
@@ -1930,24 +1681,279 @@
           647.97,
           646.3,
           627.51,
-          625.7
+          625.7,
+          650.6
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "company": "Microsoft Corporation",
+        "price": 458.57,
+        "day_%": 1.9044460720486112,
+        "score": 70.3,
+        "action": "Accumulate",
+        "quality_grade": "A",
+        "rsi": 32.6,
+        "above_ema200": false,
+        "cycle": "bull",
+        "analyst_upside_%": 38.7,
+        "rel_strength": {
+          "vs_spy": -1.7,
+          "vs_sector": 8.9,
+          "sector": "Technology",
+          "sector_etf": "XLK"
+        },
+        "subscores": {
+          "technical": 60.0,
+          "fundamental": 100.0,
+          "options": 50.0,
+          "momentum": 56.0,
+          "sentiment": 65.9
+        },
+        "sentiment_detail": {
+          "coverage": 0.83,
+          "sources": {
+            "consensus": {
+              "score": 82.8,
+              "confidence": 1.0,
+              "why": [
+                "strong buy consensus (1.34) from 54 analysts"
+              ]
+            },
+            "targets": {
+              "score": 96.8,
+              "confidence": 0.53,
+              "why": [
+                "+39% to the $636.18 mean target"
+              ]
+            },
+            "revisions": {
+              "score": -5.7,
+              "confidence": 1.0,
+              "why": [
+                "ratings cut: 1.78 \u2192 1.81 over the last quarter"
+              ]
+            },
+            "insiders": {
+              "score": -32.0,
+              "confidence": 1.0,
+              "why": [
+                "insiders net sellers (548,940 sold vs 8,842 bought) \u2014 weak evidence, selling has many innocent reasons across 27 open-market transactions"
+              ]
+            },
+            "short_interest": {
+              "score": -3.0,
+              "confidence": 0.8,
+              "why": [
+                "0.9% of float short"
+              ]
+            },
+            "news": {
+              "score": 25.0,
+              "confidence": 0.17,
+              "why": [
+                "10 recent headlines lean positive (2 positive / 0 negative words)",
+                "e.g. \"Why OpenAI's growth rate is becoming Microsoft's problem\""
+              ]
+            }
+          }
+        },
+        "quality": {
+          "data_quality": "ok",
+          "bars": 260,
+          "dropped": 0,
+          "flags": [],
+          "display_close": 458.57000732421875,
+          "display_date": "2026-12-07"
+        },
+        "entry_timing": {
+          "regime": "lateral",
+          "position_in_range": 0.527,
+          "range_low": 351.49,
+          "range_high": 554.73,
+          "net_move_%": 10.8,
+          "range_width_%": 57.8,
+          "trend_r2": 0.236,
+          "midline_crossings": 10,
+          "action": "wait",
+          "entry_target": 422.62,
+          "upside_to_range_high_%": 21.0,
+          "typical_wait_sessions": 7,
+          "reason": "Sideways for the window, mid-range at 53%. Neither cheap nor extended \u2014 a patient entry near $422.62 is worth more than the 21% left to the top of the range.",
+          "factors": [
+            "+11% over the window against a 58%-wide range",
+            "trend line explains 24% of the move",
+            "crossed the midline 10 times",
+            "sitting 53% of the way up the range"
+          ]
+        },
+        "domain": "FAANG / Mega-cap",
+        "spark": [
+          531.57,
+          530.31,
+          529.99,
+          529.12,
+          520.9,
+          506.14,
+          519.99,
+          554.73,
+          534.9,
+          529.59,
+          544.13,
+          532.13,
+          520.13,
+          521.99,
+          522.87,
+          516.99,
+          505.26,
+          507.31,
+          498.3,
+          484.52,
+          492.5,
+          496.13,
+          489.93,
+          492.85,
+          487.2,
+          475.46,
+          476.54,
+          467.11,
+          450.0,
+          458.57
+        ]
+      },
+      {
+        "ticker": "AAPL",
+        "company": "Apple Inc.",
+        "price": 349.46,
+        "day_%": 1.0379611959904949,
+        "score": 69.3,
+        "action": "Accumulate",
+        "quality_grade": "A",
+        "rsi": 50.9,
+        "above_ema200": true,
+        "cycle": "bull",
+        "analyst_upside_%": -0.6,
+        "rel_strength": {
+          "vs_spy": 10.9,
+          "vs_sector": 21.5,
+          "sector": "Technology",
+          "sector_etf": "XLK"
+        },
+        "subscores": {
+          "technical": 68.0,
+          "fundamental": 93.0,
+          "options": 50.0,
+          "momentum": 78.0,
+          "sentiment": 53.6
+        },
+        "sentiment_detail": {
+          "coverage": 0.87,
+          "sources": {
+            "consensus": {
+              "score": 42.0,
+              "confidence": 1.0,
+              "why": [
+                "buy consensus (2.16) from 38 analysts"
+              ]
+            },
+            "targets": {
+              "score": -1.5,
+              "confidence": 0.75,
+              "why": [
+                "-1% to the $347.36 mean target",
+                "already above the mean target \u2014 historically the worst cohort"
+              ]
+            },
+            "revisions": {
+              "score": 4.5,
+              "confidence": 1.0,
+              "why": [
+                "ratings upgraded: 2.50 \u2192 2.48 over the last quarter"
+              ]
+            },
+            "insiders": {
+              "score": -33.0,
+              "confidence": 1.0,
+              "why": [
+                "insiders net sellers (1,540,217 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 43 open-market transactions"
+              ]
+            },
+            "short_interest": {
+              "score": -14.4,
+              "confidence": 0.8,
+              "why": [
+                "1.0% of float short",
+                "short base grew 9% month over month"
+              ]
+            },
+            "news": {
+              "score": -12.5,
+              "confidence": 0.08,
+              "why": [
+                "10 recent headlines lean mixed (0 positive / 1 negative words)",
+                "e.g. \"Brave Sues Google Over Alleged Antitrust Violations\""
+              ]
+            }
+          }
+        },
+        "quality": {
+          "data_quality": "ok",
+          "bars": 260,
+          "dropped": 0,
+          "flags": [],
+          "display_close": 349.4599914550781,
+          "display_date": "2026-12-07"
+        },
+        "entry_timing": null,
+        "domain": "FAANG / Mega-cap",
+        "spark": [
+          343.65,
+          346.84,
+          343.57,
+          348.65,
+          344.37,
+          338.06,
+          331.65,
+          349.24,
+          343.91,
+          342.11,
+          350.42,
+          348.25,
+          355.36,
+          354.88,
+          356.27,
+          352.78,
+          351.91,
+          352.45,
+          349.21,
+          342.56,
+          349.08,
+          354.07,
+          355.58,
+          358.54,
+          354.0,
+          351.19,
+          350.95,
+          346.85,
+          345.87,
+          349.46
         ]
       },
       {
         "ticker": "AMZN",
         "company": "Amazon.com, Inc.",
-        "price": 254.52,
-        "day_%": -1.6461838345045812,
-        "score": 65.5,
+        "price": 255.26,
+        "day_%": 0.2907395182906128,
+        "score": 65.3,
         "action": "Accumulate",
         "quality_grade": "B",
-        "rsi": 48.0,
+        "rsi": 48.6,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 28.2,
+        "analyst_upside_%": 28.0,
         "rel_strength": {
-          "vs_spy": 6.3,
-          "vs_sector": -3.6,
+          "vs_spy": 5.0,
+          "vs_sector": -3.7,
           "sector": "Consumer Cyclical",
           "sector_etf": "XLY"
         },
@@ -1955,11 +1961,11 @@
           "technical": 68.0,
           "fundamental": 69.0,
           "options": 50.0,
-          "momentum": 72.0,
-          "sentiment": 63.6
+          "momentum": 66.0,
+          "sentiment": 63.9
         },
         "sentiment_detail": {
-          "coverage": 0.86,
+          "coverage": 0.85,
           "sources": {
             "consensus": {
               "score": 83.9,
@@ -1969,10 +1975,10 @@
               ]
             },
             "targets": {
-              "score": 70.5,
+              "score": 69.9,
               "confidence": 0.66,
               "why": [
-                "+28% to the $326.34 mean target"
+                "+28% to the $326.67 mean target"
               ]
             },
             "revisions": {
@@ -1998,10 +2004,11 @@
               ]
             },
             "news": {
-              "score": 0.0,
-              "confidence": 0.25,
+              "score": 25.0,
+              "confidence": 0.17,
               "why": [
-                "10 headlines, none with clear tone"
+                "10 recent headlines lean positive (2 positive / 0 negative words)",
+                "e.g. \"Blue Origin raises $10B at valuation north of $140B in first outside f\""
               ]
             }
           }
@@ -2011,13 +2018,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 254.52000427246094,
-          "display_date": "2026-12-04"
+          "display_close": 255.25999450683594,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "FAANG / Mega-cap",
         "spark": [
-          248.0,
           249.09,
           253.1,
           254.6,
@@ -2046,24 +2052,25 @@
           262.48,
           262.47,
           258.78,
-          254.52
+          254.52,
+          255.26
         ]
       },
       {
         "ticker": "NFLX",
         "company": "Netflix, Inc.",
-        "price": 57.98,
-        "day_%": -3.0110392670063524,
-        "score": 62.9,
+        "price": 58.98,
+        "day_%": 1.7247326800538112,
+        "score": 63.0,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 36.4,
+        "rsi": 40.7,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 45.8,
+        "analyst_upside_%": 43.4,
         "rel_strength": {
-          "vs_spy": -18.5,
-          "vs_sector": -20.5,
+          "vs_spy": -18.2,
+          "vs_sector": -22.7,
           "sector": "Communication Services",
           "sector_etf": "XLC"
         },
@@ -2072,10 +2079,10 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 32.0,
-          "sentiment": 59.5
+          "sentiment": 60.0
         },
         "sentiment_detail": {
-          "coverage": 0.81,
+          "coverage": 0.82,
           "sources": {
             "consensus": {
               "score": 53.9,
@@ -2086,9 +2093,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.4,
+              "confidence": 0.42,
               "why": [
-                "+46% to the $84.55 mean target"
+                "+43% to the $84.55 mean target"
               ]
             },
             "revisions": {
@@ -2113,11 +2120,11 @@
               ]
             },
             "news": {
-              "score": 50.0,
-              "confidence": 0.33,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (4 positive / 0 negative words)",
-                "e.g. \"Netflix appears to have a movie night problem as YouTube surges\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)\""
               ]
             }
           }
@@ -2127,13 +2134,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 57.97999954223633,
-          "display_date": "2026-12-04"
+          "display_close": 58.97999954223633,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "FAANG / Mega-cap",
         "spark": [
-          65.85,
           63.9,
           62.52,
           61.99,
@@ -2162,24 +2168,25 @@
           61.02,
           60.2,
           59.78,
-          57.98
+          57.98,
+          58.98
         ]
       },
       {
         "ticker": "GOOGL",
         "company": "Alphabet Inc.",
-        "price": 285.39,
-        "day_%": -2.1665273702542582,
+        "price": 287.75,
+        "day_%": 0.9047187469868481,
         "score": 61.1,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 45.6,
+        "rsi": 47.2,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 38.2,
+        "analyst_upside_%": 37.1,
         "rel_strength": {
-          "vs_spy": -9.0,
-          "vs_sector": -10.9,
+          "vs_spy": -9.3,
+          "vs_sector": -13.8,
           "sector": "Communication Services",
           "sector_etf": "XLC"
         },
@@ -2188,7 +2195,7 @@
           "fundamental": 84.0,
           "options": 50.0,
           "momentum": 44.0,
-          "sentiment": 65.9
+          "sentiment": 65.7
         },
         "sentiment_detail": {
           "coverage": 0.85,
@@ -2201,10 +2208,10 @@
               ]
             },
             "targets": {
-              "score": 95.5,
+              "score": 92.6,
               "confidence": 0.65,
               "why": [
-                "+38% to the $394.39 mean target"
+                "+37% to the $394.39 mean target"
               ]
             },
             "revisions": {
@@ -2233,7 +2240,7 @@
               "confidence": 0.08,
               "why": [
                 "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Jim Chanos Says Uber \u201cTrades at Only 2x Revenues,\u201d About What Waymo Is\""
+                "e.g. \"Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. T\""
               ]
             }
           }
@@ -2243,62 +2250,62 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 285.3900146484375,
-          "display_date": "2026-12-04"
+          "display_close": 287.75,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.147,
-          "range_low": 265.29,
-          "range_high": 402.12,
-          "net_move_%": -6.1,
+          "position_in_range": 0.166,
+          "range_low": 265.09,
+          "range_high": 401.81,
+          "net_move_%": -6.5,
           "range_width_%": 51.6,
-          "trend_r2": 0.001,
+          "trend_r2": 0.0,
           "midline_crossings": 14,
           "action": "buy_zone",
-          "entry_target": 313.18,
-          "upside_to_range_high_%": 40.9,
+          "entry_target": 312.94,
+          "upside_to_range_high_%": 39.6,
           "typical_wait_sessions": 143,
-          "reason": "Sideways for the window and trading in the bottom 15% of its $265.29-$402.12 range. This is where a range-bound name is worth buying \u2014 about 41% back to the top of the range.",
+          "reason": "Sideways for the window and trading in the bottom 17% of its $265.09-$401.81 range. This is where a range-bound name is worth buying \u2014 about 40% back to the top of the range.",
           "factors": [
-            "-6% over the window against a 52%-wide range",
+            "-7% over the window against a 52%-wide range",
             "trend line explains 0% of the move",
             "crossed the midline 14 times",
-            "sitting 15% of the way up the range"
+            "sitting 17% of the way up the range"
           ]
         },
         "domain": "FAANG / Mega-cap",
         "spark": [
-          320.21,
-          316.8,
-          320.58,
-          324.89,
-          283.82,
-          279.84,
-          278.99,
-          280.03,
-          288.93,
-          282.57,
-          284.78,
-          288.15,
-          287.38,
-          293.45,
-          298.7,
-          295.77,
-          283.72,
-          280.2,
-          282.44,
-          272.66,
-          265.29,
-          282.1,
-          279.05,
-          273.1,
-          274.96,
-          295.16,
-          299.98,
-          291.63,
-          291.71,
-          285.39
+          316.56,
+          320.33,
+          324.64,
+          283.6,
+          279.62,
+          278.77,
+          279.81,
+          288.71,
+          282.35,
+          284.56,
+          287.93,
+          287.16,
+          293.22,
+          298.47,
+          295.54,
+          283.5,
+          279.98,
+          282.22,
+          272.45,
+          265.09,
+          281.88,
+          278.83,
+          272.89,
+          274.75,
+          294.93,
+          299.75,
+          291.41,
+          291.49,
+          285.17,
+          287.75
         ]
       }
     ],
@@ -2306,18 +2313,18 @@
       {
         "ticker": "CVX",
         "company": "Chevron Corporation",
-        "price": 212.31,
-        "day_%": -0.009421312244349889,
+        "price": 212.02,
+        "day_%": -0.1365895574713949,
         "score": 72.4,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 48.4,
+        "rsi": 48.0,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 14.7,
+        "analyst_upside_%": 14.8,
         "rel_strength": {
-          "vs_spy": 5.8,
-          "vs_sector": 1.8,
+          "vs_spy": 5.5,
+          "vs_sector": 2.8,
           "sector": "Energy",
           "sector_etf": "XLE"
         },
@@ -2329,7 +2336,7 @@
           "sentiment": 63.1
         },
         "sentiment_detail": {
-          "coverage": 0.89,
+          "coverage": 0.88,
           "sources": {
             "consensus": {
               "score": 69.2,
@@ -2339,8 +2346,8 @@
               ]
             },
             "targets": {
-              "score": 36.7,
-              "confidence": 0.84,
+              "score": 37.1,
+              "confidence": 0.83,
               "why": [
                 "+15% to the $243.46 mean target"
               ]
@@ -2368,10 +2375,10 @@
               ]
             },
             "news": {
-              "score": 25.0,
-              "confidence": 0.17,
+              "score": 12.5,
+              "confidence": 0.08,
               "why": [
-                "10 recent headlines lean positive (2 positive / 0 negative words)",
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
                 "e.g. \"3 Top Dividend Stocks With Yields Over 3%\""
               ]
             }
@@ -2382,13 +2389,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 212.30999755859375,
-          "display_date": "2026-12-04"
+          "display_close": 212.02000427246094,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Energy",
         "spark": [
-          231.29,
           230.1,
           226.35,
           227.31,
@@ -2417,24 +2423,25 @@
           213.61,
           215.67,
           212.33,
-          212.31
+          212.31,
+          212.02
         ]
       },
       {
         "ticker": "XOM",
         "company": "ExxonMobil Holdings Corporation",
-        "price": 162.3,
-        "day_%": 0.576320234684854,
-        "score": 71.3,
+        "price": 162.15,
+        "day_%": -0.09242708099370724,
+        "score": 71.4,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 45.4,
+        "rsi": 45.2,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 13.8,
+        "analyst_upside_%": 14.0,
         "rel_strength": {
-          "vs_spy": 4.1,
-          "vs_sector": 0.1,
+          "vs_spy": 3.9,
+          "vs_sector": 1.2,
           "sector": "Energy",
           "sector_etf": "XLE"
         },
@@ -2443,7 +2450,7 @@
           "fundamental": 93.0,
           "options": 50.0,
           "momentum": 66.0,
-          "sentiment": 57.0
+          "sentiment": 57.1
         },
         "sentiment_detail": {
           "coverage": 0.79,
@@ -2456,7 +2463,7 @@
               ]
             },
             "targets": {
-              "score": 34.6,
+              "score": 34.9,
               "confidence": 0.84,
               "why": [
                 "+14% to the $184.77 mean target"
@@ -2498,13 +2505,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 162.3000030517578,
-          "display_date": "2026-12-04"
+          "display_close": 162.14999389648438,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Energy",
         "spark": [
-          182.06,
           183.38,
           178.78,
           180.88,
@@ -2533,24 +2539,25 @@
           162.11,
           163.06,
           161.37,
-          162.3
+          162.3,
+          162.15
         ]
       },
       {
         "ticker": "FSLR",
         "company": "First Solar, Inc.",
-        "price": 149.66,
-        "day_%": -2.323454855913891,
+        "price": 147.14,
+        "day_%": -1.6838194646516282,
         "score": 64.6,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 39.5,
+        "rsi": 37.8,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 67.5,
+        "analyst_upside_%": 70.4,
         "rel_strength": {
-          "vs_spy": -22.5,
-          "vs_sector": -13.7,
+          "vs_spy": -24.0,
+          "vs_sector": -13.4,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -2559,7 +2566,7 @@
           "fundamental": 98.0,
           "options": 50.0,
           "momentum": 44.0,
-          "sentiment": 65.8
+          "sentiment": 65.7
         },
         "sentiment_detail": {
           "coverage": 0.81,
@@ -2573,9 +2580,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.47,
+              "confidence": 0.46,
               "why": [
-                "+67% to the $250.67 mean target"
+                "+70% to the $250.67 mean target"
               ]
             },
             "revisions": {
@@ -2614,13 +2621,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 149.66000366210938,
-          "display_date": "2026-12-04"
+          "display_close": 147.13999938964844,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Energy",
         "spark": [
-          171.99,
           168.15,
           175.85,
           176.3,
@@ -2649,24 +2655,25 @@
           155.66,
           151.82,
           153.22,
-          149.66
+          149.66,
+          147.14
         ]
       },
       {
         "ticker": "ENPH",
         "company": "Enphase Energy, Inc.",
-        "price": 21.88,
-        "day_%": -4.03508818894397,
+        "price": 21.13,
+        "day_%": -3.4277880656633557,
         "score": 50.9,
         "action": "Hold",
         "quality_grade": "C",
-        "rsi": 38.2,
+        "rsi": 35.9,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 75.8,
+        "analyst_upside_%": 82.0,
         "rel_strength": {
-          "vs_spy": -35.4,
-          "vs_sector": -26.6,
+          "vs_spy": -36.3,
+          "vs_sector": -25.7,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -2691,7 +2698,7 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+76% to the $38.46 mean target",
+                "+82% to the $38.46 mean target",
                 "but targets range $16\u2013$212 \u2014 little agreement"
               ]
             },
@@ -2731,33 +2738,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 21.8799991607666,
-          "display_date": "2026-12-04"
+          "display_close": 21.1299991607666,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.043,
+          "position_in_range": 0.028,
           "range_low": 19.63,
           "range_high": 72.33,
-          "net_move_%": -16.7,
+          "net_move_%": -17.8,
           "range_width_%": 268.5,
-          "trend_r2": 0.133,
+          "trend_r2": 0.147,
           "midline_crossings": 8,
           "action": "range_low",
           "entry_target": 38.08,
-          "upside_to_range_high_%": 230.6,
+          "upside_to_range_high_%": 242.3,
           "typical_wait_sessions": 37,
           "reason": "Near the bottom of its sideways range, but the verdict is Hold \u2014 a low price alone is not a reason to buy.",
           "factors": [
-            "-17% over the window against a 268%-wide range",
-            "trend line explains 13% of the move",
+            "-18% over the window against a 268%-wide range",
+            "trend line explains 15% of the move",
             "crossed the midline 8 times",
-            "sitting 4% of the way up the range"
+            "sitting 3% of the way up the range"
           ]
         },
         "domain": "Energy",
         "spark": [
-          31.6,
           30.36,
           29.76,
           24.99,
@@ -2786,7 +2792,8 @@
           22.61,
           22.42,
           22.8,
-          21.88
+          21.88,
+          21.13
         ]
       }
     ],
@@ -2794,50 +2801,51 @@
       {
         "ticker": "TSLA",
         "company": "Tesla, Inc.",
-        "price": 410.65,
-        "day_%": -3.321879542503608,
-        "score": 64.2,
-        "action": "Accumulate",
+        "price": 368.12,
+        "day_%": -10.356751348209622,
+        "score": 59.1,
+        "action": "Hold",
         "quality_grade": "C",
-        "rsi": 56.6,
-        "above_ema200": true,
+        "rsi": 43.1,
+        "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 2.9,
+        "analyst_upside_%": 14.2,
         "rel_strength": {
-          "vs_spy": 18.2,
-          "vs_sector": 8.3,
+          "vs_spy": 6.4,
+          "vs_sector": -2.4,
           "sector": "Consumer Cyclical",
           "sector_etf": "XLY"
         },
         "subscores": {
-          "technical": 73.0,
+          "technical": 59.0,
           "fundamental": 58.0,
           "options": 50.0,
-          "momentum": 56.0,
-          "sentiment": 65.5
+          "momentum": 50.0,
+          "sentiment": 66.0
         },
         "sentiment_detail": {
-          "coverage": 0.8,
+          "coverage": 0.79,
           "sources": {
             "consensus": {
-              "score": 40.0,
+              "score": 37.8,
               "confidence": 1.0,
               "why": [
-                "buy consensus (2.20) from 41 analysts"
+                "buy consensus (2.24) from 41 analysts"
               ]
             },
             "targets": {
-              "score": 7.3,
-              "confidence": 0.43,
+              "score": 35.6,
+              "confidence": 0.36,
               "why": [
-                "+3% to the $422.71 mean target"
+                "+14% to the $420.51 mean target",
+                "but targets range $128\u2013$600 \u2014 little agreement"
               ]
             },
             "revisions": {
-              "score": 42.7,
+              "score": 38.3,
               "confidence": 1.0,
               "why": [
-                "ratings upgraded: 2.61 \u2192 2.40 over the last quarter"
+                "ratings upgraded: 2.61 \u2192 2.42 over the last quarter"
               ]
             },
             "insiders": {
@@ -2856,11 +2864,11 @@
               ]
             },
             "news": {
-              "score": -12.5,
+              "score": 12.5,
               "confidence": 0.08,
               "why": [
-                "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Jim Chanos Says Uber \u201cTrades at Only 2x Revenues,\u201d About What Waymo Is\""
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
+                "e.g. \"Tesla's record $168 billion wipeout erases its entire SpaceX merger ru\""
               ]
             }
           }
@@ -2870,33 +2878,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 410.6499938964844,
-          "display_date": "2026-12-04"
+          "display_close": 368.1199951171875,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.586,
+          "position_in_range": 0.364,
           "range_low": 298.32,
           "range_high": 489.88,
           "net_move_%": -13.5,
           "range_width_%": 64.2,
-          "trend_r2": 0.334,
-          "midline_crossings": 24,
+          "trend_r2": 0.329,
+          "midline_crossings": 25,
           "action": "wait",
           "entry_target": 365.37,
-          "upside_to_range_high_%": 19.3,
+          "upside_to_range_high_%": 33.1,
           "typical_wait_sessions": 10,
-          "reason": "Sideways for the window, mid-range at 59%. Neither cheap nor extended \u2014 a patient entry near $365.37 is worth more than the 19% left to the top of the range.",
+          "reason": "Sideways for the window, mid-range at 36%. Neither cheap nor extended \u2014 a patient entry near $365.37 is worth more than the 33% left to the top of the range.",
           "factors": [
-            "-14% over the window against a 64%-wide range",
+            "-13% over the window against a 64%-wide range",
             "trend line explains 33% of the move",
-            "crossed the midline 24 times",
-            "sitting 59% of the way up the range"
+            "crossed the midline 25 times",
+            "sitting 36% of the way up the range"
           ]
         },
         "domain": "EV / Auto",
         "spark": [
-          372.22,
           391.62,
           407.46,
           404.22,
@@ -2925,24 +2932,25 @@
           424.46,
           424.59,
           424.76,
-          410.65
+          410.65,
+          368.12
         ]
       },
       {
         "ticker": "RIVN",
         "company": "Rivian Automotive, Inc.",
-        "price": 12.31,
-        "day_%": 0.8190039406822388,
-        "score": 50.1,
+        "price": 11.84,
+        "day_%": -3.818036157657931,
+        "score": 50.4,
         "action": "Hold",
         "quality_grade": "F",
-        "rsi": 49.3,
+        "rsi": 44.4,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 44.5,
+        "analyst_upside_%": 50.2,
         "rel_strength": {
-          "vs_spy": -18.1,
-          "vs_sector": -27.9,
+          "vs_spy": -20.5,
+          "vs_sector": -29.3,
           "sector": "Consumer Cyclical",
           "sector_etf": "XLY"
         },
@@ -2950,11 +2958,11 @@
           "technical": 47.0,
           "fundamental": 39.0,
           "options": 50.0,
-          "momentum": 32.0,
-          "sentiment": 69.3
+          "momentum": 38.0,
+          "sentiment": 69.0
         },
         "sentiment_detail": {
-          "coverage": 0.81,
+          "coverage": 0.79,
           "sources": {
             "consensus": {
               "score": 38.5,
@@ -2965,9 +2973,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.39,
+              "confidence": 0.37,
               "why": [
-                "+45% to the $17.79 mean target",
+                "+50% to the $17.79 mean target",
                 "but targets range $10\u2013$25 \u2014 little agreement"
               ]
             },
@@ -2994,10 +3002,10 @@
               ]
             },
             "news": {
-              "score": 37.5,
-              "confidence": 0.25,
+              "score": 25.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean positive (3 positive / 0 negative words)",
+                "10 recent headlines lean positive (2 positive / 0 negative words)",
                 "e.g. \"Rivian Set a Delivery Record, and It\u2019s Only Going to Get Better\""
               ]
             }
@@ -3008,13 +3016,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 12.3100004196167,
-          "display_date": "2026-12-04"
+          "display_close": 11.84000015258789,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "EV / Auto",
         "spark": [
-          11.83,
           11.43,
           11.82,
           11.67,
@@ -3043,7 +3050,8 @@
           12.46,
           12.28,
           12.21,
-          12.31
+          12.31,
+          11.84
         ]
       }
     ],
@@ -3051,18 +3059,18 @@
       {
         "ticker": "XYZ",
         "company": "Block, Inc.",
-        "price": 76.94,
-        "day_%": -1.5104970093301866,
-        "score": 66.5,
+        "price": 77.87,
+        "day_%": 1.2087344367892685,
+        "score": 66.4,
         "action": "Accumulate",
         "quality_grade": "B",
-        "rsi": 47.3,
+        "rsi": 49.2,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 31.5,
+        "analyst_upside_%": 29.9,
         "rel_strength": {
-          "vs_spy": 2.5,
-          "vs_sector": 11.3,
+          "vs_spy": 3.9,
+          "vs_sector": 14.5,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -3071,7 +3079,7 @@
           "fundamental": 73.0,
           "options": 50.0,
           "momentum": 72.0,
-          "sentiment": 63.2
+          "sentiment": 62.9
         },
         "sentiment_detail": {
           "coverage": 0.86,
@@ -3084,10 +3092,10 @@
               ]
             },
             "targets": {
-              "score": 78.7,
+              "score": 74.8,
               "confidence": 0.71,
               "why": [
-                "+31% to the $101.16 mean target"
+                "+30% to the $101.16 mean target"
               ]
             },
             "revisions": {
@@ -3127,13 +3135,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 76.94000244140625,
-          "display_date": "2026-12-04"
+          "display_close": 77.87000274658203,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Fintech / Crypto",
         "spark": [
-          76.46,
           74.55,
           74.87,
           75.21,
@@ -3162,33 +3169,34 @@
           79.51,
           79.81,
           78.12,
-          76.94
+          76.94,
+          77.87
         ]
       },
       {
         "ticker": "PYPL",
         "company": "PayPal Holdings, Inc.",
-        "price": 57.51,
-        "day_%": -0.6564191952352724,
-        "score": 64.1,
+        "price": 57.84,
+        "day_%": 0.5738164505060096,
+        "score": 62.3,
         "action": "Accumulate",
         "quality_grade": "B",
-        "rsi": 49.8,
+        "rsi": 51.1,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": -0.8,
+        "analyst_upside_%": -1.3,
         "rel_strength": {
-          "vs_spy": 13.4,
-          "vs_sector": 10.6,
+          "vs_spy": 13.5,
+          "vs_sector": 9.4,
           "sector": "Financial Services",
           "sector_etf": "XLF"
         },
         "subscores": {
-          "technical": 73.0,
+          "technical": 68.0,
           "fundamental": 79.0,
           "options": 50.0,
           "momentum": 62.0,
-          "sentiment": 42.7
+          "sentiment": 42.6
         },
         "sentiment_detail": {
           "coverage": 0.84,
@@ -3201,7 +3209,7 @@
               ]
             },
             "targets": {
-              "score": -1.9,
+              "score": -3.3,
               "confidence": 0.62,
               "why": [
                 "-1% to the $57.08 mean target",
@@ -3245,33 +3253,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 57.5099983215332,
-          "display_date": "2026-12-04"
+          "display_close": 57.84000015258789,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.808,
+          "position_in_range": 0.822,
           "range_low": 38.64,
           "range_high": 62.0,
-          "net_move_%": -0.2,
+          "net_move_%": -0.0,
           "range_width_%": 60.4,
-          "trend_r2": 0.091,
+          "trend_r2": 0.101,
           "midline_crossings": 6,
           "action": "wait",
           "entry_target": 46.82,
-          "upside_to_range_high_%": 7.8,
+          "upside_to_range_high_%": 7.2,
           "typical_wait_sessions": 17,
-          "reason": "Sideways for the window and already 81% of the way up its $38.64-$62.00 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $46.82. It has revisited that area roughly every 17 sessions.",
+          "reason": "Sideways for the window and already 82% of the way up its $38.64-$62.00 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $46.82. It has revisited that area roughly every 17 sessions.",
           "factors": [
             "-0% over the window against a 60%-wide range",
-            "trend line explains 9% of the move",
+            "trend line explains 10% of the move",
             "crossed the midline 6 times",
-            "sitting 81% of the way up the range"
+            "sitting 82% of the way up the range"
           ]
         },
         "domain": "Fintech / Crypto",
         "spark": [
-          56.88,
           54.86,
           55.95,
           56.41,
@@ -3300,24 +3307,25 @@
           59.5,
           58.85,
           57.89,
-          57.51
+          57.51,
+          57.84
         ]
       },
       {
         "ticker": "COIN",
         "company": "Coinbase Global, Inc.",
-        "price": 91.32,
-        "day_%": -6.223041414576594,
+        "price": 98.55,
+        "day_%": 7.917217894322191,
         "score": 60.0,
         "action": "Accumulate",
         "quality_grade": "C",
-        "rsi": 27.7,
+        "rsi": 34.6,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 103.2,
+        "analyst_upside_%": 84.9,
         "rel_strength": {
-          "vs_spy": -41.8,
-          "vs_sector": -44.5,
+          "vs_spy": -38.2,
+          "vs_sector": -42.3,
           "sector": "Financial Services",
           "sector_etf": "XLF"
         },
@@ -3326,7 +3334,7 @@
           "fundamental": 61.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 60.6
+          "sentiment": 60.5
         },
         "sentiment_detail": {
           "coverage": 0.76,
@@ -3342,8 +3350,8 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+103% to the $185.55 mean target",
-                "but targets range $110\u2013$280 \u2014 little agreement"
+                "+85% to the $182.21 mean target",
+                "but targets range $85\u2013$280 \u2014 little agreement"
               ]
             },
             "revisions": {
@@ -3368,11 +3376,11 @@
               ]
             },
             "news": {
-              "score": 25.0,
-              "confidence": 0.17,
+              "score": 12.5,
+              "confidence": 0.08,
               "why": [
-                "10 recent headlines lean positive (2 positive / 0 negative words)",
-                "e.g. \"Mark Cuban Admits \u201cI Was Wrong\u201d on Crypto. That\u2019s a Problem for Coinba\""
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
+                "e.g. \"Coinbase Global\u2019s Prediction Markets Hit $200 Million Run Rate as It E\""
               ]
             }
           }
@@ -3382,13 +3390,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 91.31999969482422,
-          "display_date": "2026-12-04"
+          "display_close": 98.55000305175781,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Fintech / Crypto",
         "spark": [
-          164.45,
           159.6,
           161.09,
           162.32,
@@ -3417,24 +3424,25 @@
           109.59,
           108.1,
           97.38,
-          91.32
+          91.32,
+          98.55
         ]
       },
       {
         "ticker": "HOOD",
         "company": "Robinhood Markets, Inc.",
-        "price": 69.06,
-        "day_%": -5.655737106895951,
+        "price": 69.09,
+        "day_%": 0.043438720471170915,
         "score": 59.6,
         "action": "Hold",
         "quality_grade": "A",
-        "rsi": 38.9,
+        "rsi": 39.0,
         "above_ema200": false,
         "cycle": "bear",
         "analyst_upside_%": 77.6,
         "rel_strength": {
-          "vs_spy": -33.8,
-          "vs_sector": -36.6,
+          "vs_spy": -33.0,
+          "vs_sector": -37.1,
           "sector": "Financial Services",
           "sector_etf": "XLF"
         },
@@ -3443,7 +3451,7 @@
           "fundamental": 83.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 61.9
+          "sentiment": 62.0
         },
         "sentiment_detail": {
           "coverage": 0.76,
@@ -3485,11 +3493,11 @@
               ]
             },
             "news": {
-              "score": -12.5,
+              "score": 12.5,
               "confidence": 0.08,
               "why": [
-                "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Morgan Stanley sends sharp warning on Circle, Coinbase\""
+                "10 recent headlines lean mixed (1 positive / 0 negative words)",
+                "e.g. \"Robinhood Aims to Win Millionaire Investors With New Private Client Se\""
               ]
             }
           }
@@ -3499,13 +3507,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 69.05999755859375,
-          "display_date": "2026-12-04"
+          "display_close": 69.08999633789062,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Fintech / Crypto",
         "spark": [
-          95.07,
           92.84,
           94.56,
           91.43,
@@ -3534,173 +3541,36 @@
           73.83,
           75.42,
           73.2,
-          69.06
+          69.06,
+          69.09
         ]
       }
     ],
     "Enterprise Software": [
       {
-        "ticker": "CRM",
-        "company": "Salesforce, Inc.",
-        "price": 180.23,
-        "day_%": -1.449042587773078,
-        "score": 68.3,
-        "action": "Accumulate",
-        "quality_grade": "A",
-        "rsi": 29.6,
-        "above_ema200": false,
-        "cycle": "bull",
-        "analyst_upside_%": 41.2,
-        "rel_strength": {
-          "vs_spy": -20.5,
-          "vs_sector": -11.7,
-          "sector": "Technology",
-          "sector_etf": "XLK"
-        },
-        "subscores": {
-          "technical": 60.0,
-          "fundamental": 92.0,
-          "options": 50.0,
-          "momentum": 50.0,
-          "sentiment": 67.3
-        },
-        "sentiment_detail": {
-          "coverage": 0.77,
-          "sources": {
-            "consensus": {
-              "score": 65.5,
-              "confidence": 1.0,
-              "why": [
-                "strong buy consensus (1.69) from 50 analysts"
-              ]
-            },
-            "targets": {
-              "score": 100.0,
-              "confidence": 0.2,
-              "why": [
-                "+41% to the $254.55 mean target",
-                "but targets range $165\u2013$475 \u2014 little agreement"
-              ]
-            },
-            "revisions": {
-              "score": 18.2,
-              "confidence": 1.0,
-              "why": [
-                "ratings upgraded: 2.27 \u2192 2.18 over the last quarter"
-              ]
-            },
-            "insiders": {
-              "score": -9.7,
-              "confidence": 1.0,
-              "why": [
-                "insiders net sellers (197,177 sold vs 107,253 bought) \u2014 weak evidence, selling has many innocent reasons across 32 open-market transactions"
-              ]
-            },
-            "short_interest": {
-              "score": 33.1,
-              "confidence": 0.8,
-              "why": [
-                "3.2% of float short",
-                "short base shrank 21% month over month"
-              ]
-            },
-            "news": {
-              "score": -12.5,
-              "confidence": 0.25,
-              "why": [
-                "10 recent headlines lean mixed (1 positive / 2 negative words)",
-                "e.g. \"What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?\""
-              ]
-            }
-          }
-        },
-        "quality": {
-          "data_quality": "ok",
-          "bars": 260,
-          "dropped": 0,
-          "flags": [],
-          "display_close": 180.22999572753906,
-          "display_date": "2026-12-04"
-        },
-        "entry_timing": {
-          "regime": "lateral",
-          "position_in_range": 0.265,
-          "range_low": 149.86,
-          "range_high": 264.42,
-          "net_move_%": -10.2,
-          "range_width_%": 76.4,
-          "trend_r2": 0.001,
-          "midline_crossings": 7,
-          "action": "buy_zone",
-          "entry_target": 189.95,
-          "upside_to_range_high_%": 46.7,
-          "typical_wait_sessions": 20,
-          "reason": "Sideways for the window and trading in the bottom 27% of its $149.86-$264.42 range. This is where a range-bound name is worth buying \u2014 about 47% back to the top of the range.",
-          "factors": [
-            "-10% over the window against a 76%-wide range",
-            "trend line explains 0% of the move",
-            "crossed the midline 7 times",
-            "sitting 27% of the way up the range"
-          ]
-        },
-        "domain": "Enterprise Software",
-        "spark": [
-          248.57,
-          247.61,
-          240.89,
-          242.11,
-          230.9,
-          229.17,
-          226.18,
-          222.2,
-          227.11,
-          222.41,
-          213.65,
-          214.94,
-          213.48,
-          218.01,
-          217.57,
-          217.84,
-          214.83,
-          194.52,
-          190.4,
-          183.31,
-          180.62,
-          185.46,
-          193.26,
-          197.21,
-          198.21,
-          193.56,
-          194.49,
-          192.37,
-          182.88,
-          180.23
-        ]
-      },
-      {
         "ticker": "NOW",
         "company": "ServiceNow, Inc.",
-        "price": 84.46,
-        "day_%": -3.7492887926237533,
-        "score": 65.9,
+        "price": 83.49,
+        "day_%": -1.1484741075274916,
+        "score": 68.7,
         "action": "Accumulate",
         "quality_grade": "B",
-        "rsi": 25.4,
+        "rsi": 24.6,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 81.6,
+        "analyst_upside_%": 82.8,
         "rel_strength": {
-          "vs_spy": -30.4,
-          "vs_sector": -21.6,
+          "vs_spy": -31.4,
+          "vs_sector": -20.8,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
         "subscores": {
-          "technical": 65.0,
+          "technical": 73.0,
           "fundamental": 79.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 66.0
+          "sentiment": 65.9
         },
         "sentiment_detail": {
           "coverage": 0.7,
@@ -3716,7 +3586,7 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+82% to the $153.36 mean target",
+                "+83% to the $152.61 mean target",
                 "but targets range $72\u2013$266 \u2014 little agreement"
               ]
             },
@@ -3743,11 +3613,11 @@
               ]
             },
             "news": {
-              "score": -12.5,
-              "confidence": 0.08,
+              "score": 0.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean mixed (0 positive / 1 negative words)",
-                "e.g. \"Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed\""
+                "10 recent headlines lean mixed (1 positive / 1 negative words)",
+                "e.g. \"ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst \""
               ]
             }
           }
@@ -3757,13 +3627,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 84.45999908447266,
-          "display_date": "2026-12-04"
+          "display_close": 83.48999786376953,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Enterprise Software",
         "spark": [
-          158.96,
           158.18,
           154.78,
           150.13,
@@ -3792,24 +3661,163 @@
           90.58,
           90.04,
           87.75,
-          84.46
+          84.46,
+          83.49
+        ]
+      },
+      {
+        "ticker": "CRM",
+        "company": "Salesforce, Inc.",
+        "price": 180.21,
+        "day_%": -0.011090836234659406,
+        "score": 68.5,
+        "action": "Accumulate",
+        "quality_grade": "A",
+        "rsi": 29.6,
+        "above_ema200": false,
+        "cycle": "bull",
+        "analyst_upside_%": 41.3,
+        "rel_strength": {
+          "vs_spy": -21.5,
+          "vs_sector": -10.9,
+          "sector": "Technology",
+          "sector_etf": "XLK"
+        },
+        "subscores": {
+          "technical": 60.0,
+          "fundamental": 92.0,
+          "options": 50.0,
+          "momentum": 50.0,
+          "sentiment": 68.1
+        },
+        "sentiment_detail": {
+          "coverage": 0.77,
+          "sources": {
+            "consensus": {
+              "score": 65.5,
+              "confidence": 1.0,
+              "why": [
+                "strong buy consensus (1.69) from 50 analysts"
+              ]
+            },
+            "targets": {
+              "score": 100.0,
+              "confidence": 0.2,
+              "why": [
+                "+41% to the $254.71 mean target",
+                "but targets range $165\u2013$475 \u2014 little agreement"
+              ]
+            },
+            "revisions": {
+              "score": 21.8,
+              "confidence": 1.0,
+              "why": [
+                "ratings upgraded: 2.27 \u2192 2.16 over the last quarter"
+              ]
+            },
+            "insiders": {
+              "score": -9.7,
+              "confidence": 1.0,
+              "why": [
+                "insiders net sellers (197,177 sold vs 107,253 bought) \u2014 weak evidence, selling has many innocent reasons across 32 open-market transactions"
+              ]
+            },
+            "short_interest": {
+              "score": 33.1,
+              "confidence": 0.8,
+              "why": [
+                "3.2% of float short",
+                "short base shrank 21% month over month"
+              ]
+            },
+            "news": {
+              "score": 12.5,
+              "confidence": 0.25,
+              "why": [
+                "10 recent headlines lean mixed (2 positive / 1 negative words)",
+                "e.g. \"The Children\u2019s Place bankruptcy leaves customers in a bind\""
+              ]
+            }
+          }
+        },
+        "quality": {
+          "data_quality": "ok",
+          "bars": 260,
+          "dropped": 0,
+          "flags": [],
+          "display_close": 180.2100067138672,
+          "display_date": "2026-12-07"
+        },
+        "entry_timing": {
+          "regime": "lateral",
+          "position_in_range": 0.265,
+          "range_low": 149.86,
+          "range_high": 264.42,
+          "net_move_%": -10.6,
+          "range_width_%": 76.4,
+          "trend_r2": 0.001,
+          "midline_crossings": 7,
+          "action": "buy_zone",
+          "entry_target": 189.95,
+          "upside_to_range_high_%": 46.7,
+          "typical_wait_sessions": 20,
+          "reason": "Sideways for the window and trading in the bottom 26% of its $149.86-$264.42 range. This is where a range-bound name is worth buying \u2014 about 47% back to the top of the range.",
+          "factors": [
+            "-11% over the window against a 76%-wide range",
+            "trend line explains 0% of the move",
+            "crossed the midline 7 times",
+            "sitting 26% of the way up the range"
+          ]
+        },
+        "domain": "Enterprise Software",
+        "spark": [
+          247.61,
+          240.89,
+          242.11,
+          230.9,
+          229.17,
+          226.18,
+          222.2,
+          227.11,
+          222.41,
+          213.65,
+          214.94,
+          213.48,
+          218.01,
+          217.57,
+          217.84,
+          214.83,
+          194.52,
+          190.4,
+          183.31,
+          180.62,
+          185.46,
+          193.26,
+          197.21,
+          198.21,
+          193.56,
+          194.49,
+          192.37,
+          182.88,
+          180.23,
+          180.21
         ]
       },
       {
         "ticker": "SNOW",
         "company": "Snowflake Inc.",
-        "price": 293.19,
-        "day_%": 3.377884272293296,
+        "price": 282.53,
+        "day_%": -3.6358687449582345,
         "score": 64.4,
         "action": "Accumulate",
         "quality_grade": "D",
-        "rsi": 50.7,
+        "rsi": 46.4,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 46.5,
+        "analyst_upside_%": 52.0,
         "rel_strength": {
-          "vs_spy": -5.8,
-          "vs_sector": 3.0,
+          "vs_spy": -8.5,
+          "vs_sector": 2.1,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -3818,30 +3826,30 @@
           "fundamental": 53.0,
           "options": 50.0,
           "momentum": 66.0,
-          "sentiment": 69.3
+          "sentiment": 69.1
         },
         "sentiment_detail": {
           "coverage": 0.84,
           "sources": {
             "consensus": {
-              "score": 80.4,
+              "score": 81.4,
               "confidence": 1.0,
               "why": [
-                "strong buy consensus (1.39) from 46 analysts"
+                "strong buy consensus (1.37) from 46 analysts"
               ]
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.56,
+              "confidence": 0.54,
               "why": [
-                "+46% to the $429.52 mean target"
+                "+52% to the $429.50 mean target"
               ]
             },
             "revisions": {
-              "score": 15.8,
+              "score": 11.8,
               "confidence": 1.0,
               "why": [
-                "ratings upgraded: 1.98 \u2192 1.90 over the last quarter"
+                "ratings upgraded: 1.98 \u2192 1.92 over the last quarter"
               ]
             },
             "insiders": {
@@ -3860,11 +3868,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
+              "score": 37.5,
               "confidence": 0.25,
               "why": [
-                "10 recent headlines lean mixed (2 positive / 1 negative words)",
-                "e.g. \"What Snowflake's Planned Billions in Azure Spending Say About Growth\""
+                "10 recent headlines lean positive (3 positive / 0 negative words)",
+                "e.g. \"Snowflake Look Attractive to Cash-Secured Put Sellers After Its Strong\""
               ]
             }
           }
@@ -3874,13 +3882,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 293.19000244140625,
-          "display_date": "2026-12-04"
+          "display_close": 282.5299987792969,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Enterprise Software",
         "spark": [
-          325.43,
           334.95,
           337.42,
           339.91,
@@ -3909,24 +3916,25 @@
           299.72,
           298.75,
           283.61,
-          293.19
+          293.19,
+          282.53
         ]
       },
       {
         "ticker": "PANW",
         "company": "Palo Alto Networks, Inc.",
-        "price": 466.61,
-        "day_%": 1.0175102622135885,
-        "score": 62.0,
+        "price": 455.14,
+        "day_%": -2.458149431689309,
+        "score": 62.2,
         "action": "Accumulate",
         "quality_grade": "B",
-        "rsi": 74.6,
+        "rsi": 70.3,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": -10.7,
+        "analyst_upside_%": -8.0,
         "rel_strength": {
-          "vs_spy": 43.1,
-          "vs_sector": 51.9,
+          "vs_spy": 43.3,
+          "vs_sector": 53.9,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -3935,10 +3943,10 @@
           "fundamental": 70.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 57.2
+          "sentiment": 58.0
         },
         "sentiment_detail": {
-          "coverage": 0.87,
+          "coverage": 0.85,
           "sources": {
             "consensus": {
               "score": 68.2,
@@ -3948,10 +3956,10 @@
               ]
             },
             "targets": {
-              "score": -26.9,
-              "confidence": 0.65,
+              "score": -19.9,
+              "confidence": 0.63,
               "why": [
-                "-11% to the $416.48 mean target",
+                "-8% to the $418.88 mean target",
                 "already above the mean target \u2014 historically the worst cohort"
               ]
             },
@@ -3979,10 +3987,10 @@
             },
             "news": {
               "score": 0.0,
-              "confidence": 0.5,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean mixed (3 positive / 3 negative words)",
-                "e.g. \"What Could The NSA Quantum Warning Mean For Palo Alto Networks (PANW)?\""
+                "10 recent headlines lean mixed (1 positive / 1 negative words)",
+                "e.g. \"Google Sets Crucial March Deadline After NSA Warning\""
               ]
             }
           }
@@ -3992,13 +4000,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 466.6099853515625,
-          "display_date": "2026-12-04"
+          "display_close": 455.1400146484375,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Enterprise Software",
         "spark": [
-          380.55,
           390.46,
           401.7,
           394.49,
@@ -4027,7 +4034,8 @@
           397.57,
           404.58,
           461.91,
-          466.61
+          466.61,
+          455.14
         ]
       }
     ],
@@ -4035,18 +4043,18 @@
       {
         "ticker": "LLY",
         "company": "Eli Lilly and Company",
-        "price": 1424.07,
-        "day_%": 2.3811061705911065,
-        "score": 71.8,
+        "price": 1428.54,
+        "day_%": 0.3138955909494452,
+        "score": 72.3,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 59.7,
+        "rsi": 60.4,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 4.8,
+        "analyst_upside_%": 4.4,
         "rel_strength": {
-          "vs_spy": 32.2,
-          "vs_sector": 18.4,
+          "vs_spy": 33.8,
+          "vs_sector": 16.9,
           "sector": "Healthcare",
           "sector_etf": "XLV"
         },
@@ -4055,30 +4063,30 @@
           "fundamental": 100.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 56.5
+          "sentiment": 58.6
         },
         "sentiment_detail": {
-          "coverage": 0.87,
+          "coverage": 0.9,
           "sources": {
             "consensus": {
-              "score": 67.7,
+              "score": 68.8,
               "confidence": 1.0,
               "why": [
-                "strong buy consensus (1.65) from 29 analysts"
+                "strong buy consensus (1.62) from 29 analysts"
               ]
             },
             "targets": {
-              "score": 11.9,
+              "score": 11.1,
               "confidence": 0.73,
               "why": [
-                "+5% to the $1491.92 mean target"
+                "+4% to the $1491.92 mean target"
               ]
             },
             "revisions": {
-              "score": -12.5,
+              "score": -11.7,
               "confidence": 1.0,
               "why": [
-                "ratings cut: 2.07 \u2192 2.13 over the last quarter"
+                "ratings cut: 2.07 \u2192 2.12 over the last quarter"
               ]
             },
             "insiders": {
@@ -4097,11 +4105,11 @@
               ]
             },
             "news": {
-              "score": 0.0,
-              "confidence": 0.17,
+              "score": 81.8,
+              "confidence": 0.7,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 1 negative words)",
-                "e.g. \"Everyone Is Watching Eli Lilly\u2019s Weight-Loss Drugs. Few Are Watching I\""
+                "10 recent headlines lean positive (10 positive / 1 negative words)",
+                "e.g. \"Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally\""
               ]
             }
           }
@@ -4111,13 +4119,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 1424.0699462890625,
-          "display_date": "2026-12-04"
+          "display_close": 1428.5400390625,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Healthcare / Pharma",
         "spark": [
-          1271.92,
           1277.59,
           1280.36,
           1286.74,
@@ -4146,24 +4153,25 @@
           1376.94,
           1410.55,
           1390.95,
-          1424.07
+          1424.07,
+          1428.54
         ]
       },
       {
         "ticker": "JNJ",
         "company": "Johnson & Johnson",
-        "price": 268.29,
-        "day_%": 1.4789331983871095,
-        "score": 67.3,
+        "price": 267.91,
+        "day_%": -0.1416395954785893,
+        "score": 67.5,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 47.8,
+        "rsi": 47.4,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 4.3,
+        "analyst_upside_%": 4.5,
         "rel_strength": {
-          "vs_spy": 6.5,
-          "vs_sector": -7.3,
+          "vs_spy": 7.0,
+          "vs_sector": -9.9,
           "sector": "Healthcare",
           "sector_etf": "XLV"
         },
@@ -4172,10 +4180,10 @@
           "fundamental": 85.0,
           "options": 50.0,
           "momentum": 72.0,
-          "sentiment": 54.8
+          "sentiment": 55.2
         },
         "sentiment_detail": {
-          "coverage": 0.88,
+          "coverage": 0.89,
           "sources": {
             "consensus": {
               "score": 50.0,
@@ -4185,7 +4193,7 @@
               ]
             },
             "targets": {
-              "score": 10.9,
+              "score": 11.2,
               "confidence": 0.76,
               "why": [
                 "+4% to the $279.94 mean target"
@@ -4214,11 +4222,11 @@
               ]
             },
             "news": {
-              "score": 50.0,
-              "confidence": 0.33,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (4 positive / 0 negative words)",
-                "e.g. \"4 Healthcare Dividend Stocks for the Week Ahead\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks\""
               ]
             }
           }
@@ -4228,13 +4236,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 268.2900085449219,
-          "display_date": "2026-12-04"
+          "display_close": 267.9100036621094,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Healthcare / Pharma",
         "spark": [
-          262.5,
           264.98,
           267.4,
           269.7,
@@ -4263,24 +4270,25 @@
           265.81,
           267.53,
           264.38,
-          268.29
+          268.29,
+          267.91
         ]
       },
       {
         "ticker": "PFE",
         "company": "Pfizer, Inc.",
-        "price": 28.86,
-        "day_%": 1.9067829143586983,
-        "score": 64.4,
+        "price": 28.92,
+        "day_%": 0.20789835299193338,
+        "score": 63.9,
         "action": "Accumulate",
         "quality_grade": "C",
-        "rsi": 53.3,
+        "rsi": 54.0,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 4.8,
+        "analyst_upside_%": 4.6,
         "rel_strength": {
-          "vs_spy": 11.1,
-          "vs_sector": -2.6,
+          "vs_spy": 11.5,
+          "vs_sector": -5.5,
           "sector": "Healthcare",
           "sector_etf": "XLV"
         },
@@ -4289,10 +4297,10 @@
           "fundamental": 62.0,
           "options": 50.0,
           "momentum": 72.0,
-          "sentiment": 59.0
+          "sentiment": 57.0
         },
         "sentiment_detail": {
-          "coverage": 0.87,
+          "coverage": 0.81,
           "sources": {
             "consensus": {
               "score": 26.8,
@@ -4302,7 +4310,7 @@
               ]
             },
             "targets": {
-              "score": 12.1,
+              "score": 11.6,
               "confidence": 0.79,
               "why": [
                 "+5% to the $30.26 mean target"
@@ -4316,10 +4324,10 @@
               ]
             },
             "insiders": {
-              "score": 89.1,
-              "confidence": 0.71,
+              "score": 91.2,
+              "confidence": 0.3,
               "why": [
-                "insiders net buyers (134,320 bought vs 7,778 sold) across 7 open-market transactions"
+                "insiders net buyers (114,863 bought vs 5,278 sold) \u2014 summary figures, which include option exercises and grants"
               ]
             },
             "short_interest": {
@@ -4331,11 +4339,11 @@
               ]
             },
             "news": {
-              "score": -12.5,
-              "confidence": 0.58,
+              "score": 0.0,
+              "confidence": 0.5,
               "why": [
-                "10 recent headlines lean mixed (3 positive / 4 negative words)",
-                "e.g. \"Warning for Moderna: Trump\u2019s FDA Launches a Review of mRNA Standards a\""
+                "10 recent headlines lean mixed (3 positive / 3 negative words)",
+                "e.g. \"I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks\""
               ]
             }
           }
@@ -4345,13 +4353,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 28.860000610351562,
-          "display_date": "2026-12-04"
+          "display_close": 28.920000076293945,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Healthcare / Pharma",
         "spark": [
-          29.6,
           29.36,
           29.37,
           29.03,
@@ -4380,24 +4387,25 @@
           28.27,
           28.61,
           28.32,
-          28.86
+          28.86,
+          28.92
         ]
       },
       {
         "ticker": "UNH",
         "company": "UnitedHealth Group Incorporated",
-        "price": 362.16,
-        "day_%": -0.22315826538547268,
-        "score": 59.2,
+        "price": 358.6,
+        "day_%": -0.3445948885600383,
+        "score": 59.0,
         "action": "Hold",
         "quality_grade": "C",
-        "rsi": 44.8,
+        "rsi": 44.2,
         "above_ema200": false,
         "cycle": "bull",
-        "analyst_upside_%": 30.8,
+        "analyst_upside_%": 32.1,
         "rel_strength": {
-          "vs_spy": -0.9,
-          "vs_sector": -14.7,
+          "vs_spy": 1.4,
+          "vs_sector": -15.5,
           "sector": "Healthcare",
           "sector_etf": "XLV"
         },
@@ -4405,8 +4413,8 @@
           "technical": 53.0,
           "fundamental": 60.0,
           "options": 50.0,
-          "momentum": 60.0,
-          "sentiment": 70.5
+          "momentum": 54.0,
+          "sentiment": 71.1
         },
         "sentiment_detail": {
           "coverage": 0.76,
@@ -4419,10 +4427,10 @@
               ]
             },
             "targets": {
-              "score": 77.0,
-              "confidence": 0.76,
+              "score": 80.2,
+              "confidence": 0.75,
               "why": [
-                "+31% to the $473.69 mean target"
+                "+32% to the $473.69 mean target"
               ]
             },
             "revisions": {
@@ -4448,11 +4456,11 @@
               ]
             },
             "news": {
-              "score": 50.0,
-              "confidence": 0.33,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (4 positive / 0 negative words)",
-                "e.g. \"4 Healthcare Dividend Stocks for the Week Ahead\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?\""
               ]
             }
           }
@@ -4462,42 +4470,42 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 362.1600036621094,
-          "display_date": "2026-12-04"
+          "display_close": 358.6000061035156,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Healthcare / Pharma",
         "spark": [
-          418.09,
-          410.7,
-          410.39,
-          407.1,
-          410.91,
-          406.97,
-          400.44,
-          404.44,
+          408.07,
+          407.76,
+          404.49,
+          408.28,
+          404.36,
+          397.87,
+          401.85,
+          406.76,
+          393.19,
+          391.63,
+          395.07,
+          402.52,
+          400.36,
+          402.53,
+          404.85,
           409.38,
-          395.72,
-          394.15,
-          397.62,
-          405.12,
-          402.94,
-          405.13,
-          407.46,
-          412.02,
-          389.68,
-          349.91,
-          330.48,
-          339.85,
-          336.08,
-          341.88,
-          346.19,
-          351.41,
-          355.13,
-          350.6,
-          359.25,
-          362.97,
-          362.16
+          387.18,
+          347.67,
+          328.36,
+          337.67,
+          333.93,
+          339.69,
+          343.97,
+          349.16,
+          352.86,
+          348.35,
+          356.95,
+          360.64,
+          359.84,
+          358.6
         ]
       }
     ],
@@ -4505,18 +4513,18 @@
       {
         "ticker": "LMT",
         "company": "Lockheed Martin Corporation",
-        "price": 627.11,
-        "day_%": 1.4281483528958825,
-        "score": 71.3,
+        "price": 618.24,
+        "day_%": -1.4144241559500785,
+        "score": 71.5,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 64.1,
+        "rsi": 59.9,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 5.4,
+        "analyst_upside_%": 6.9,
         "rel_strength": {
-          "vs_spy": 24.2,
-          "vs_sector": 21.4,
+          "vs_spy": 24.3,
+          "vs_sector": 22.7,
           "sector": "Industrials",
           "sector_etf": "XLI"
         },
@@ -4525,10 +4533,10 @@
           "fundamental": 84.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 63.5
+          "sentiment": 64.1
         },
         "sentiment_detail": {
-          "coverage": 0.76,
+          "coverage": 0.77,
           "sources": {
             "consensus": {
               "score": 44.2,
@@ -4538,10 +4546,10 @@
               ]
             },
             "targets": {
-              "score": 13.5,
+              "score": 17.2,
               "confidence": 0.73,
               "why": [
-                "+5% to the $660.86 mean target"
+                "+7% to the $660.86 mean target"
               ]
             },
             "revisions": {
@@ -4567,11 +4575,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
-              "confidence": 0.08,
+              "score": 37.5,
+              "confidence": 0.25,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"Musk Calls \u201ca $2 Trillion Budget Deficit\u201d Every Year \u201cPretty Significa\""
+                "10 recent headlines lean positive (3 positive / 0 negative words)",
+                "e.g. \"Blue Origin raises $10B at valuation north of $140B in first outside f\""
               ]
             }
           }
@@ -4581,33 +4589,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 627.1099853515625,
-          "display_date": "2026-12-04"
+          "display_close": 618.239990234375,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.836,
-          "range_low": 437.78,
+          "position_in_range": 0.793,
+          "range_low": 441.54,
           "range_high": 664.23,
-          "net_move_%": 8.1,
-          "range_width_%": 51.7,
-          "trend_r2": 0.01,
+          "net_move_%": 7.0,
+          "range_width_%": 50.4,
+          "trend_r2": 0.008,
           "midline_crossings": 7,
           "action": "wait",
-          "entry_target": 517.04,
-          "upside_to_range_high_%": 5.9,
-          "typical_wait_sessions": 46,
-          "reason": "Sideways for the window and already 84% of the way up its $437.78-$664.23 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $517.04. It has revisited that area roughly every 46 sessions.",
+          "entry_target": 519.48,
+          "upside_to_range_high_%": 7.4,
+          "typical_wait_sessions": 43,
+          "reason": "Sideways for the window and already 79% of the way up its $441.54-$664.23 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $519.48. It has revisited that area roughly every 43 sessions.",
           "factors": [
-            "+8% over the window against a 52%-wide range",
+            "+7% over the window against a 50%-wide range",
             "trend line explains 1% of the move",
             "crossed the midline 7 times",
-            "sitting 84% of the way up the range"
+            "sitting 79% of the way up the range"
           ]
         },
         "domain": "Defense / Aerospace",
         "spark": [
-          600.62,
           631.46,
           619.32,
           626.04,
@@ -4636,24 +4643,25 @@
           599.25,
           606.65,
           618.28,
-          627.11
+          627.11,
+          618.24
         ]
       },
       {
         "ticker": "RTX",
         "company": "RTX Corporation",
-        "price": 206.26,
-        "day_%": 0.3747087415876729,
-        "score": 68.0,
+        "price": 203.16,
+        "day_%": -1.502953033688664,
+        "score": 68.2,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 64.7,
+        "rsi": 58.5,
         "above_ema200": true,
         "cycle": "bear",
-        "analyst_upside_%": 10.5,
+        "analyst_upside_%": 12.2,
         "rel_strength": {
-          "vs_spy": 9.7,
-          "vs_sector": 6.9,
+          "vs_spy": 8.8,
+          "vs_sector": 7.2,
           "sector": "Industrials",
           "sector_etf": "XLI"
         },
@@ -4662,7 +4670,7 @@
           "fundamental": 86.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 56.5
+          "sentiment": 57.3
         },
         "sentiment_detail": {
           "coverage": 0.91,
@@ -4675,10 +4683,10 @@
               ]
             },
             "targets": {
-              "score": 26.2,
+              "score": 30.4,
               "confidence": 0.88,
               "why": [
-                "+10% to the $227.88 mean target"
+                "+12% to the $227.88 mean target"
               ]
             },
             "revisions": {
@@ -4704,11 +4712,11 @@
               ]
             },
             "news": {
-              "score": 50.0,
-              "confidence": 0.33,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (4 positive / 0 negative words)",
-                "e.g. \"Can Tomahawk Production Expansion Support L3Harris' Growth?\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"Can AI-Powered Air Traffic Control Solutions Drive ACHR's Growth?\""
               ]
             }
           }
@@ -4718,33 +4726,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 206.25999450683594,
-          "display_date": "2026-12-04"
+          "display_close": 203.16000366210938,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.672,
+          "position_in_range": 0.617,
           "range_low": 168.63,
           "range_high": 224.64,
           "net_move_%": 1.5,
           "range_width_%": 33.2,
-          "trend_r2": 0.085,
+          "trend_r2": 0.081,
           "midline_crossings": 25,
           "action": "wait",
           "entry_target": 188.23,
-          "upside_to_range_high_%": 8.9,
+          "upside_to_range_high_%": 10.6,
           "typical_wait_sessions": 53,
-          "reason": "Sideways for the window and already 67% of the way up its $168.63-$224.64 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $188.23. It has revisited that area roughly every 53 sessions.",
+          "reason": "Sideways for the window, mid-range at 62%. Neither cheap nor extended \u2014 a patient entry near $188.23 is worth more than the 11% left to the top of the range.",
           "factors": [
             "+2% over the window against a 33%-wide range",
             "trend line explains 8% of the move",
             "crossed the midline 25 times",
-            "sitting 67% of the way up the range"
+            "sitting 62% of the way up the range"
           ]
         },
         "domain": "Defense / Aerospace",
         "spark": [
-          190.29,
           196.73,
           193.87,
           195.1,
@@ -4773,56 +4780,57 @@
           200.21,
           203.76,
           205.49,
-          206.26
+          206.26,
+          203.16
         ]
       },
       {
         "ticker": "NOC",
         "company": "Northrop Grumman Corporation",
-        "price": 586.8,
-        "day_%": 0.19978192722389104,
-        "score": 59.6,
-        "action": "Hold",
+        "price": 575.09,
+        "day_%": -1.9955625734660782,
+        "score": 63.4,
+        "action": "Accumulate",
         "quality_grade": "C",
-        "rsi": 70.8,
+        "rsi": 62.7,
         "above_ema200": true,
         "cycle": "bear",
-        "analyst_upside_%": 8.8,
+        "analyst_upside_%": 11.0,
         "rel_strength": {
-          "vs_spy": 18.8,
-          "vs_sector": 15.9,
+          "vs_spy": 16.9,
+          "vs_sector": 15.4,
           "sector": "Industrials",
           "sector_etf": "XLI"
         },
         "subscores": {
-          "technical": 55.0,
+          "technical": 67.0,
           "fundamental": 67.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 58.8
+          "sentiment": 57.1
         },
         "sentiment_detail": {
           "coverage": 0.78,
           "sources": {
             "consensus": {
-              "score": 55.6,
+              "score": 53.7,
               "confidence": 1.0,
               "why": [
-                "buy consensus (1.89) from 25 analysts"
+                "buy consensus (1.93) from 25 analysts"
               ]
             },
             "targets": {
-              "score": 21.9,
+              "score": 27.5,
               "confidence": 0.67,
               "why": [
-                "+9% to the $638.24 mean target"
+                "+11% to the $638.24 mean target"
               ]
             },
             "revisions": {
-              "score": -16.7,
+              "score": -31.5,
               "confidence": 1.0,
               "why": [
-                "ratings cut: 2.25 \u2192 2.33 over the last quarter"
+                "ratings cut: 2.25 \u2192 2.41 over the last quarter"
               ]
             },
             "insiders": {
@@ -4841,11 +4849,11 @@
               ]
             },
             "news": {
-              "score": 50.0,
-              "confidence": 0.33,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (4 positive / 0 negative words)",
-                "e.g. \"Northrop Grumman expands Apopka site with $70 million microchip invest\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"Northrop Grumman Raised Its Quarterly Dividend Nearly 7%. Here\u2019s How M\""
               ]
             }
           }
@@ -4855,13 +4863,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 586.7999877929688,
-          "display_date": "2026-12-04"
+          "display_close": 575.0900268554688,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Defense / Aerospace",
         "spark": [
-          549.01,
           562.92,
           548.8,
           550.34,
@@ -4890,7 +4897,8 @@
           554.95,
           565.61,
           585.63,
-          586.8
+          586.8,
+          575.09
         ]
       }
     ],
@@ -4898,18 +4906,18 @@
       {
         "ticker": "LUNR",
         "company": "Intuitive Machines, Inc.",
-        "price": 10.47,
-        "day_%": -6.850529535311149,
-        "score": 54.6,
+        "price": 9.87,
+        "day_%": -5.730662523086979,
+        "score": 53.8,
         "action": "Hold",
         "quality_grade": "C",
-        "rsi": 47.3,
+        "rsi": 44.0,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 131.8,
+        "analyst_upside_%": 145.9,
         "rel_strength": {
-          "vs_spy": -23.2,
-          "vs_sector": -26.0,
+          "vs_spy": -25.6,
+          "vs_sector": -27.2,
           "sector": "Industrials",
           "sector_etf": "XLI"
         },
@@ -4917,8 +4925,8 @@
           "technical": 47.0,
           "fundamental": 61.0,
           "options": 50.0,
-          "momentum": 54.0,
-          "sentiment": 61.0
+          "momentum": 38.0,
+          "sentiment": 60.6
         },
         "sentiment_detail": {
           "coverage": 0.74,
@@ -4934,7 +4942,7 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+132% to the $24.27 mean target",
+                "+146% to the $24.27 mean target",
                 "but targets range $13\u2013$38 \u2014 little agreement"
               ]
             },
@@ -4960,10 +4968,10 @@
               ]
             },
             "news": {
-              "score": 62.5,
-              "confidence": 0.42,
+              "score": 50.0,
+              "confidence": 0.33,
               "why": [
-                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "10 recent headlines lean positive (4 positive / 0 negative words)",
                 "e.g. \"Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Exten\""
               ]
             }
@@ -4974,13 +4982,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 10.470000267028809,
-          "display_date": "2026-12-04"
+          "display_close": 9.869999885559082,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Space",
         "spark": [
-          10.52,
           10.48,
           11.56,
           11.59,
@@ -5009,24 +5016,25 @@
           11.42,
           11.27,
           11.24,
-          10.47
+          10.47,
+          9.87
         ]
       },
       {
         "ticker": "RKLB",
         "company": "Rocket Lab Corporation",
-        "price": 55.93,
-        "day_%": -6.9848672681407304,
+        "price": 54.49,
+        "day_%": -2.574644410605745,
         "score": 49.8,
         "action": "Hold",
         "quality_grade": "D",
-        "rsi": 50.4,
+        "rsi": 48.6,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 61.5,
+        "analyst_upside_%": 65.8,
         "rel_strength": {
-          "vs_spy": -4.5,
-          "vs_sector": -7.4,
+          "vs_spy": -7.8,
+          "vs_sector": -9.4,
           "sector": "Industrials",
           "sector_etf": "XLI"
         },
@@ -5035,10 +5043,10 @@
           "fundamental": 43.0,
           "options": 50.0,
           "momentum": 60.0,
-          "sentiment": 58.5
+          "sentiment": 58.3
         },
         "sentiment_detail": {
-          "coverage": 0.77,
+          "coverage": 0.76,
           "sources": {
             "consensus": {
               "score": 61.4,
@@ -5049,9 +5057,9 @@
             },
             "targets": {
               "score": 100.0,
-              "confidence": 0.22,
+              "confidence": 0.2,
               "why": [
-                "+61% to the $90.32 mean target",
+                "+66% to the $90.32 mean target",
                 "but targets range $40\u2013$127 \u2014 little agreement"
               ]
             },
@@ -5081,7 +5089,7 @@
               "confidence": 0.17,
               "why": [
                 "10 recent headlines lean negative (0 positive / 2 negative words)",
-                "e.g. \"Rocket Lab\u2019s Neutron Delay Puts Jim Cramer\u2019s Speculative Pick to the T\""
+                "e.g. \"Musk Says Starship Stacking Will Be \u201cFully Automated\u201d and Cut to Under\""
               ]
             }
           }
@@ -5091,13 +5099,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 55.93000030517578,
-          "display_date": "2026-12-04"
+          "display_close": 54.4900016784668,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Space",
         "spark": [
-          52.6,
           53.82,
           58.31,
           58.6,
@@ -5126,24 +5133,25 @@
           58.19,
           58.56,
           60.13,
-          55.93
+          55.93,
+          54.49
         ]
       },
       {
         "ticker": "ASTS",
         "company": "AST SpaceMobile, Inc.",
-        "price": 27.94,
-        "day_%": -8.061858850926297,
+        "price": 26.89,
+        "day_%": -3.7580569947709024,
         "score": 49.6,
         "action": "Hold",
         "quality_grade": "D",
-        "rsi": 41.1,
+        "rsi": 39.4,
         "above_ema200": false,
         "cycle": "bear",
-        "analyst_upside_%": 99.3,
+        "analyst_upside_%": 107.1,
         "rel_strength": {
-          "vs_spy": -48.1,
-          "vs_sector": -39.3,
+          "vs_spy": -49.5,
+          "vs_sector": -38.9,
           "sector": "Technology",
           "sector_etf": "XLK"
         },
@@ -5152,7 +5160,7 @@
           "fundamental": 49.0,
           "options": 50.0,
           "momentum": 38.0,
-          "sentiment": 56.0
+          "sentiment": 55.9
         },
         "sentiment_detail": {
           "coverage": 0.73,
@@ -5168,7 +5176,7 @@
               "score": 100.0,
               "confidence": 0.2,
               "why": [
-                "+99% to the $55.68 mean target",
+                "+107% to the $55.68 mean target",
                 "but targets range $30\u2013$108 \u2014 little agreement"
               ]
             },
@@ -5195,11 +5203,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
+              "score": -12.5,
               "confidence": 0.08,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Exten\""
+                "10 recent headlines lean mixed (0 positive / 1 negative words)",
+                "e.g. \"Musk Says Starship Stacking Will Be \u201cFully Automated\u201d and Cut to Under\""
               ]
             }
           }
@@ -5209,13 +5217,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 27.940000534057617,
-          "display_date": "2026-12-04"
+          "display_close": 26.889999389648438,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Space",
         "spark": [
-          39.79,
           39.45,
           41.96,
           42.3,
@@ -5244,7 +5251,8 @@
           29.55,
           30.13,
           30.39,
-          27.94
+          27.94,
+          26.89
         ]
       }
     ],
@@ -5252,18 +5260,18 @@
       {
         "ticker": "COST",
         "company": "Costco Wholesale Corporation",
-        "price": 1105.04,
-        "day_%": 0.8929413298827401,
-        "score": 65.3,
+        "price": 1096.73,
+        "day_%": -0.75201425287722,
+        "score": 65.5,
         "action": "Accumulate",
         "quality_grade": "A",
-        "rsi": 69.5,
+        "rsi": 65.5,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": -0.4,
+        "analyst_upside_%": 0.3,
         "rel_strength": {
-          "vs_spy": 31.3,
-          "vs_sector": 15.9,
+          "vs_spy": 30.4,
+          "vs_sector": 14.0,
           "sector": "Consumer Defensive",
           "sector_etf": "XLP"
         },
@@ -5272,10 +5280,10 @@
           "fundamental": 84.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 46.3
+          "sentiment": 47.4
         },
         "sentiment_detail": {
-          "coverage": 0.51,
+          "coverage": 0.53,
           "sources": {
             "consensus": {
               "score": 0.0,
@@ -5285,11 +5293,10 @@
               ]
             },
             "targets": {
-              "score": -0.9,
+              "score": 0.7,
               "confidence": 0.75,
               "why": [
-                "-0% to the $1101.17 mean target",
-                "already above the mean target \u2014 historically the worst cohort"
+                "+0% to the $1099.75 mean target"
               ]
             },
             "revisions": {
@@ -5315,11 +5322,11 @@
               ]
             },
             "news": {
-              "score": 25.0,
-              "confidence": 0.17,
+              "score": 37.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean positive (2 positive / 0 negative words)",
-                "e.g. \"How Much Do Costco Memberships Really Contribute to Profit?\""
+                "10 recent headlines lean positive (4 positive / 1 negative words)",
+                "e.g. \"Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept \""
               ]
             }
           }
@@ -5329,33 +5336,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 1105.0400390625,
-          "display_date": "2026-12-04"
+          "display_close": 1096.72998046875,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 1.0,
+          "position_in_range": 0.971,
           "range_low": 821.93,
           "range_high": 1105.04,
-          "net_move_%": 8.6,
+          "net_move_%": 8.8,
           "range_width_%": 34.4,
-          "trend_r2": 0.152,
+          "trend_r2": 0.155,
           "midline_crossings": 21,
           "action": "wait",
           "entry_target": 921.02,
-          "upside_to_range_high_%": 0.0,
+          "upside_to_range_high_%": 0.8,
           "typical_wait_sessions": 11,
-          "reason": "Sideways for the window and already 100% of the way up its $821.93-$1,105.04 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $921.02. It has revisited that area roughly every 11 sessions.",
+          "reason": "Sideways for the window and already 97% of the way up its $821.93-$1,105.04 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $921.02. It has revisited that area roughly every 11 sessions.",
           "factors": [
             "+9% over the window against a 34%-wide range",
             "trend line explains 15% of the move",
             "crossed the midline 21 times",
-            "sitting 100% of the way up the range"
+            "sitting 97% of the way up the range"
           ]
         },
         "domain": "Retail / Consumer",
         "spark": [
-          974.46,
           976.25,
           963.6,
           954.47,
@@ -5384,24 +5390,25 @@
           1077.06,
           1090.29,
           1095.26,
-          1105.04
+          1105.04,
+          1096.73
         ]
       },
       {
         "ticker": "WMT",
         "company": "Walmart Inc.",
-        "price": 126.76,
-        "day_%": 0.5712481874588953,
-        "score": 63.9,
+        "price": 125.72,
+        "day_%": -0.8204487993063005,
+        "score": 64.0,
         "action": "Accumulate",
         "quality_grade": "C",
-        "rsi": 52.2,
+        "rsi": 49.4,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": 7.9,
+        "analyst_upside_%": 8.8,
         "rel_strength": {
-          "vs_spy": 25.1,
-          "vs_sector": 9.7,
+          "vs_spy": 22.9,
+          "vs_sector": 6.6,
           "sector": "Consumer Defensive",
           "sector_etf": "XLP"
         },
@@ -5410,7 +5417,7 @@
           "fundamental": 65.0,
           "options": 50.0,
           "momentum": 78.0,
-          "sentiment": 60.0
+          "sentiment": 60.2
         },
         "sentiment_detail": {
           "coverage": 0.86,
@@ -5423,10 +5430,10 @@
               ]
             },
             "targets": {
-              "score": 19.8,
+              "score": 22.0,
               "confidence": 0.71,
               "why": [
-                "+8% to the $136.80 mean target"
+                "+9% to the $136.80 mean target"
               ]
             },
             "revisions": {
@@ -5452,11 +5459,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
-              "confidence": 0.08,
+              "score": 25.0,
+              "confidence": 0.17,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to\""
+                "10 recent headlines lean positive (2 positive / 0 negative words)",
+                "e.g. \"Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?\""
               ]
             }
           }
@@ -5466,33 +5473,32 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 126.76000213623047,
-          "display_date": "2026-12-04"
+          "display_close": 125.72000122070312,
+          "display_date": "2026-12-07"
         },
         "entry_timing": {
           "regime": "lateral",
-          "position_in_range": 0.772,
+          "position_in_range": 0.739,
           "range_low": 102.63,
           "range_high": 133.88,
-          "net_move_%": 6.4,
+          "net_move_%": 7.5,
           "range_width_%": 30.4,
-          "trend_r2": 0.025,
+          "trend_r2": 0.024,
           "midline_crossings": 13,
           "action": "wait",
           "entry_target": 113.57,
-          "upside_to_range_high_%": 5.6,
+          "upside_to_range_high_%": 6.5,
           "typical_wait_sessions": 19,
-          "reason": "Sideways for the window and already 77% of the way up its $102.63-$133.88 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $113.57. It has revisited that area roughly every 19 sessions.",
+          "reason": "Sideways for the window and already 74% of the way up its $102.63-$133.88 range. Buying here pays near the top of a range that has gone nowhere \u2014 wait for roughly $113.57. It has revisited that area roughly every 19 sessions.",
           "factors": [
-            "+6% over the window against a 30%-wide range",
+            "+7% over the window against a 30%-wide range",
             "trend line explains 2% of the move",
             "crossed the midline 13 times",
-            "sitting 77% of the way up the range"
+            "sitting 74% of the way up the range"
           ]
         },
         "domain": "Retail / Consumer",
         "spark": [
-          119.89,
           120.29,
           119.32,
           118.77,
@@ -5521,24 +5527,25 @@
           127.35,
           126.64,
           126.04,
-          126.76
+          126.76,
+          125.72
         ]
       },
       {
         "ticker": "TGT",
         "company": "Target Corporation",
-        "price": 176.84,
-        "day_%": 0.5058251804972986,
-        "score": 61.1,
+        "price": 178.7,
+        "day_%": 1.051798602617947,
+        "score": 61.5,
         "action": "Accumulate",
         "quality_grade": "C",
-        "rsi": 67.1,
+        "rsi": 68.9,
         "above_ema200": true,
         "cycle": "bull",
-        "analyst_upside_%": -2.4,
+        "analyst_upside_%": -3.3,
         "rel_strength": {
-          "vs_spy": 19.6,
-          "vs_sector": 4.1,
+          "vs_spy": 21.1,
+          "vs_sector": 4.7,
           "sector": "Consumer Defensive",
           "sector_etf": "XLP"
         },
@@ -5547,10 +5554,10 @@
           "fundamental": 62.0,
           "options": 50.0,
           "momentum": 72.0,
-          "sentiment": 46.0
+          "sentiment": 47.3
         },
         "sentiment_detail": {
-          "coverage": 0.61,
+          "coverage": 0.63,
           "sources": {
             "consensus": {
               "score": 0.0,
@@ -5560,10 +5567,10 @@
               ]
             },
             "targets": {
-              "score": -6.1,
-              "confidence": 0.77,
+              "score": -8.2,
+              "confidence": 0.78,
               "why": [
-                "-2% to the $172.54 mean target",
+                "-3% to the $172.83 mean target",
                 "already above the mean target \u2014 historically the worst cohort"
               ]
             },
@@ -5589,11 +5596,11 @@
               ]
             },
             "news": {
-              "score": 12.5,
-              "confidence": 0.08,
+              "score": 62.5,
+              "confidence": 0.42,
               "why": [
-                "10 recent headlines lean mixed (1 positive / 0 negative words)",
-                "e.g. \"3 Dividend Stocks to Double Up Before the End of the Year\""
+                "10 recent headlines lean positive (5 positive / 0 negative words)",
+                "e.g. \"Ulta Beauty strikes major partnership after Target breakup\""
               ]
             }
           }
@@ -5603,13 +5610,12 @@
           "bars": 260,
           "dropped": 0,
           "flags": [],
-          "display_close": 176.83999633789062,
-          "display_date": "2026-12-04"
+          "display_close": 178.6999969482422,
+          "display_date": "2026-12-07"
         },
         "entry_timing": null,
         "domain": "Retail / Consumer",
         "spark": [
-          151.69,
           147.49,
           146.98,
           147.92,
@@ -5638,7 +5644,8 @@
           171.28,
           176.26,
           175.95,
-          176.84
+          176.84,
+          178.7
         ]
       }
     ]
