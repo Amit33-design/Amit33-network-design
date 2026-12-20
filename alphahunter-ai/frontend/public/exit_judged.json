@@ -2,23 +2,23 @@
   "method": "each pick judged at its own exit plan \u2014 take-profit, stop, trailing stop or 10-trading-day review, whichever came first \u2014 net of a 0.4% round-trip trading cost",
   "cost_round_trip_%": 0.4,
   "summary": {
-    "trades": 8322,
+    "trades": 8294,
     "dates": 140,
-    "alpha_t_by_date": 1.67,
+    "alpha_t_by_date": 1.69,
     "dates_beating_spy": 0.457,
-    "win_rate": 0.408,
-    "avg_return_%": 8.6,
-    "median_return_%": -2.2,
-    "avg_win_%": 35.23,
-    "avg_loss_%": -9.77,
-    "avg_alpha_%": 9.35,
-    "beat_spy_rate": 0.439,
+    "win_rate": 0.409,
+    "avg_return_%": 8.68,
+    "median_return_%": -2.17,
+    "avg_win_%": 35.24,
+    "avg_loss_%": -9.74,
+    "avg_alpha_%": 9.44,
+    "beat_spy_rate": 0.441,
     "avg_days_held": 7.6,
     "exits": {
       "take_profit": 519,
-      "trail": 1249,
-      "close_stale": 3867,
-      "sell": 2687
+      "trail": 1242,
+      "close_stale": 3863,
+      "sell": 2670
     }
   },
   "by_screen": {
@@ -140,48 +140,48 @@
       }
     },
     "opportunity": {
-      "trades": 5195,
+      "trades": 5167,
       "dates": 139,
-      "alpha_t_by_date": 1.69,
+      "alpha_t_by_date": 1.71,
       "dates_beating_spy": 0.518,
-      "win_rate": 0.454,
-      "avg_return_%": 15.47,
-      "median_return_%": -1.05,
-      "avg_win_%": 47.92,
-      "avg_loss_%": -11.57,
-      "avg_alpha_%": 15.9,
-      "beat_spy_rate": 0.464,
+      "win_rate": 0.457,
+      "avg_return_%": 15.63,
+      "median_return_%": -1.01,
+      "avg_win_%": 47.93,
+      "avg_loss_%": -11.53,
+      "avg_alpha_%": 16.07,
+      "beat_spy_rate": 0.467,
       "avg_days_held": 7.7,
       "exits": {
-        "close_stale": 2548,
-        "trail": 1141,
-        "sell": 1225,
+        "close_stale": 2544,
+        "trail": 1134,
+        "sell": 1208,
         "take_profit": 281
       },
       "held_instead": {
         "days": 10,
-        "trades": 5137,
+        "trades": 5109,
         "dates": 131,
-        "avg_alpha_%": 16.16,
-        "alpha_t_by_date": 1.49,
-        "win_rate": 0.403,
-        "plan_avg_alpha_%": 16.13,
-        "hold_minus_plan_pp": 0.03
+        "avg_alpha_%": 16.36,
+        "alpha_t_by_date": 1.51,
+        "win_rate": 0.406,
+        "plan_avg_alpha_%": 16.31,
+        "hold_minus_plan_pp": 0.05
       },
       "held_20": {
         "days": 20,
-        "trades": 4498,
+        "trades": 4470,
         "dates": 115,
-        "avg_alpha_%": 16.65,
-        "alpha_t_by_date": 0.99,
-        "win_rate": 0.39,
-        "plan_avg_alpha_%": 18.14,
-        "hold_minus_plan_pp": -1.49
+        "avg_alpha_%": 16.99,
+        "alpha_t_by_date": 1.01,
+        "win_rate": 0.392,
+        "plan_avg_alpha_%": 18.35,
+        "hold_minus_plan_pp": -1.36
       }
     }
   },
-  "still_open": 3345,
-  "unpriced": 9,
+  "still_open": 3455,
+  "unpriced": 37,
   "excluded_non_common": {
     "picks": 92,
     "tickers": [
@@ -688,21 +688,21 @@
         "question": "S&P above its 50-day average on the pick date",
         "yes": {
           "dates": 79,
-          "trades": 4290,
-          "avg_alpha_%": 26.21,
-          "alpha_t": 1.71,
+          "trades": 4267,
+          "avg_alpha_%": 26.78,
+          "alpha_t": 1.73,
           "dates_beating_spy": 0.494
         },
         "no": {
           "dates": 61,
-          "trades": 4032,
-          "avg_alpha_%": 1.65,
+          "trades": 4027,
+          "avg_alpha_%": 1.7,
           "alpha_t": 0.38,
           "dates_beating_spy": 0.41
         },
-        "diff_t": 1.54,
+        "diff_t": 1.56,
         "notable": false,
-        "verdict": "No measurable difference (t = 1.54) \u2014 this condition does not predict good days.",
+        "verdict": "No measurable difference (t = 1.56) \u2014 this condition does not predict good days.",
         "suggestive": false
       },
       {
@@ -710,21 +710,21 @@
         "question": "S&P down 1%+ over the prior week (market-wide pullback)",
         "yes": {
           "dates": 45,
-          "trades": 2709,
-          "avg_alpha_%": 17.68,
+          "trades": 2704,
+          "avg_alpha_%": 17.89,
           "alpha_t": 0.98,
           "dates_beating_spy": 0.533
         },
         "no": {
           "dates": 95,
-          "trades": 5613,
-          "avg_alpha_%": 14.48,
-          "alpha_t": 1.35,
+          "trades": 5590,
+          "avg_alpha_%": 14.89,
+          "alpha_t": 1.37,
           "dates_beating_spy": 0.421
         },
-        "diff_t": 0.15,
+        "diff_t": 0.14,
         "notable": false,
-        "verdict": "No measurable difference (t = 0.15) \u2014 this condition does not predict good days.",
+        "verdict": "No measurable difference (t = 0.14) \u2014 this condition does not predict good days.",
         "suggestive": false
       },
       {
@@ -732,21 +732,21 @@
         "question": "VIX at 20 or higher (fear elevated)",
         "yes": {
           "dates": 33,
-          "trades": 2121,
-          "avg_alpha_%": 0.21,
-          "alpha_t": 0.08,
+          "trades": 2120,
+          "avg_alpha_%": 0.23,
+          "alpha_t": 0.09,
           "dates_beating_spy": 0.545
         },
         "no": {
           "dates": 107,
-          "trades": 6201,
-          "avg_alpha_%": 20.23,
-          "alpha_t": 1.71,
+          "trades": 6174,
+          "avg_alpha_%": 20.67,
+          "alpha_t": 1.73,
           "dates_beating_spy": 0.43
         },
-        "diff_t": -1.65,
+        "diff_t": -1.67,
         "notable": false,
-        "verdict": "No measurable difference (t = -1.65) \u2014 this condition does not predict good days.",
+        "verdict": "No measurable difference (t = -1.67) \u2014 this condition does not predict good days.",
         "suggestive": false
       },
       {
@@ -761,18 +761,18 @@
         },
         "no": {
           "dates": 68,
-          "trades": 2552,
-          "avg_alpha_%": 33.56,
-          "alpha_t": 1.96,
+          "trades": 2524,
+          "avg_alpha_%": 34.27,
+          "alpha_t": 1.98,
           "dates_beating_spy": 0.559
         },
-        "diff_t": -2.04,
+        "diff_t": -2.06,
         "notable": false,
-        "verdict": "Suggestive: picks did better when it does not (t = -2.04), but below the 2.5 bar for 4 tests. A lead to keep watching, not a rule.",
+        "verdict": "Suggestive: picks did better when it does not (t = -2.06), but below the 2.5 bar for 4 tests. A lead to keep watching, not a rule.",
         "suggestive": true
       }
     ],
     "method": "Each scan date's average alpha (picks judged at their exit plan, vs SPY over the same days), split by a condition known on the pick date. Notable needs |t| >= 2.5 and 10+ dates each side, because 4 splits are tested."
   },
-  "generated": "2026-12-19T18:18:08+00:00"
+  "generated": "2026-12-20T18:20:53+00:00"
 }
