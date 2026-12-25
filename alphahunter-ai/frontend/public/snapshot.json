@@ -1,9 +1,137 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "snapshot": true,
   "live": true,
   "count": 40,
   "results": [
+    {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
+      "score": 71.2,
+      "action": "Accumulate",
+      "quality_grade": "A",
+      "analyst_upside_%": 53.6,
+      "expected_gain_%": 32.1,
+      "hist_win_rate": 0.0,
+      "hist_avg_return_%": -4.37,
+      "hist_trades": 1,
+      "risk_flags": [
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        },
+        {
+          "level": "good",
+          "text": "golden-cross regime"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -27.8,
+        "vs_sector": -17.1,
+        "sector": "Technology",
+        "sector_etf": "XLK"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -30.6,
+        "confirms": false
+      },
+      "position": {
+        "shares": 25,
+        "value": 3916.75,
+        "risk_$": 247.25,
+        "basis": "1.0% of $25,000 at $9.89/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 65.0,
+        "fundamental": 92.0,
+        "options": 70.0,
+        "momentum": 30.0,
+        "sentiment": 67.8
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 156.67,
+      "stop_loss": 146.78,
+      "target1": 169.86,
+      "target2": 240.59302,
+      "risk_reward": 8.49,
+      "exit_plan": {
+        "entry": 156.67,
+        "target": 177.53,
+        "stop": 144.16,
+        "horizon_days": 10,
+        "target_pct": 13.31,
+        "stop_pct": -7.99,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": {
+        "regime": "lateral",
+        "position_in_range": 0.063,
+        "range_low": 149.44,
+        "range_high": 263.67,
+        "net_move_%": -6.5,
+        "range_width_%": 76.4,
+        "trend_r2": 0.0,
+        "midline_crossings": 7,
+        "action": "buy_zone",
+        "entry_target": 189.42,
+        "upside_to_range_high_%": 68.3,
+        "typical_wait_sessions": 20,
+        "reason": "Sideways for the window and trading in the bottom 6% of its $149.44-$263.67 range. This is where a range-bound name is worth buying \u2014 about 68% back to the top of the range.",
+        "factors": [
+          "-6% over the window against a 76%-wide range",
+          "trend line explains 0% of the move",
+          "crossed the midline 7 times",
+          "sitting 6% of the way up the range"
+        ]
+      },
+      "covered_call": "Sell 2026-12-31 $158 call ~$2.26 (88% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $155 put ~$1.81 (71% ann.)",
+      "confidence": "Medium",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 156.67,
+        "day_%": 1.9,
+        "week_%": -1.6,
+        "month_%": -20.3,
+        "rsi": 27.4,
+        "above_ema200": false,
+        "revenue_$B": 45.31,
+        "target": 240.59302,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "CRM scored 71.2/100. Setup: revenue $45.31B. Contributions \u2014 technical 65/100 (x0.35 = 22.8); fundamental 92/100 (x0.25 = 23.0); sentiment 68/100 (x0.25 = 16.9); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 27); below EMA200; positive free cash flow; strong net margin (21%); strong buy consensus (1.70) from 53 analysts; +54% to the $240.59 mean target; rich CSP yield (71% ann.); negative 1y trend (-40%); sharp recent pullback (bounce setup). Sector thesis: lagging Technology by 17pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
     {
       "ticker": "FIVE",
       "company": "Five Below, Inc.",
@@ -43,7 +171,7 @@
         "active": true,
         "strength": "strong",
         "suggested_strike": 157.47,
-        "idea": "Sell 2027-01-15 $170 put ~$7.30 (71% ann.)",
+        "idea": "Sell 2027-01-15 $170 put ~$7.30 (75% ann.)",
         "reason": "down -2.7% today; 76% upside to target; historically bounced 67% of 3 similar dips (avg +6.1%)"
       },
       "subscores": {
@@ -96,8 +224,8 @@
           "sitting 0% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $175 call ~$5.90 (57% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $170 put ~$7.30 (71% ann.)",
+      "covered_call": "Sell 2027-01-15 $175 call ~$5.90 (60% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $170 put ~$7.30 (75% ann.)",
       "confidence": "High",
       "criteria_passed": [
         "revenue_over_1b",
@@ -126,7 +254,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "FIVE scored 68.6/100. Setup: revenue $5.58B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 98/100 (x0.25 = 24.5); sentiment 66/100 (x0.25 = 16.4); options 76/100 (x0.10 = 7.6); momentum 24/100 (x0.05 = 1.2). Key drivers: oversold (RSI 27); below EMA200; positive free cash flow; high ROE (32%); strong buy consensus (1.71) from 24 analysts; +76% to the $301.62 mean target; rich CSP yield (71% ann.); tight bid/ask; negative 1y trend (-9%); lagging SPY by -18pp (3mo). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +6.1% over the hold). Sector thesis: lagging Consumer Cyclical by 30pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "FIVE scored 68.6/100. Setup: revenue $5.58B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 98/100 (x0.25 = 24.5); sentiment 66/100 (x0.25 = 16.4); options 76/100 (x0.10 = 7.6); momentum 24/100 (x0.05 = 1.2). Key drivers: oversold (RSI 27); below EMA200; positive free cash flow; high ROE (32%); strong buy consensus (1.71) from 24 analysts; +76% to the $301.62 mean target; rich CSP yield (75% ann.); tight bid/ask; negative 1y trend (-9%); lagging SPY by -18pp (3mo). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +6.1% over the hold). Sector thesis: lagging Consumer Cyclical by 30pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "ARHS",
@@ -232,8 +360,8 @@
           "sitting 52% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $12 call ~$0.17 (27% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $10 put ~$2.25 (373% ann.)",
+      "covered_call": "Sell 2027-01-15 $12 call ~$0.17 (29% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $10 put ~$2.25 (391% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -262,135 +390,7 @@
           "oversold_rsi"
         ]
       },
-      "reasoning": "ARHS scored 68.6/100. Setup: revenue $1.43B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 73/100 (x0.25 = 18.2); sentiment 69/100 (x0.25 = 17.4); options 68/100 (x0.10 = 6.8); momentum 48/100 (x0.05 = 2.4). Key drivers: above EMA200 (uptrend intact); 50/200 golden cross; positive free cash flow; high ROE (16%); +36% to the $14.38 mean target; buy consensus (1.93) from 13 analysts; rich CSP yield (373% ann.); wide bid/ask (illiquid); negative 1y trend (-5%); positive 6m trend. Backtest: this setup fired 7x historically, bounced 57% of the time (avg +5.2% over the hold). Sector thesis: moving WITH Consumer Cyclical (+4pp vs XLY) \u2014 the decline is group-driven, so a sector turn should lift it too. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "CRM",
-      "company": "Salesforce, Inc.",
-      "score": 68.1,
-      "action": "Accumulate",
-      "quality_grade": "A",
-      "analyst_upside_%": 56.3,
-      "expected_gain_%": 33.8,
-      "hist_win_rate": 0.0,
-      "hist_avg_return_%": -4.37,
-      "hist_trades": 1,
-      "risk_flags": [
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "good",
-          "text": "golden-cross regime"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -27.8,
-        "vs_sector": -17.1,
-        "sector": "Technology",
-        "sector_etf": "XLK"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -30.6,
-        "confirms": false
-      },
-      "position": {
-        "shares": 25,
-        "value": 3916.75,
-        "risk_$": 247.25,
-        "basis": "1.0% of $25,000 at $9.89/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 65.0,
-        "fundamental": 92.0,
-        "options": 42.0,
-        "momentum": 30.0,
-        "sentiment": 66.6
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 156.67,
-      "stop_loss": 146.78,
-      "target1": 169.86,
-      "target2": 244.93388,
-      "risk_reward": 8.92,
-      "exit_plan": {
-        "entry": 156.67,
-        "target": 177.53,
-        "stop": 144.16,
-        "horizon_days": 10,
-        "target_pct": 13.31,
-        "stop_pct": -7.99,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": {
-        "regime": "lateral",
-        "position_in_range": 0.063,
-        "range_low": 149.44,
-        "range_high": 263.67,
-        "net_move_%": -6.5,
-        "range_width_%": 76.4,
-        "trend_r2": 0.0,
-        "midline_crossings": 7,
-        "action": "buy_zone",
-        "entry_target": 189.42,
-        "upside_to_range_high_%": 68.3,
-        "typical_wait_sessions": 20,
-        "reason": "Sideways for the window and trading in the bottom 6% of its $149.44-$263.67 range. This is where a range-bound name is worth buying \u2014 about 68% back to the top of the range.",
-        "factors": [
-          "-6% over the window against a 76%-wide range",
-          "trend line explains 0% of the move",
-          "crossed the midline 7 times",
-          "sitting 6% of the way up the range"
-        ]
-      },
-      "covered_call": "Sell 2026-12-24 $158 call ~$0.01 (1% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $155 put ~$0.01 (1% ann.)",
-      "confidence": "Medium",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 156.67,
-        "day_%": 1.9,
-        "week_%": -1.6,
-        "month_%": -20.3,
-        "rsi": 27.4,
-        "above_ema200": false,
-        "revenue_$B": 45.31,
-        "target": 244.93388,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "CRM scored 68.1/100. Setup: revenue $45.31B. Contributions \u2014 technical 65/100 (x0.35 = 22.8); fundamental 92/100 (x0.25 = 23.0); sentiment 67/100 (x0.25 = 16.6); options 42/100 (x0.10 = 4.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 27); below EMA200; positive free cash flow; strong net margin (21%); strong buy consensus (1.69) from 54 analysts; +56% to the $244.93 mean target; wide bid/ask (illiquid); negative 1y trend (-40%); sharp recent pullback (bounce setup). Sector thesis: lagging Technology by 17pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "ARHS scored 68.6/100. Setup: revenue $1.43B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 73/100 (x0.25 = 18.2); sentiment 69/100 (x0.25 = 17.4); options 68/100 (x0.10 = 6.8); momentum 48/100 (x0.05 = 2.4). Key drivers: above EMA200 (uptrend intact); 50/200 golden cross; positive free cash flow; high ROE (16%); +36% to the $14.38 mean target; buy consensus (1.93) from 13 analysts; rich CSP yield (391% ann.); wide bid/ask (illiquid); negative 1y trend (-5%); positive 6m trend. Backtest: this setup fired 7x historically, bounced 57% of the time (avg +5.2% over the hold). Sector thesis: moving WITH Consumer Cyclical (+4pp vs XLY) \u2014 the decline is group-driven, so a sector turn should lift it too. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "SHOO",
@@ -484,8 +484,8 @@
           "sitting 0% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $31 call ~$1.00 (55% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $30 put ~$1.00 (55% ann.)",
+      "covered_call": "Sell 2027-01-15 $31 call ~$1.00 (58% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $30 put ~$1.00 (58% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -514,7 +514,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "SHOO scored 67.4/100. Setup: revenue $2.85B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 95/100 (x0.25 = 23.8); sentiment 68/100 (x0.25 = 17.1); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 30); below EMA200; positive free cash flow; high gross margin (44%); +59% to the $48.00 mean target; strong buy consensus (1.78) from 9 analysts; rich CSP yield (55% ann.); wide bid/ask (illiquid); negative 1y trend (-28%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 33% of the time (avg -2.4% over the hold). Sector thesis: lagging Consumer Cyclical by 40pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "SHOO scored 67.4/100. Setup: revenue $2.85B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 95/100 (x0.25 = 23.8); sentiment 68/100 (x0.25 = 17.1); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 30); below EMA200; positive free cash flow; high gross margin (44%); +59% to the $48.00 mean target; strong buy consensus (1.78) from 9 analysts; rich CSP yield (58% ann.); wide bid/ask (illiquid); negative 1y trend (-28%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 33% of the time (avg -2.4% over the hold). Sector thesis: lagging Consumer Cyclical by 40pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "ASO",
@@ -612,8 +612,8 @@
           "sitting 46% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2026-12-24 $58 call ~$0.47 (305% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $56 put ~$0.65 (424% ann.)",
+      "covered_call": "Sell 2026-12-31 $57 call ~$1.20 (128% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $56 put ~$0.72 (79% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -640,7 +640,135 @@
         ],
         "failed": []
       },
-      "reasoning": "ASO scored 66.6/100. Setup: revenue $6.25B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 76/100 (x0.25 = 19.0); sentiment 57/100 (x0.25 = 14.2); options 62/100 (x0.10 = 6.2); momentum 70/100 (x0.05 = 3.5). Key drivers: above EMA200 (uptrend intact); 50/200 golden cross; positive free cash flow; high ROE (18%); buy consensus (2.20) from 18 analysts; +19% to the $67.83 mean target; rich CSP yield (424% ann.); wide bid/ask (illiquid); positive 1y trend (15%); positive 6m trend. Sector thesis: outperforming Consumer Cyclical by 11pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "ASO scored 66.6/100. Setup: revenue $6.25B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 76/100 (x0.25 = 19.0); sentiment 57/100 (x0.25 = 14.2); options 62/100 (x0.10 = 6.2); momentum 70/100 (x0.05 = 3.5). Key drivers: above EMA200 (uptrend intact); 50/200 golden cross; positive free cash flow; high ROE (18%); buy consensus (2.20) from 18 analysts; +19% to the $67.83 mean target; rich CSP yield (79% ann.); wide bid/ask (illiquid); positive 1y trend (15%); positive 6m trend. Sector thesis: outperforming Consumer Cyclical by 11pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "GME",
+      "company": "GameStop Corporation",
+      "score": 66.5,
+      "action": "Accumulate",
+      "quality_grade": "A",
+      "analyst_upside_%": 57.5,
+      "expected_gain_%": 23.0,
+      "hist_win_rate": 0.5,
+      "hist_avg_return_%": -0.76,
+      "hist_trades": 2,
+      "risk_flags": [
+        {
+          "level": "good",
+          "text": "strong-buy consensus"
+        },
+        {
+          "level": "good",
+          "text": "golden-cross regime"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -6.1,
+        "vs_sector": -17.8,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -15.2,
+        "confirms": false
+      },
+      "position": {
+        "shares": 156,
+        "value": 3466.32,
+        "risk_$": 249.6,
+        "basis": "1.0% of $25,000 at $1.60/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 48.0,
+        "fundamental": 81.0,
+        "options": 68.0,
+        "momentum": 52.0,
+        "sentiment": 80.2
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 22.22,
+      "stop_loss": 20.62,
+      "target1": 24.35,
+      "target2": 35.0,
+      "risk_reward": 7.99,
+      "exit_plan": {
+        "entry": 22.22,
+        "target": 25.58,
+        "stop": 20.2,
+        "horizon_days": 10,
+        "target_pct": 15.14,
+        "stop_pct": -9.08,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": {
+        "regime": "lateral",
+        "position_in_range": 0.429,
+        "range_low": 17.87,
+        "range_high": 28.02,
+        "net_move_%": 7.4,
+        "range_width_%": 56.8,
+        "trend_r2": 0.007,
+        "midline_crossings": 16,
+        "action": "wait",
+        "entry_target": 21.42,
+        "upside_to_range_high_%": 26.1,
+        "typical_wait_sessions": 19,
+        "reason": "Sideways for the window, mid-range at 43%. Neither cheap nor extended \u2014 a patient entry near $21.42 is worth more than the 26% left to the top of the range.",
+        "factors": [
+          "+7% over the window against a 57%-wide range",
+          "trend line explains 1% of the move",
+          "crossed the midline 16 times",
+          "sitting 43% of the way up the range"
+        ]
+      },
+      "covered_call": "Sell 2026-12-31 $22 call ~$0.36 (99% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $22 put ~$0.38 (104% ann.)",
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback"
+      ],
+      "criteria_failed": [
+        "oversold_rsi",
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 22.22,
+        "day_%": 3.8,
+        "week_%": 4.7,
+        "month_%": -17.6,
+        "rsi": 43.7,
+        "above_ema200": false,
+        "revenue_$B": 3.48,
+        "target": 35.0,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback"
+        ],
+        "failed": [
+          "oversold_rsi",
+          "above_ema200"
+        ]
+      },
+      "reasoning": "GME scored 66.5/100. Setup: revenue $3.48B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 81/100 (x0.25 = 20.2); sentiment 80/100 (x0.25 = 20.1); options 68/100 (x0.10 = 6.8); momentum 52/100 (x0.05 = 2.6). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; strong net margin (24%); insiders net buyers (5,092,602 bought vs 127,193 sold) across 38 open-market transactions; +58% to the $35.00 mean target; rich CSP yield (104% ann.); wide bid/ask (illiquid); positive 1y trend (4%); positive 6m trend. Sector thesis: lagging Consumer Cyclical by 18pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "MLKN",
@@ -720,7 +848,7 @@
         "target": 16.8,
         "stop": 11.86,
         "horizon_days": 10,
-        "target_pct": 22.51,
+        "target_pct": 22.52,
         "stop_pct": -13.51,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
@@ -746,8 +874,8 @@
           "sitting 8% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $15 call ~$0.23 (27% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $12 put ~$0.28 (36% ann.)",
+      "covered_call": "Sell 2027-01-15 $15 call ~$0.23 (29% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $12 put ~$0.28 (38% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -776,7 +904,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "MLKN scored 66.3/100. Setup: revenue $3.79B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 64/100 (x0.25 = 16.0); sentiment 86/100 (x0.25 = 21.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 26); below EMA200; positive free cash flow; shrinking revenue; +79% to the $24.50 mean target; strong buy consensus (1.00) from 2 analysts \u2014 thin coverage, discounted; rich CSP yield (36% ann.); wide bid/ask (illiquid); negative 1y trend (-21%); sharp recent pullback (bounce setup). Sector thesis: lagging Consumer Cyclical by 38pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "MLKN scored 66.3/100. Setup: revenue $3.79B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 64/100 (x0.25 = 16.0); sentiment 86/100 (x0.25 = 21.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 26); below EMA200; positive free cash flow; shrinking revenue; +79% to the $24.50 mean target; strong buy consensus (1.00) from 2 analysts \u2014 thin coverage, discounted; rich CSP yield (38% ann.); wide bid/ask (illiquid); negative 1y trend (-21%); sharp recent pullback (bounce setup). Sector thesis: lagging Consumer Cyclical by 38pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "DDS",
@@ -988,8 +1116,8 @@
         "target": 45.04,
         "stop": 33.65,
         "horizon_days": 10,
-        "target_pct": 18.77,
-        "stop_pct": -11.26,
+        "target_pct": 18.78,
+        "stop_pct": -11.27,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
       },
@@ -1014,8 +1142,8 @@
           "sitting 3% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $40 call ~$0.50 (22% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $35 put ~$0.48 (23% ann.)",
+      "covered_call": "Sell 2027-01-15 $40 call ~$0.50 (23% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $35 put ~$0.48 (24% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1044,140 +1172,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "BLBD scored 65.5/100. Setup: revenue $1.81B. Contributions \u2014 technical 59/100 (x0.35 = 20.6); fundamental 85/100 (x0.25 = 21.2); sentiment 68/100 (x0.25 = 16.9); options 52/100 (x0.10 = 5.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 31); below EMA200; negative free cash flow; strong net margin (16%); +69% to the $64.00 mean target; strong buy consensus (1.25) from 8 analysts; solid CSP yield (23% ann.); wide bid/ask (illiquid); negative 1y trend (-27%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "GME",
-      "company": "GameStop Corporation",
-      "score": 64.8,
-      "action": "Accumulate",
-      "quality_grade": "A",
-      "analyst_upside_%": 57.5,
-      "expected_gain_%": 23.0,
-      "hist_win_rate": 0.5,
-      "hist_avg_return_%": -0.76,
-      "hist_trades": 2,
-      "risk_flags": [
-        {
-          "level": "good",
-          "text": "strong-buy consensus"
-        },
-        {
-          "level": "good",
-          "text": "golden-cross regime"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -6.1,
-        "vs_sector": -17.8,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -15.2,
-        "confirms": false
-      },
-      "position": {
-        "shares": 156,
-        "value": 3466.32,
-        "risk_$": 249.6,
-        "basis": "1.0% of $25,000 at $1.60/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 48.0,
-        "fundamental": 81.0,
-        "options": 48.0,
-        "momentum": 52.0,
-        "sentiment": 81.4
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 22.22,
-      "stop_loss": 20.62,
-      "target1": 24.35,
-      "target2": 35.0,
-      "risk_reward": 7.99,
-      "exit_plan": {
-        "entry": 22.22,
-        "target": 25.58,
-        "stop": 20.2,
-        "horizon_days": 10,
-        "target_pct": 15.14,
-        "stop_pct": -9.08,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": {
-        "regime": "lateral",
-        "position_in_range": 0.429,
-        "range_low": 17.87,
-        "range_high": 28.02,
-        "net_move_%": 7.4,
-        "range_width_%": 56.8,
-        "trend_r2": 0.007,
-        "midline_crossings": 16,
-        "action": "wait",
-        "entry_target": 21.42,
-        "upside_to_range_high_%": 26.1,
-        "typical_wait_sessions": 19,
-        "reason": "Sideways for the window, mid-range at 43%. Neither cheap nor extended \u2014 a patient entry near $21.42 is worth more than the 26% left to the top of the range.",
-        "factors": [
-          "+7% over the window against a 57%-wide range",
-          "trend line explains 1% of the move",
-          "crossed the midline 16 times",
-          "sitting 43% of the way up the range"
-        ]
-      },
-      "covered_call": "Sell 2026-12-24 $22 call ~$0.01 (8% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $22 put ~$0.01 (8% ann.)",
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback"
-      ],
-      "criteria_failed": [
-        "oversold_rsi",
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 22.22,
-        "day_%": 3.8,
-        "week_%": 4.7,
-        "month_%": -17.6,
-        "rsi": 43.7,
-        "above_ema200": false,
-        "revenue_$B": 3.48,
-        "target": 35.0,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback"
-        ],
-        "failed": [
-          "oversold_rsi",
-          "above_ema200"
-        ]
-      },
-      "reasoning": "GME scored 64.8/100. Setup: revenue $3.48B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 81/100 (x0.25 = 20.2); sentiment 81/100 (x0.25 = 20.4); options 48/100 (x0.10 = 4.8); momentum 52/100 (x0.05 = 2.6). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; strong net margin (24%); insiders net buyers (5,092,602 bought vs 127,193 sold) across 38 open-market transactions; +58% to the $35.00 mean target; wide bid/ask (illiquid); liquid open interest; positive 1y trend (4%); positive 6m trend. Sector thesis: lagging Consumer Cyclical by 18pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "BLBD scored 65.5/100. Setup: revenue $1.81B. Contributions \u2014 technical 59/100 (x0.35 = 20.6); fundamental 85/100 (x0.25 = 21.2); sentiment 68/100 (x0.25 = 16.9); options 52/100 (x0.10 = 5.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 31); below EMA200; negative free cash flow; strong net margin (16%); +69% to the $64.00 mean target; strong buy consensus (1.25) from 8 analysts; solid CSP yield (24% ann.); wide bid/ask (illiquid); negative 1y trend (-27%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "KVYO",
       "company": "Klaviyo, Inc. Series A",
-      "score": 63.3,
+      "score": 63.4,
       "action": "Accumulate",
       "quality_grade": "B",
       "analyst_upside_%": 40.8,
@@ -1188,7 +1188,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (12%)"
+          "text": "high short interest (11%)"
         },
         {
           "level": "good",
@@ -1229,7 +1229,7 @@
         "fundamental": 79.0,
         "options": 76.0,
         "momentum": 54.0,
-        "sentiment": 65.7
+        "sentiment": 66.2
       },
       "weights": {
         "technical": 0.35,
@@ -1274,8 +1274,8 @@
           "sitting 33% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $20 call ~$0.73 (62% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $19 put ~$0.85 (74% ann.)",
+      "covered_call": "Sell 2027-01-15 $20 call ~$0.73 (65% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $19 put ~$0.85 (78% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1304,12 +1304,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "KVYO scored 63.3/100. Setup: revenue $1.47B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 79/100 (x0.25 = 19.8); sentiment 66/100 (x0.25 = 16.4); options 76/100 (x0.10 = 7.6); momentum 54/100 (x0.05 = 2.7). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; high gross margin (74%); strong buy consensus (1.43) from 21 analysts; +41% to the $27.17 mean target; rich CSP yield (74% ann.); liquid open interest; negative 1y trend (-41%); positive 6m trend. Backtest: this setup fired 5x historically, bounced 20% of the time (avg -2.2% over the hold). Sector thesis: outperforming Technology by 37pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "KVYO scored 63.4/100. Setup: revenue $1.47B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 79/100 (x0.25 = 19.8); sentiment 66/100 (x0.25 = 16.6); options 76/100 (x0.10 = 7.6); momentum 54/100 (x0.05 = 2.7). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; high gross margin (74%); strong buy consensus (1.43) from 21 analysts; +41% to the $27.17 mean target; rich CSP yield (78% ann.); liquid open interest; negative 1y trend (-41%); positive 6m trend. Backtest: this setup fired 5x historically, bounced 20% of the time (avg -2.2% over the hold). Sector thesis: outperforming Technology by 37pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "LZB",
       "company": "La-Z-Boy Incorporated",
-      "score": 63.0,
+      "score": 62.9,
       "action": "Accumulate",
       "quality_grade": "B",
       "analyst_upside_%": 83.6,
@@ -1318,6 +1318,10 @@
       "hist_avg_return_%": -14.18,
       "hist_trades": 1,
       "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (10%)"
+        },
         {
           "level": "info",
           "text": "near 52-week low (support test)"
@@ -1357,7 +1361,7 @@
         "fundamental": 68.0,
         "options": 62.0,
         "momentum": 24.0,
-        "sentiment": 67.5
+        "sentiment": 67.2
       },
       "weights": {
         "technical": 0.35,
@@ -1382,8 +1386,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $22 call ~$0.88 (65% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $20 put ~$0.40 (33% ann.)",
+      "covered_call": "Sell 2027-01-15 $22 call ~$0.88 (68% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $20 put ~$0.40 (35% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1412,12 +1416,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "LZB scored 63.0/100. Setup: revenue $2.11B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 68/100 (x0.25 = 17.0); sentiment 68/100 (x0.25 = 16.9); options 62/100 (x0.10 = 6.2); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 22); below EMA200; positive free cash flow; high gross margin (45%); +84% to the $41.00 mean target; 9.4% of float short; rich CSP yield (33% ann.); wide bid/ask (illiquid); negative 1y trend (-39%); lagging SPY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "LZB scored 62.9/100. Setup: revenue $2.11B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 68/100 (x0.25 = 17.0); sentiment 67/100 (x0.25 = 16.8); options 62/100 (x0.10 = 6.2); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 22); below EMA200; positive free cash flow; high gross margin (45%); +84% to the $41.00 mean target; 10.5% of float short; rich CSP yield (35% ann.); wide bid/ask (illiquid); negative 1y trend (-39%); lagging SPY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "HUBS",
       "company": "HubSpot, Inc.",
-      "score": 61.5,
+      "score": 61.6,
       "action": "Accumulate",
       "quality_grade": "A",
       "analyst_upside_%": 37.4,
@@ -1461,7 +1465,7 @@
         "fundamental": 90.0,
         "options": 70.0,
         "momentum": 30.0,
-        "sentiment": 46.4
+        "sentiment": 47.0
       },
       "weights": {
         "technical": 0.35,
@@ -1486,8 +1490,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $165 call ~$6.25 (64% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $160 put ~$7.35 (76% ann.)",
+      "covered_call": "Sell 2027-01-15 $165 call ~$6.25 (67% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $160 put ~$7.35 (80% ann.)",
       "confidence": "High",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1516,12 +1520,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "HUBS scored 61.5/100. Setup: revenue $3.59B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 90/100 (x0.25 = 22.5); sentiment 46/100 (x0.25 = 11.6); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; high gross margin (83%); ratings cut: 2.46 \u2192 2.82 over the last quarter; +37% to the $221.19 mean target; rich CSP yield (76% ann.); negative 1y trend (-59%); lagging SPY by -18pp (3mo). Backtest: this setup fired 5x historically, bounced 80% of the time (avg +7.2% over the hold). Sector thesis: lagging Technology by 7pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "HUBS scored 61.6/100. Setup: revenue $3.59B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 90/100 (x0.25 = 22.5); sentiment 47/100 (x0.25 = 11.8); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; high gross margin (83%); ratings cut: 2.46 \u2192 2.82 over the last quarter; +37% to the $221.19 mean target; rich CSP yield (80% ann.); negative 1y trend (-59%); lagging SPY by -18pp (3mo). Backtest: this setup fired 5x historically, bounced 80% of the time (avg +7.2% over the hold). Sector thesis: lagging Technology by 7pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "BXC",
       "company": "Bluelinx Holdings Inc.",
-      "score": 60.6,
+      "score": 60.0,
       "action": "Accumulate",
       "quality_grade": "D",
       "analyst_upside_%": 69.0,
@@ -1551,10 +1555,10 @@
         "confirms": false
       },
       "position": {
-        "shares": 59,
-        "value": 2968.29,
-        "risk_$": 249.57,
-        "basis": "1.0% of $25,000 at $4.23/share stop distance"
+        "shares": 58,
+        "value": 2917.98,
+        "risk_$": 246.5,
+        "basis": "1.0% of $25,000 at $4.25/share stop distance"
       },
       "rr_pass": true,
       "csp_signal": {
@@ -1569,7 +1573,7 @@
         "fundamental": 54.0,
         "options": 62.0,
         "momentum": 30.0,
-        "sentiment": 73.8
+        "sentiment": 71.3
       },
       "weights": {
         "technical": 0.35,
@@ -1579,17 +1583,17 @@
         "sentiment": 0.25
       },
       "entry": 50.31,
-      "stop_loss": 46.08,
-      "target1": 55.95,
+      "stop_loss": 46.06,
+      "target1": 55.97,
       "target2": 85.0,
-      "risk_reward": 8.2,
+      "risk_reward": 8.16,
       "exit_plan": {
         "entry": 50.31,
-        "target": 59.23,
-        "stop": 44.96,
+        "target": 59.26,
+        "stop": 44.94,
         "horizon_days": 10,
-        "target_pct": 17.72,
-        "stop_pct": -10.63,
+        "target_pct": 17.79,
+        "stop_pct": -10.68,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
       },
@@ -1614,8 +1618,8 @@
           "sitting 11% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $65 call ~$1.32 (44% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $50 put ~$2.72 (90% ann.)",
+      "covered_call": "Sell 2027-01-15 $65 call ~$1.32 (46% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $50 put ~$2.72 (95% ann.)",
       "confidence": "High",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1644,140 +1648,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "BXC scored 60.6/100. Setup: revenue $3.07B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 54/100 (x0.25 = 13.5); sentiment 74/100 (x0.25 = 18.4); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; unprofitable; +69% to the $85.00 mean target; 10 recent headlines lean positive (3 positive / 1 negative words); rich CSP yield (90% ann.); wide bid/ask (illiquid); negative 1y trend (-18%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +1.8% over the hold). Sector thesis: lagging Industrials by 29pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "BBWI",
-      "company": "Bath & Body Works, Inc.",
-      "score": 60.3,
-      "action": "Accumulate",
-      "quality_grade": "C",
-      "analyst_upside_%": 66.3,
-      "expected_gain_%": 56.4,
-      "hist_win_rate": 0.75,
-      "hist_avg_return_%": 7.59,
-      "hist_trades": 4,
-      "risk_flags": [
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "good",
-          "text": "golden-cross regime"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -10.3,
-        "vs_sector": -21.9,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -14.3,
-        "confirms": false
-      },
-      "position": {
-        "shares": 211,
-        "value": 2859.05,
-        "risk_$": 248.98,
-        "basis": "1.0% of $25,000 at $1.18/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 68.0,
-        "fundamental": 63.0,
-        "options": 62.0,
-        "momentum": 30.0,
-        "sentiment": 52.3
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 13.55,
-      "stop_loss": 12.37,
-      "target1": 15.13,
-      "target2": 22.53333,
-      "risk_reward": 7.61,
-      "exit_plan": {
-        "entry": 13.55,
-        "target": 16.05,
-        "stop": 12.05,
-        "horizon_days": 10,
-        "target_pct": 18.42,
-        "stop_pct": -11.05,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": {
-        "regime": "lateral",
-        "position_in_range": 0.0,
-        "range_low": 13.55,
-        "range_high": 23.69,
-        "net_move_%": -9.5,
-        "range_width_%": 74.9,
-        "trend_r2": 0.167,
-        "midline_crossings": 31,
-        "action": "buy_zone",
-        "entry_target": 17.1,
-        "upside_to_range_high_%": 74.9,
-        "typical_wait_sessions": 45,
-        "reason": "Sideways for the window and trading in the bottom 0% of its $13.55-$23.69 range. This is where a range-bound name is worth buying \u2014 about 75% back to the top of the range.",
-        "factors": [
-          "-10% over the window against a 75%-wide range",
-          "trend line explains 17% of the move",
-          "crossed the midline 31 times",
-          "sitting 0% of the way up the range"
-        ]
-      },
-      "covered_call": "Sell 2026-12-24 $14 call ~$0.05 (135% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $14 put ~$0.03 (68% ann.)",
-      "confidence": "High",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 13.55,
-        "day_%": -1.6,
-        "week_%": -5.7,
-        "month_%": -31.0,
-        "rsi": 24.9,
-        "above_ema200": false,
-        "revenue_$B": 7.19,
-        "target": 22.53333,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "BBWI scored 60.3/100. Setup: revenue $7.19B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 63/100 (x0.25 = 15.8); sentiment 52/100 (x0.25 = 13.1); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 25); below EMA200; positive free cash flow; high gross margin (43%); insiders net buyers (66,012 bought vs 0 sold) across 6 open-market transactions; ratings cut: 2.79 \u2192 2.94 over the last quarter; rich CSP yield (68% ann.); wide bid/ask (illiquid); negative 1y trend (-27%); lagging XLY by -22pp (3mo). Backtest: this setup fired 4x historically, bounced 75% of the time (avg +7.6% over the hold). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "BXC scored 60.0/100. Setup: revenue $3.07B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 54/100 (x0.25 = 13.5); sentiment 71/100 (x0.25 = 17.8); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; unprofitable; +69% to the $85.00 mean target; 6.4% of float short; rich CSP yield (95% ann.); wide bid/ask (illiquid); negative 1y trend (-18%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +1.8% over the hold). Sector thesis: lagging Industrials by 29pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "BKV",
       "company": "BKV Corporation",
-      "score": 59.7,
+      "score": 59.9,
       "action": "Hold",
       "quality_grade": "C",
       "analyst_upside_%": 151.4,
@@ -1788,7 +1664,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (27%)"
+          "text": "high short interest (28%)"
         },
         {
           "level": "warn",
@@ -1833,7 +1709,7 @@
         "fundamental": 64.0,
         "options": 62.0,
         "momentum": 30.0,
-        "sentiment": 61.4
+        "sentiment": 62.2
       },
       "weights": {
         "technical": 0.35,
@@ -1858,8 +1734,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $12 call ~$0.12 (19% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $10 put ~$0.28 (46% ann.)",
+      "covered_call": "Sell 2027-01-15 $12 call ~$0.12 (20% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $10 put ~$0.28 (48% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -1888,12 +1764,252 @@
           "above_ema200"
         ]
       },
-      "reasoning": "BKV scored 59.7/100. Setup: revenue $1.40B. Contributions \u2014 technical 59/100 (x0.35 = 20.6); fundamental 64/100 (x0.25 = 16.0); sentiment 61/100 (x0.25 = 15.3); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 30); below EMA200; negative free cash flow; strong net margin (16%); strong buy consensus (1.09) from 11 analysts; 26.9% of float short; rich CSP yield (46% ann.); wide bid/ask (illiquid); negative 1y trend (-60%); sharp recent pullback (bounce setup). Sector thesis: lagging Energy by 49pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "BKV scored 59.9/100. Setup: revenue $1.40B. Contributions \u2014 technical 59/100 (x0.35 = 20.6); fundamental 64/100 (x0.25 = 16.0); sentiment 62/100 (x0.25 = 15.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 30); below EMA200; negative free cash flow; strong net margin (16%); strong buy consensus (1.09) from 11 analysts; 28.2% of float short; rich CSP yield (48% ann.); wide bid/ask (illiquid); negative 1y trend (-60%); sharp recent pullback (bounce setup). Sector thesis: lagging Energy by 49pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "BBWI",
+      "company": "Bath & Body Works, Inc.",
+      "score": 59.9,
+      "action": "Hold",
+      "quality_grade": "C",
+      "analyst_upside_%": 66.3,
+      "expected_gain_%": 56.4,
+      "hist_win_rate": 0.75,
+      "hist_avg_return_%": 7.59,
+      "hist_trades": 4,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (10%)"
+        },
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        },
+        {
+          "level": "good",
+          "text": "golden-cross regime"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -10.3,
+        "vs_sector": -21.9,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -14.3,
+        "confirms": false
+      },
+      "position": {
+        "shares": 211,
+        "value": 2859.05,
+        "risk_$": 248.98,
+        "basis": "1.0% of $25,000 at $1.18/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 68.0,
+        "fundamental": 63.0,
+        "options": 62.0,
+        "momentum": 30.0,
+        "sentiment": 50.8
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 13.55,
+      "stop_loss": 12.37,
+      "target1": 15.13,
+      "target2": 22.53333,
+      "risk_reward": 7.61,
+      "exit_plan": {
+        "entry": 13.55,
+        "target": 16.05,
+        "stop": 12.05,
+        "horizon_days": 10,
+        "target_pct": 18.42,
+        "stop_pct": -11.05,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": {
+        "regime": "lateral",
+        "position_in_range": 0.0,
+        "range_low": 13.55,
+        "range_high": 23.69,
+        "net_move_%": -9.5,
+        "range_width_%": 74.9,
+        "trend_r2": 0.167,
+        "midline_crossings": 31,
+        "action": "range_low",
+        "entry_target": 17.1,
+        "upside_to_range_high_%": 74.9,
+        "typical_wait_sessions": 45,
+        "reason": "Near the bottom of its sideways range, but the verdict is Hold \u2014 a low price alone is not a reason to buy.",
+        "factors": [
+          "-10% over the window against a 75%-wide range",
+          "trend line explains 17% of the move",
+          "crossed the midline 31 times",
+          "sitting 0% of the way up the range"
+        ]
+      },
+      "covered_call": "Sell 2026-12-31 $14 call ~$0.17 (79% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $14 put ~$0.28 (124% ann.)",
+      "confidence": "High",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 13.55,
+        "day_%": -1.6,
+        "week_%": -5.7,
+        "month_%": -31.0,
+        "rsi": 24.9,
+        "above_ema200": false,
+        "revenue_$B": 7.19,
+        "target": 22.53333,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "BBWI scored 59.9/100. Setup: revenue $7.19B. Contributions \u2014 technical 68/100 (x0.35 = 23.8); fundamental 63/100 (x0.25 = 15.8); sentiment 51/100 (x0.25 = 12.7); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 25); below EMA200; positive free cash flow; high gross margin (43%); 10.4% of float short; insiders net buyers (66,012 bought vs 0 sold) across 6 open-market transactions; rich CSP yield (124% ann.); wide bid/ask (illiquid); negative 1y trend (-27%); lagging XLY by -22pp (3mo). Backtest: this setup fired 4x historically, bounced 75% of the time (avg +7.6% over the hold). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "GAP",
+      "company": "Gap, Inc. (The)",
+      "score": 59.7,
+      "action": "Hold",
+      "quality_grade": "A",
+      "analyst_upside_%": 25.3,
+      "expected_gain_%": 15.2,
+      "hist_win_rate": 0,
+      "hist_avg_return_%": 0,
+      "hist_trades": 0,
+      "risk_flags": [
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        },
+        {
+          "level": "warn",
+          "text": "high beta (2.0)"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -11.8,
+        "vs_sector": -23.4,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -14.0,
+        "confirms": false
+      },
+      "position": {
+        "shares": 203,
+        "value": 3887.45,
+        "risk_$": 249.69,
+        "basis": "1.0% of $25,000 at $1.23/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 42.0,
+        "fundamental": 90.0,
+        "options": 70.0,
+        "momentum": 36.0,
+        "sentiment": 54.7
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 19.15,
+      "stop_loss": 17.92,
+      "target1": 20.78,
+      "target2": 23.98889,
+      "risk_reward": 3.93,
+      "exit_plan": {
+        "entry": 19.15,
+        "target": 21.73,
+        "stop": 17.6,
+        "horizon_days": 10,
+        "target_pct": 13.49,
+        "stop_pct": -8.09,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2026-12-31 $20 call ~$0.23 (71% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $19 put ~$0.31 (98% ann.)",
+      "confidence": "Medium",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 19.15,
+        "day_%": -0.6,
+        "week_%": -3.1,
+        "month_%": -17.5,
+        "rsi": 39.2,
+        "above_ema200": false,
+        "revenue_$B": 15.4,
+        "target": 23.98889,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "GAP scored 59.7/100. Setup: revenue $15.40B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 90/100 (x0.25 = 22.5); sentiment 55/100 (x0.25 = 13.7); options 70/100 (x0.10 = 7.0); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high gross margin (41%); +25% to the $23.99 mean target; insiders net sellers (4,562,985 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 44 open-market transactions; rich CSP yield (98% ann.); negative 1y trend (-25%); positive 6m trend. Sector thesis: lagging Consumer Cyclical by 23pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "M",
       "company": "Macy's Inc",
-      "score": 58.7,
+      "score": 58.4,
       "action": "Hold",
       "quality_grade": "B",
       "analyst_upside_%": 28.8,
@@ -1904,7 +2020,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (13%)"
+          "text": "high short interest (14%)"
         },
         {
           "level": "good",
@@ -1941,7 +2057,7 @@
         "fundamental": 72.0,
         "options": 62.0,
         "momentum": 24.0,
-        "sentiment": 58.9
+        "sentiment": 57.9
       },
       "weights": {
         "technical": 0.35,
@@ -1986,8 +2102,8 @@
           "sitting 17% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2026-12-24 $18 call ~$0.01 (10% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $18 put ~$0.04 (91% ann.)",
+      "covered_call": "Sell 2026-12-31 $18 call ~$0.11 (37% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $18 put ~$0.31 (103% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -2016,12 +2132,120 @@
           "above_ema200"
         ]
       },
-      "reasoning": "M scored 58.7/100. Setup: revenue $22.79B. Contributions \u2014 technical 53/100 (x0.35 = 18.5); fundamental 72/100 (x0.25 = 18.0); sentiment 59/100 (x0.25 = 14.7); options 62/100 (x0.10 = 6.2); momentum 24/100 (x0.05 = 1.2). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; high gross margin (40%); +29% to the $23.20 mean target; ratings upgraded: 2.85 \u2192 2.67 over the last quarter; rich CSP yield (91% ann.); wide bid/ask (illiquid); negative 1y trend (-17%); lagging SPY by -16pp (3mo). Sector thesis: lagging Consumer Cyclical by 28pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "M scored 58.4/100. Setup: revenue $22.79B. Contributions \u2014 technical 53/100 (x0.35 = 18.5); fundamental 72/100 (x0.25 = 18.0); sentiment 58/100 (x0.25 = 14.5); options 62/100 (x0.10 = 6.2); momentum 24/100 (x0.05 = 1.2). Key drivers: below EMA200; 50/200 golden cross; positive free cash flow; high gross margin (40%); +29% to the $23.20 mean target; ratings upgraded: 2.85 \u2192 2.67 over the last quarter; rich CSP yield (103% ann.); wide bid/ask (illiquid); negative 1y trend (-17%); lagging SPY by -16pp (3mo). Sector thesis: lagging Consumer Cyclical by 28pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "DKS",
+      "company": "Dick's Sporting Goods Inc",
+      "score": 57.9,
+      "action": "Hold",
+      "quality_grade": "A",
+      "analyst_upside_%": 31.2,
+      "expected_gain_%": 18.7,
+      "hist_win_rate": 1.0,
+      "hist_avg_return_%": 8.08,
+      "hist_trades": 2,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (23%)"
+        },
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -0.6,
+        "vs_sector": -12.2,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -1.1,
+        "confirms": false
+      },
+      "position": {
+        "shares": 31,
+        "value": 3944.13,
+        "risk_$": 249.86,
+        "basis": "1.0% of $25,000 at $8.06/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 42.0,
+        "fundamental": 85.0,
+        "options": 62.0,
+        "momentum": 36.0,
+        "sentiment": 55.8
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 127.23,
+      "stop_loss": 119.17,
+      "target1": 137.98,
+      "target2": 166.868,
+      "risk_reward": 4.92,
+      "exit_plan": {
+        "entry": 127.23,
+        "target": 144.23,
+        "stop": 117.03,
+        "horizon_days": 10,
+        "target_pct": 13.36,
+        "stop_pct": -8.02,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2026-12-31 $128 call ~$1.70 (81% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $127 put ~$2.27 (109% ann.)",
+      "confidence": "Medium",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 127.23,
+        "day_%": 0.1,
+        "week_%": -0.8,
+        "month_%": -19.0,
+        "rsi": 40.2,
+        "above_ema200": false,
+        "revenue_$B": 22.11,
+        "target": 166.868,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "DKS scored 57.9/100. Setup: revenue $22.11B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 85/100 (x0.25 = 21.2); sentiment 56/100 (x0.25 = 13.9); options 62/100 (x0.10 = 6.2); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high ROE (18%); +31% to the $166.87 mean target; buy consensus (2.34) from 25 analysts; rich CSP yield (109% ann.); wide bid/ask (illiquid); negative 1y trend (-37%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Cyclical by 12pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "NX",
       "company": "Quanex Building Products Corpor",
-      "score": 58.5,
+      "score": 57.6,
       "action": "Hold",
       "quality_grade": "B",
       "analyst_upside_%": 57.1,
@@ -2069,7 +2293,7 @@
         "fundamental": 69.0,
         "options": 62.0,
         "momentum": 46.0,
-        "sentiment": 72.2
+        "sentiment": 68.4
       },
       "weights": {
         "technical": 0.35,
@@ -2080,7 +2304,7 @@
       },
       "entry": 15.56,
       "stop_loss": 14.11,
-      "target1": 17.49,
+      "target1": 17.5,
       "target2": 24.45,
       "risk_reward": 6.13,
       "exit_plan": {
@@ -2088,7 +2312,7 @@
         "target": 18.62,
         "stop": 13.72,
         "horizon_days": 10,
-        "target_pct": 19.66,
+        "target_pct": 19.67,
         "stop_pct": -11.8,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
@@ -2114,8 +2338,8 @@
           "sitting 15% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $18 call ~$0.38 (40% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $15 put ~$0.47 (53% ann.)",
+      "covered_call": "Sell 2027-01-15 $18 call ~$0.38 (42% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $15 put ~$0.47 (55% ann.)",
       "confidence": "High",
       "criteria_passed": [
         "revenue_over_1b",
@@ -2144,223 +2368,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "NX scored 58.5/100. Setup: revenue $1.89B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 69/100 (x0.25 = 17.2); sentiment 72/100 (x0.25 = 18.1); options 62/100 (x0.10 = 6.2); momentum 46/100 (x0.05 = 2.3). Key drivers: below EMA200; positive free cash flow; earnings growth (18%); +57% to the $24.45 mean target; strong buy consensus (1.00) from 4 analysts \u2014 thin coverage, discounted; rich CSP yield (53% ann.); wide bid/ask (illiquid); positive 1y trend (5%); lagging XLI by -17pp (3mo). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +1.0% over the hold). Sector thesis: lagging Industrials by 17pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "GAP",
-      "company": "Gap, Inc. (The)",
-      "score": 58.0,
-      "action": "Hold",
-      "quality_grade": "A",
-      "analyst_upside_%": 25.3,
-      "expected_gain_%": 15.2,
-      "hist_win_rate": 0,
-      "hist_avg_return_%": 0,
-      "hist_trades": 0,
-      "risk_flags": [
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "warn",
-          "text": "high beta (2.0)"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -11.8,
-        "vs_sector": -23.4,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -14.0,
-        "confirms": false
-      },
-      "position": {
-        "shares": 203,
-        "value": 3887.45,
-        "risk_$": 249.69,
-        "basis": "1.0% of $25,000 at $1.23/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 42.0,
-        "fundamental": 90.0,
-        "options": 52.0,
-        "momentum": 36.0,
-        "sentiment": 55.0
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 19.15,
-      "stop_loss": 17.92,
-      "target1": 20.78,
-      "target2": 23.98889,
-      "risk_reward": 3.93,
-      "exit_plan": {
-        "entry": 19.15,
-        "target": 21.73,
-        "stop": 17.6,
-        "horizon_days": 10,
-        "target_pct": 13.49,
-        "stop_pct": -8.09,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2026-12-24 $20 call ~$0.04 (86% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $19 put ~$0.01 (29% ann.)",
-      "confidence": "Medium",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 19.15,
-        "day_%": -0.6,
-        "week_%": -3.1,
-        "month_%": -17.5,
-        "rsi": 39.2,
-        "above_ema200": false,
-        "revenue_$B": 15.4,
-        "target": 23.98889,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "GAP scored 58.0/100. Setup: revenue $15.40B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 90/100 (x0.25 = 22.5); sentiment 55/100 (x0.25 = 13.8); options 52/100 (x0.10 = 5.2); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high gross margin (41%); +25% to the $23.99 mean target; insiders net sellers (4,562,985 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 44 open-market transactions; solid CSP yield (29% ann.); wide bid/ask (illiquid); negative 1y trend (-25%); positive 6m trend. Sector thesis: lagging Consumer Cyclical by 23pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "DKS",
-      "company": "Dick's Sporting Goods Inc",
-      "score": 57.8,
-      "action": "Hold",
-      "quality_grade": "A",
-      "analyst_upside_%": 31.2,
-      "expected_gain_%": 18.7,
-      "hist_win_rate": 1.0,
-      "hist_avg_return_%": 8.08,
-      "hist_trades": 2,
-      "risk_flags": [
-        {
-          "level": "warn",
-          "text": "high short interest (25%)"
-        },
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -0.6,
-        "vs_sector": -12.2,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -1.1,
-        "confirms": false
-      },
-      "position": {
-        "shares": 31,
-        "value": 3944.13,
-        "risk_$": 249.86,
-        "basis": "1.0% of $25,000 at $8.06/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 42.0,
-        "fundamental": 85.0,
-        "options": 62.0,
-        "momentum": 36.0,
-        "sentiment": 55.2
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 127.23,
-      "stop_loss": 119.17,
-      "target1": 137.98,
-      "target2": 166.868,
-      "risk_reward": 4.92,
-      "exit_plan": {
-        "entry": 127.23,
-        "target": 144.23,
-        "stop": 117.03,
-        "horizon_days": 10,
-        "target_pct": 13.36,
-        "stop_pct": -8.02,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2026-12-24 $128 call ~$0.03 (7% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $127 put ~$0.57 (165% ann.)",
-      "confidence": "Medium",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 127.23,
-        "day_%": 0.1,
-        "week_%": -0.8,
-        "month_%": -19.0,
-        "rsi": 40.2,
-        "above_ema200": false,
-        "revenue_$B": 22.11,
-        "target": 166.868,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "DKS scored 57.8/100. Setup: revenue $22.11B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 85/100 (x0.25 = 21.2); sentiment 55/100 (x0.25 = 13.8); options 62/100 (x0.10 = 6.2); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high ROE (18%); +31% to the $166.87 mean target; 24.6% of float short; rich CSP yield (165% ann.); wide bid/ask (illiquid); negative 1y trend (-37%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Cyclical by 12pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "NX scored 57.6/100. Setup: revenue $1.89B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 69/100 (x0.25 = 17.2); sentiment 68/100 (x0.25 = 17.1); options 62/100 (x0.10 = 6.2); momentum 46/100 (x0.05 = 2.3). Key drivers: below EMA200; positive free cash flow; earnings growth (18%); +57% to the $24.45 mean target; strong buy consensus (1.00) from 4 analysts \u2014 thin coverage, discounted; rich CSP yield (55% ann.); wide bid/ask (illiquid); positive 1y trend (5%); lagging XLI by -17pp (3mo). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +1.0% over the hold). Sector thesis: lagging Industrials by 17pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "ROCK",
@@ -2446,8 +2454,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $25 call ~$2.70 (179% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $22 put ~$1.05 (77% ann.)",
+      "covered_call": "Sell 2027-01-15 $25 call ~$2.70 (188% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $22 put ~$1.05 (81% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -2476,7 +2484,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "ROCK scored 57.0/100. Setup: revenue $1.61B. Contributions \u2014 technical 47/100 (x0.35 = 16.4); fundamental 57/100 (x0.25 = 14.2); sentiment 74/100 (x0.25 = 18.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; MACD histogram turning up; positive free cash flow; unprofitable; +121% to the $55.25 mean target; strong buy consensus (1.33) from 4 analysts \u2014 thin coverage, discounted; rich CSP yield (77% ann.); wide bid/ask (illiquid); negative 1y trend (-49%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 37pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "ROCK scored 57.0/100. Setup: revenue $1.61B. Contributions \u2014 technical 47/100 (x0.35 = 16.4); fundamental 57/100 (x0.25 = 14.2); sentiment 74/100 (x0.25 = 18.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; MACD histogram turning up; positive free cash flow; unprofitable; +121% to the $55.25 mean target; strong buy consensus (1.33) from 4 analysts \u2014 thin coverage, discounted; rich CSP yield (81% ann.); wide bid/ask (illiquid); negative 1y trend (-49%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 37pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "BHF",
@@ -2554,8 +2562,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $30 call ~$1.23 (71% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $28 put ~$1.55 (94% ann.)",
+      "covered_call": "Sell 2027-01-15 $30 call ~$1.23 (75% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $28 put ~$1.55 (98% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -2584,12 +2592,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "BHF scored 56.7/100. Setup: revenue $5.81B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 58/100 (x0.25 = 14.5); sentiment 62/100 (x0.25 = 15.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 34); below EMA200; positive free cash flow; shrinking revenue; +34% to the $38.00 mean target; ratings upgraded: 3.29 \u2192 3.00 over the last quarter; rich CSP yield (94% ann.); wide bid/ask (illiquid); negative 1y trend (-56%); sharp recent pullback (bounce setup). Sector thesis: lagging Financial Services by 46pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "BHF scored 56.7/100. Setup: revenue $5.81B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 58/100 (x0.25 = 14.5); sentiment 62/100 (x0.25 = 15.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 34); below EMA200; positive free cash flow; shrinking revenue; +34% to the $38.00 mean target; ratings upgraded: 3.29 \u2192 3.00 over the last quarter; rich CSP yield (98% ann.); wide bid/ask (illiquid); negative 1y trend (-56%); sharp recent pullback (bounce setup). Sector thesis: lagging Financial Services by 46pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "BLDR",
       "company": "Builders FirstSource, Inc.",
-      "score": 56.1,
+      "score": 56.0,
       "action": "Hold",
       "quality_grade": "D",
       "analyst_upside_%": 42.7,
@@ -2633,7 +2641,7 @@
         "fundamental": 54.0,
         "options": 70.0,
         "momentum": 30.0,
-        "sentiment": 60.8
+        "sentiment": 60.2
       },
       "weights": {
         "technical": 0.35,
@@ -2658,8 +2666,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $48 call ~$1.98 (70% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $45 put ~$1.30 (48% ann.)",
+      "covered_call": "Sell 2027-01-15 $48 call ~$1.98 (73% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $45 put ~$1.30 (50% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -2688,7 +2696,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "BLDR scored 56.1/100. Setup: revenue $14.36B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 54/100 (x0.25 = 13.5); sentiment 61/100 (x0.25 = 15.2); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; shrinking revenue; insiders net buyers (556,948 bought vs 27,750 sold) across 8 open-market transactions; +43% to the $67.05 mean target; rich CSP yield (48% ann.); negative 1y trend (-54%); lagging XLI by -18pp (3mo). Sector thesis: lagging Industrials by 18pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "BLDR scored 56.0/100. Setup: revenue $14.36B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 54/100 (x0.25 = 13.5); sentiment 60/100 (x0.25 = 15.1); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 33); below EMA200; positive free cash flow; shrinking revenue; insiders net buyers (556,948 bought vs 27,750 sold) across 8 open-market transactions; +43% to the $67.05 mean target; rich CSP yield (50% ann.); negative 1y trend (-54%); lagging XLI by -18pp (3mo). Sector thesis: lagging Industrials by 18pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "LGIH",
@@ -2774,7 +2782,7 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $35 call ~$1.95 (94% ann.)",
+      "covered_call": "Sell 2027-01-15 $35 call ~$1.95 (98% ann.)",
       "cash_secured_put": null,
       "confidence": "Low",
       "criteria_passed": [
@@ -2805,126 +2813,6 @@
         ]
       },
       "reasoning": "LGIH scored 56.0/100. Setup: revenue $1.72B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 80/100 (x0.25 = 20.0); sentiment 63/100 (x0.25 = 15.7); options 42/100 (x0.10 = 4.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; revenue growth (10%); +170% to the $93.00 mean target; 19.7% of float short; wide bid/ask (illiquid); negative 1y trend (-19%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 33% of the time (avg -8.8% over the hold). Sector thesis: lagging Consumer Cyclical by 34pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "HOV",
-      "company": "Hovnanian Enterprises, Inc.",
-      "score": 55.9,
-      "action": "Hold",
-      "quality_grade": "F",
-      "analyst_upside_%": 42.1,
-      "expected_gain_%": 15.6,
-      "hist_win_rate": 0.6,
-      "hist_avg_return_%": -1.85,
-      "hist_trades": 5,
-      "risk_flags": [
-        {
-          "level": "warn",
-          "text": "high short interest (10%)"
-        },
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "warn",
-          "text": "negative free cash flow"
-        },
-        {
-          "level": "info",
-          "text": "small cap (thinner liquidity)"
-        },
-        {
-          "level": "warn",
-          "text": "high beta (2.0)"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -49.4,
-        "vs_sector": -61.1,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -51.4,
-        "confirms": false
-      },
-      "position": {
-        "shares": 35,
-        "value": 1822.45,
-        "risk_$": 246.75,
-        "basis": "1.0% of $25,000 at $7.05/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 62.0,
-        "fundamental": 38.0,
-        "options": 50.0,
-        "momentum": 30.0,
-        "sentiment": 72.9
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 52.07,
-      "stop_loss": 45.02,
-      "target1": 61.47,
-      "target2": 74.0,
-      "risk_reward": 3.11,
-      "exit_plan": {
-        "entry": 52.07,
-        "target": 66.93,
-        "stop": 44.26,
-        "horizon_days": 10,
-        "target_pct": 28.54,
-        "stop_pct": -15.0,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": null,
-      "cash_secured_put": null,
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 52.07,
-        "day_%": 0.9,
-        "week_%": -5.3,
-        "month_%": -45.7,
-        "rsi": 24.7,
-        "above_ema200": false,
-        "revenue_$B": 2.84,
-        "target": 74.0,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "HOV scored 55.9/100. Setup: revenue $2.84B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 38/100 (x0.25 = 9.5); sentiment 73/100 (x0.25 = 18.2); options 50/100 (x0.10 = 5.0); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 25); below EMA200; negative free cash flow; rich PEG (17.00); +42% to the $74.00 mean target; insiders net sellers (24,498 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 7 open-market transactions; no options data; negative 1y trend (-47%); sharp recent pullback (bounce setup). Backtest: this setup fired 5x historically, bounced 60% of the time (avg -1.9% over the hold). Sector thesis: lagging Consumer Cyclical by 61pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "LEN-B",
@@ -3032,7 +2920,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "LEN-B scored 55.8/100. Setup: revenue $30.25B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 48/100 (x0.25 = 12.0); sentiment 64/100 (x0.25 = 15.9); options 50/100 (x0.10 = 5.0); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 23); below EMA200; shrinking revenue; rich PEG (53.87); insiders net buyers (94,157 bought vs 0 sold) across 3 open-market transactions; 6.1% of float short; no options data; negative 1y trend (-36%); lagging SPY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "LEN-B scored 55.8/100. Setup: revenue $30.25B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 48/100 (x0.25 = 12.0); sentiment 64/100 (x0.25 = 15.9); options 50/100 (x0.10 = 5.0); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 23); below EMA200; shrinking revenue; rich PEG (53.62); insiders net buyers (94,157 bought vs 0 sold) across 3 open-market transactions; 6.1% of float short; no options data; negative 1y trend (-36%); lagging SPY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 32pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "HUBG",
@@ -3110,8 +2998,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $20 call ~$0.72 (64% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $18 put ~$0.68 (64% ann.)",
+      "covered_call": "Sell 2027-01-15 $20 call ~$0.72 (67% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $18 put ~$0.68 (67% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -3140,7 +3028,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "HUBG scored 55.6/100. Setup: revenue $3.73B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 69/100 (x0.25 = 17.2); sentiment 61/100 (x0.25 = 15.3); options 68/100 (x0.10 = 6.8); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; shrinking revenue; buy consensus (2.17) from 10 analysts; +70% to the $31.90 mean target; rich CSP yield (64% ann.); wide bid/ask (illiquid); negative 1y trend (-57%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 36pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "HUBG scored 55.6/100. Setup: revenue $3.73B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 69/100 (x0.25 = 17.2); sentiment 61/100 (x0.25 = 15.3); options 68/100 (x0.10 = 6.8); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; shrinking revenue; buy consensus (2.17) from 10 analysts; +70% to the $31.90 mean target; rich CSP yield (67% ann.); wide bid/ask (illiquid); negative 1y trend (-57%); sharp recent pullback (bounce setup). Sector thesis: lagging Industrials by 36pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "GRBK",
@@ -3238,8 +3126,8 @@
           "sitting 4% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $60 call ~$0.10 (3% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $45 put ~$0.35 (13% ann.)",
+      "covered_call": "Sell 2027-01-15 $60 call ~$0.10 (4% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $45 put ~$0.35 (14% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -3271,50 +3159,54 @@
       "reasoning": "GRBK scored 54.9/100. Setup: revenue $1.93B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 55/100 (x0.25 = 13.8); sentiment 66/100 (x0.25 = 16.6); options 42/100 (x0.10 = 4.2); momentum 30/100 (x0.05 = 1.5). Key drivers: oversold (RSI 31); below EMA200; negative free cash flow; high ROA (8%); +27% to the $62.00 mean target; 0.0% of float short; wide bid/ask (illiquid); negative 1y trend (-22%); sharp recent pullback (bounce setup). Sector thesis: lagging Consumer Cyclical by 34pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
-      "ticker": "CPRI",
-      "company": "Capri Holdings Limited",
-      "score": 53.8,
+      "ticker": "RH",
+      "company": "RH",
+      "score": 54.1,
       "action": "Hold",
-      "quality_grade": "D",
-      "analyst_upside_%": 61.4,
-      "expected_gain_%": 24.5,
+      "quality_grade": "C",
+      "analyst_upside_%": 48.4,
+      "expected_gain_%": 19.4,
       "hist_win_rate": 0.333,
-      "hist_avg_return_%": 0.15,
-      "hist_trades": 3,
+      "hist_avg_return_%": -7.05,
+      "hist_trades": 9,
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (12%)"
+          "text": "high short interest (68%)"
+        },
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
         },
         {
           "level": "warn",
-          "text": "high leverage (D/E 2150%)"
+          "text": "high leverage (D/E 3561%)"
         },
         {
           "level": "info",
           "text": "small cap (thinner liquidity)"
         },
         {
-          "level": "good",
-          "text": "golden-cross regime"
+          "level": "warn",
+          "text": "high beta (2.0)"
         }
       ],
       "rel_strength": {
-        "vs_spy": 1.6,
-        "vs_sector": -10.0,
+        "vs_spy": -49.6,
+        "vs_sector": -61.2,
         "sector": "Consumer Cyclical",
         "sector_etf": "XLY"
       },
       "mtf": {
         "weekly_trend": "down",
-        "weekly_return_%": -0.5,
+        "weekly_return_%": -46.4,
         "confirms": false
       },
       "position": {
-        "shares": 210,
-        "value": 2902.2,
-        "risk_$": 249.9,
-        "basis": "1.0% of $25,000 at $1.19/share stop distance"
+        "shares": 29,
+        "value": 1649.81,
+        "risk_$": 245.34,
+        "basis": "1.0% of $25,000 at $8.46/share stop distance"
       },
       "rr_pass": true,
       "csp_signal": {
@@ -3325,11 +3217,11 @@
         "reason": "no meaningful dip today"
       },
       "subscores": {
-        "technical": 60.0,
-        "fundamental": 54.0,
-        "options": 58.0,
-        "momentum": 36.0,
-        "sentiment": 46.9
+        "technical": 62.0,
+        "fundamental": 63.0,
+        "options": 70.0,
+        "momentum": 30.0,
+        "sentiment": 32.7
       },
       "weights": {
         "technical": 0.35,
@@ -3338,24 +3230,24 @@
         "momentum": 0.05,
         "sentiment": 0.25
       },
-      "entry": 13.82,
-      "stop_loss": 12.63,
-      "target1": 15.41,
-      "target2": 22.3,
-      "risk_reward": 7.13,
+      "entry": 56.89,
+      "stop_loss": 48.43,
+      "target1": 68.17,
+      "target2": 84.4375,
+      "risk_reward": 3.26,
       "exit_plan": {
-        "entry": 13.82,
-        "target": 16.33,
-        "stop": 12.32,
+        "entry": 56.89,
+        "target": 73.96,
+        "stop": 48.36,
         "horizon_days": 10,
-        "target_pct": 18.15,
-        "stop_pct": -10.89,
+        "target_pct": 30.0,
+        "stop_pct": -15.0,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $15 call ~$0.25 (30% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $12 put ~$0.20 (27% ann.)",
+      "covered_call": "Sell 2026-12-31 $57 call ~$1.48 (158% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $56 put ~$1.20 (130% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -3366,14 +3258,14 @@
         "above_ema200"
       ],
       "metrics": {
-        "price": 13.82,
-        "day_%": 0.4,
-        "week_%": -5.2,
-        "month_%": -23.2,
-        "rsi": 30.1,
+        "price": 56.89,
+        "day_%": 0.6,
+        "week_%": -5.0,
+        "month_%": -49.4,
+        "rsi": 21.3,
         "above_ema200": false,
-        "revenue_$B": 3.4,
-        "target": 22.3,
+        "revenue_$B": 3.47,
+        "target": 84.4375,
         "profile": "opportunity",
         "passed": [
           "revenue_over_1b",
@@ -3384,12 +3276,240 @@
           "above_ema200"
         ]
       },
-      "reasoning": "CPRI scored 53.8/100. Setup: revenue $3.40B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 54/100 (x0.25 = 13.5); sentiment 47/100 (x0.25 = 11.7); options 58/100 (x0.10 = 5.8); momentum 36/100 (x0.05 = 1.8). Key drivers: oversold (RSI 30); below EMA200; positive free cash flow; high gross margin (63%); ratings cut: 2.31 \u2192 2.53 over the last quarter; 11.8% of float short; solid CSP yield (27% ann.); wide bid/ask (illiquid); negative 1y trend (-44%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Backtest: this setup fired 3x historically, bounced 33% of the time (avg +0.1% over the hold). Sector thesis: lagging Consumer Cyclical by 10pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "RH scored 54.1/100. Setup: revenue $3.47B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 63/100 (x0.25 = 15.8); sentiment 33/100 (x0.25 = 8.2); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 21); below EMA200; positive free cash flow; high gross margin (42%); 68.1% of float short; ratings cut: 2.70 \u2192 3.10 over the last quarter; rich CSP yield (130% ann.); negative 1y trend (-69%); sharp recent pullback (bounce setup). Backtest: this setup fired 9x historically, bounced 33% of the time (avg -7.0% over the hold). Sector thesis: lagging Consumer Cyclical by 61pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "HOV",
+      "company": "Hovnanian Enterprises, Inc.",
+      "score": 53.8,
+      "action": "Hold",
+      "quality_grade": "F",
+      "analyst_upside_%": 42.1,
+      "expected_gain_%": 15.6,
+      "hist_win_rate": 0.6,
+      "hist_avg_return_%": -1.85,
+      "hist_trades": 5,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (11%)"
+        },
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        },
+        {
+          "level": "warn",
+          "text": "negative free cash flow"
+        },
+        {
+          "level": "info",
+          "text": "small cap (thinner liquidity)"
+        },
+        {
+          "level": "warn",
+          "text": "high beta (2.0)"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -49.4,
+        "vs_sector": -61.1,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -51.4,
+        "confirms": false
+      },
+      "position": {
+        "shares": 35,
+        "value": 1822.45,
+        "risk_$": 246.75,
+        "basis": "1.0% of $25,000 at $7.05/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 62.0,
+        "fundamental": 38.0,
+        "options": 50.0,
+        "momentum": 30.0,
+        "sentiment": 64.3
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 52.07,
+      "stop_loss": 45.02,
+      "target1": 61.47,
+      "target2": 74.0,
+      "risk_reward": 3.11,
+      "exit_plan": {
+        "entry": 52.07,
+        "target": 66.93,
+        "stop": 44.26,
+        "horizon_days": 10,
+        "target_pct": 28.54,
+        "stop_pct": -15.0,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": null,
+      "cash_secured_put": null,
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 52.07,
+        "day_%": 0.9,
+        "week_%": -5.3,
+        "month_%": -45.7,
+        "rsi": 24.7,
+        "above_ema200": false,
+        "revenue_$B": 2.84,
+        "target": 74.0,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "HOV scored 53.8/100. Setup: revenue $2.84B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 38/100 (x0.25 = 9.5); sentiment 64/100 (x0.25 = 16.1); options 50/100 (x0.10 = 5.0); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 25); below EMA200; negative free cash flow; rich PEG (17.14); +42% to the $74.00 mean target; 11.4% of float short; no options data; negative 1y trend (-47%); sharp recent pullback (bounce setup). Backtest: this setup fired 5x historically, bounced 60% of the time (avg -1.9% over the hold). Sector thesis: lagging Consumer Cyclical by 61pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "LEN",
+      "company": "Lennar Corporation",
+      "score": 53.5,
+      "action": "Hold",
+      "quality_grade": "D",
+      "analyst_upside_%": 0.2,
+      "expected_gain_%": 0.1,
+      "hist_win_rate": 1.0,
+      "hist_avg_return_%": 4.65,
+      "hist_trades": 1,
+      "risk_flags": [
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        },
+        {
+          "level": "warn",
+          "text": "R:R 0.02 below 1.5 floor"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -18.4,
+        "vs_sector": -30.0,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -17.5,
+        "confirms": false
+      },
+      "position": {
+        "shares": 58,
+        "value": 3663.28,
+        "risk_$": 249.98,
+        "basis": "1.0% of $25,000 at $4.31/share stop distance"
+      },
+      "rr_pass": false,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 62.0,
+        "fundamental": 48.0,
+        "options": 62.0,
+        "momentum": 24.0,
+        "sentiment": 49.8
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 63.16,
+      "stop_loss": 58.85,
+      "target1": 68.91,
+      "target2": 63.26667,
+      "risk_reward": 0.02,
+      "exit_plan": {
+        "entry": 63.16,
+        "target": 72.25,
+        "stop": 57.71,
+        "horizon_days": 10,
+        "target_pct": 14.39,
+        "stop_pct": -8.63,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2026-12-31 $64 call ~$0.75 (72% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $63 put ~$0.82 (80% ann.)",
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 63.16,
+        "day_%": -0.3,
+        "week_%": -4.4,
+        "month_%": -27.2,
+        "rsi": 24.9,
+        "above_ema200": false,
+        "revenue_$B": 30.25,
+        "target": 63.26667,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "LEN scored 53.5/100. Setup: revenue $30.25B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 48/100 (x0.25 = 12.0); sentiment 50/100 (x0.25 = 12.4); options 62/100 (x0.10 = 6.2); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 25); below EMA200; shrinking revenue; rich PEG (55.81); insiders net buyers (5,728,419 bought vs 0 sold) across 3 open-market transactions; 0.3% of float short; rich CSP yield (80% ann.); wide bid/ask (illiquid); negative 1y trend (-38%); lagging SPY by -18pp (3mo). Sector thesis: lagging Consumer Cyclical by 30pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "NVR",
       "company": "NVR, Inc.",
-      "score": 53.6,
+      "score": 53.5,
       "action": "Hold",
       "quality_grade": "B",
       "analyst_upside_%": 28.3,
@@ -3432,7 +3552,7 @@
         "fundamental": 74.0,
         "options": 50.0,
         "momentum": 24.0,
-        "sentiment": 40.2
+        "sentiment": 39.5
       },
       "weights": {
         "technical": 0.35,
@@ -3487,12 +3607,240 @@
           "above_ema200"
         ]
       },
-      "reasoning": "NVR scored 53.6/100. Setup: revenue $9.41B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 74/100 (x0.25 = 18.5); sentiment 40/100 (x0.25 = 10.1); options 50/100 (x0.10 = 5.0); momentum 24/100 (x0.05 = 1.2). Key drivers: oversold (RSI 31); below EMA200; positive free cash flow; high ROE (28%); ratings cut: 2.83 \u2192 3.43 over the last quarter; +28% to the $6229.67 mean target; no options data; negative 1y trend (-34%); lagging SPY by -17pp (3mo). Sector thesis: lagging Consumer Cyclical by 29pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "NVR scored 53.5/100. Setup: revenue $9.41B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 74/100 (x0.25 = 18.5); sentiment 40/100 (x0.25 = 9.9); options 50/100 (x0.10 = 5.0); momentum 24/100 (x0.05 = 1.2). Key drivers: oversold (RSI 31); below EMA200; positive free cash flow; high ROE (28%); ratings cut: 2.83 \u2192 3.43 over the last quarter; +28% to the $6229.67 mean target; no options data; negative 1y trend (-34%); lagging SPY by -17pp (3mo). Sector thesis: lagging Consumer Cyclical by 29pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "CPRI",
+      "company": "Capri Holdings Limited",
+      "score": 53.4,
+      "action": "Hold",
+      "quality_grade": "D",
+      "analyst_upside_%": 61.4,
+      "expected_gain_%": 24.5,
+      "hist_win_rate": 0.333,
+      "hist_avg_return_%": 0.15,
+      "hist_trades": 3,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (14%)"
+        },
+        {
+          "level": "warn",
+          "text": "high leverage (D/E 2150%)"
+        },
+        {
+          "level": "info",
+          "text": "small cap (thinner liquidity)"
+        },
+        {
+          "level": "good",
+          "text": "golden-cross regime"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": 1.6,
+        "vs_sector": -10.0,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -0.5,
+        "confirms": false
+      },
+      "position": {
+        "shares": 210,
+        "value": 2902.2,
+        "risk_$": 249.9,
+        "basis": "1.0% of $25,000 at $1.19/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 60.0,
+        "fundamental": 54.0,
+        "options": 58.0,
+        "momentum": 36.0,
+        "sentiment": 45.3
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 13.82,
+      "stop_loss": 12.63,
+      "target1": 15.41,
+      "target2": 22.3,
+      "risk_reward": 7.13,
+      "exit_plan": {
+        "entry": 13.82,
+        "target": 16.33,
+        "stop": 12.32,
+        "horizon_days": 10,
+        "target_pct": 18.15,
+        "stop_pct": -10.89,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2027-01-15 $15 call ~$0.25 (31% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $12 put ~$0.20 (28% ann.)",
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 13.82,
+        "day_%": 0.4,
+        "week_%": -5.2,
+        "month_%": -23.2,
+        "rsi": 30.1,
+        "above_ema200": false,
+        "revenue_$B": 3.4,
+        "target": 22.3,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "CPRI scored 53.4/100. Setup: revenue $3.40B. Contributions \u2014 technical 60/100 (x0.35 = 21.0); fundamental 54/100 (x0.25 = 13.5); sentiment 45/100 (x0.25 = 11.3); options 58/100 (x0.10 = 5.8); momentum 36/100 (x0.05 = 1.8). Key drivers: oversold (RSI 30); below EMA200; positive free cash flow; high gross margin (63%); 14.1% of float short; ratings cut: 2.31 \u2192 2.53 over the last quarter; solid CSP yield (28% ann.); wide bid/ask (illiquid); negative 1y trend (-44%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Backtest: this setup fired 3x historically, bounced 33% of the time (avg +0.1% over the hold). Sector thesis: lagging Consumer Cyclical by 10pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "GLOB",
+      "company": "Globant S.A.",
+      "score": 52.8,
+      "action": "Hold",
+      "quality_grade": "D",
+      "analyst_upside_%": 29.7,
+      "expected_gain_%": 11.7,
+      "hist_win_rate": 0.571,
+      "hist_avg_return_%": -1.7,
+      "hist_trades": 7,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (16%)"
+        },
+        {
+          "level": "info",
+          "text": "small cap (thinner liquidity)"
+        },
+        {
+          "level": "good",
+          "text": "golden-cross regime"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": 21.6,
+        "vs_sector": 32.4,
+        "sector": "Technology",
+        "sector_etf": "XLK"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": 7.9,
+        "confirms": false
+      },
+      "position": {
+        "shares": 82,
+        "value": 3353.8,
+        "risk_$": 247.64,
+        "basis": "1.0% of $25,000 at $3.02/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 48.0,
+        "fundamental": 48.0,
+        "options": 62.0,
+        "momentum": 54.0,
+        "sentiment": 60.4
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 40.9,
+      "stop_loss": 37.88,
+      "target1": 44.92,
+      "target2": 53.04762,
+      "risk_reward": 4.02,
+      "exit_plan": {
+        "entry": 40.9,
+        "target": 47.26,
+        "stop": 37.08,
+        "horizon_days": 10,
+        "target_pct": 15.55,
+        "stop_pct": -9.33,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2027-01-15 $45 call ~$0.53 (22% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $40 put ~$1.30 (56% ann.)",
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback"
+      ],
+      "criteria_failed": [
+        "oversold_rsi",
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 40.9,
+        "day_%": 1.4,
+        "week_%": 4.5,
+        "month_%": -18.5,
+        "rsi": 42.6,
+        "above_ema200": false,
+        "revenue_$B": 2.45,
+        "target": 53.04762,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback"
+        ],
+        "failed": [
+          "oversold_rsi",
+          "above_ema200"
+        ]
+      },
+      "reasoning": "GLOB scored 52.8/100. Setup: revenue $2.45B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 48/100 (x0.25 = 12.0); sentiment 60/100 (x0.25 = 15.1); options 62/100 (x0.10 = 6.2); momentum 54/100 (x0.05 = 2.7). Key drivers: below EMA200; 50/200 golden cross; shrinking revenue; rich PEG (24.99); buy consensus (2.30) from 21 analysts; +30% to the $53.05 mean target; rich CSP yield (56% ann.); wide bid/ask (illiquid); negative 1y trend (-39%); positive 6m trend. Backtest: this setup fired 7x historically, bounced 57% of the time (avg -1.7% over the hold). Sector thesis: outperforming Technology by 32pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "WGO",
       "company": "Winnebago Industries, Inc.",
-      "score": 53.1,
+      "score": 52.7,
       "action": "Hold",
       "quality_grade": "B",
       "analyst_upside_%": 31.2,
@@ -3503,7 +3851,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (13%)"
+          "text": "high short interest (14%)"
         },
         {
           "level": "info",
@@ -3544,7 +3892,7 @@
         "fundamental": 68.0,
         "options": 62.0,
         "momentum": 30.0,
-        "sentiment": 54.8
+        "sentiment": 53.1
       },
       "weights": {
         "technical": 0.35,
@@ -3569,8 +3917,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $25 call ~$0.35 (25% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $22 put ~$0.68 (50% ann.)",
+      "covered_call": "Sell 2027-01-15 $25 call ~$0.35 (26% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $22 put ~$0.68 (52% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -3599,132 +3947,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "WGO scored 53.1/100. Setup: revenue $2.63B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 68/100 (x0.25 = 17.0); sentiment 55/100 (x0.25 = 13.7); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; shrinking revenue; buy consensus (2.47) from 11 analysts; +31% to the $30.55 mean target; rich CSP yield (50% ann.); wide bid/ask (illiquid); negative 1y trend (-43%); lagging XLY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 20pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "RH",
-      "company": "RH",
-      "score": 52.9,
-      "action": "Hold",
-      "quality_grade": "C",
-      "analyst_upside_%": 48.4,
-      "expected_gain_%": 19.4,
-      "hist_win_rate": 0.333,
-      "hist_avg_return_%": -7.05,
-      "hist_trades": 9,
-      "risk_flags": [
-        {
-          "level": "warn",
-          "text": "high short interest (51%)"
-        },
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "warn",
-          "text": "high leverage (D/E 3561%)"
-        },
-        {
-          "level": "info",
-          "text": "small cap (thinner liquidity)"
-        },
-        {
-          "level": "warn",
-          "text": "high beta (2.0)"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -49.6,
-        "vs_sector": -61.2,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -46.4,
-        "confirms": false
-      },
-      "position": {
-        "shares": 29,
-        "value": 1649.81,
-        "risk_$": 245.34,
-        "basis": "1.0% of $25,000 at $8.46/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 62.0,
-        "fundamental": 63.0,
-        "options": 52.0,
-        "momentum": 30.0,
-        "sentiment": 35.0
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 56.89,
-      "stop_loss": 48.43,
-      "target1": 68.17,
-      "target2": 84.4375,
-      "risk_reward": 3.26,
-      "exit_plan": {
-        "entry": 56.89,
-        "target": 73.96,
-        "stop": 48.36,
-        "horizon_days": 10,
-        "target_pct": 30.0,
-        "stop_pct": -15.0,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2026-12-24 $57 call ~$0.07 (48% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $56 put ~$0.03 (16% ann.)",
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 56.89,
-        "day_%": 0.6,
-        "week_%": -5.0,
-        "month_%": -49.4,
-        "rsi": 21.3,
-        "above_ema200": false,
-        "revenue_$B": 3.47,
-        "target": 84.4375,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "RH scored 52.9/100. Setup: revenue $3.47B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 63/100 (x0.25 = 15.8); sentiment 35/100 (x0.25 = 8.8); options 52/100 (x0.10 = 5.2); momentum 30/100 (x0.05 = 1.5). Key drivers: deeply oversold (RSI 21); below EMA200; positive free cash flow; high gross margin (42%); ratings cut: 2.70 \u2192 3.10 over the last quarter; 51.2% of float short; solid CSP yield (16% ann.); wide bid/ask (illiquid); negative 1y trend (-69%); sharp recent pullback (bounce setup). Backtest: this setup fired 9x historically, bounced 33% of the time (avg -7.0% over the hold). Sector thesis: lagging Consumer Cyclical by 61pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "WGO scored 52.7/100. Setup: revenue $2.63B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 68/100 (x0.25 = 17.0); sentiment 53/100 (x0.25 = 13.3); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; shrinking revenue; buy consensus (2.47) from 11 analysts; 13.6% of float short; rich CSP yield (52% ann.); wide bid/ask (illiquid); negative 1y trend (-43%); lagging XLY by -20pp (3mo). Sector thesis: lagging Consumer Cyclical by 20pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "PRKS",
       "company": "United Parks & Resorts Inc.",
-      "score": 52.8,
+      "score": 52.0,
       "action": "Hold",
       "quality_grade": "C",
       "analyst_upside_%": 42.1,
@@ -3735,7 +3963,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (18%)"
+          "text": "high short interest (23%)"
         },
         {
           "level": "info",
@@ -3776,7 +4004,7 @@
         "fundamental": 62.0,
         "options": 48.0,
         "momentum": 36.0,
-        "sentiment": 64.0
+        "sentiment": 60.8
       },
       "weights": {
         "technical": 0.35,
@@ -3821,7 +4049,7 @@
           "sitting 12% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2027-01-15 $35 call ~$0.40 (21% ann.)",
+      "covered_call": "Sell 2027-01-15 $35 call ~$0.40 (22% ann.)",
       "cash_secured_put": null,
       "confidence": "Low",
       "criteria_passed": [
@@ -3851,232 +4079,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "PRKS scored 52.8/100. Setup: revenue $1.64B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 62/100 (x0.25 = 15.5); sentiment 64/100 (x0.25 = 16.0); options 48/100 (x0.10 = 4.8); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high gross margin (46%); +42% to the $45.30 mean target; buy consensus (2.33) from 10 analysts; wide bid/ask (illiquid); liquid open interest; negative 1y trend (-9%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Cyclical by 10pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "GLOB",
-      "company": "Globant S.A.",
-      "score": 52.6,
-      "action": "Hold",
-      "quality_grade": "D",
-      "analyst_upside_%": 29.7,
-      "expected_gain_%": 11.7,
-      "hist_win_rate": 0.571,
-      "hist_avg_return_%": -1.7,
-      "hist_trades": 7,
-      "risk_flags": [
-        {
-          "level": "warn",
-          "text": "high short interest (19%)"
-        },
-        {
-          "level": "info",
-          "text": "small cap (thinner liquidity)"
-        },
-        {
-          "level": "good",
-          "text": "golden-cross regime"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": 21.6,
-        "vs_sector": 32.4,
-        "sector": "Technology",
-        "sector_etf": "XLK"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": 7.9,
-        "confirms": false
-      },
-      "position": {
-        "shares": 82,
-        "value": 3353.8,
-        "risk_$": 247.64,
-        "basis": "1.0% of $25,000 at $3.02/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 48.0,
-        "fundamental": 48.0,
-        "options": 62.0,
-        "momentum": 54.0,
-        "sentiment": 59.8
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 40.9,
-      "stop_loss": 37.88,
-      "target1": 44.92,
-      "target2": 53.04762,
-      "risk_reward": 4.02,
-      "exit_plan": {
-        "entry": 40.9,
-        "target": 47.26,
-        "stop": 37.08,
-        "horizon_days": 10,
-        "target_pct": 15.55,
-        "stop_pct": -9.33,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $45 call ~$0.53 (21% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $40 put ~$1.30 (54% ann.)",
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback"
-      ],
-      "criteria_failed": [
-        "oversold_rsi",
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 40.9,
-        "day_%": 1.4,
-        "week_%": 4.5,
-        "month_%": -18.5,
-        "rsi": 42.6,
-        "above_ema200": false,
-        "revenue_$B": 2.45,
-        "target": 53.04762,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback"
-        ],
-        "failed": [
-          "oversold_rsi",
-          "above_ema200"
-        ]
-      },
-      "reasoning": "GLOB scored 52.6/100. Setup: revenue $2.45B. Contributions \u2014 technical 48/100 (x0.35 = 16.8); fundamental 48/100 (x0.25 = 12.0); sentiment 60/100 (x0.25 = 14.9); options 62/100 (x0.10 = 6.2); momentum 54/100 (x0.05 = 2.7). Key drivers: below EMA200; 50/200 golden cross; shrinking revenue; rich PEG (24.74); buy consensus (2.30) from 21 analysts; +30% to the $53.05 mean target; rich CSP yield (54% ann.); wide bid/ask (illiquid); negative 1y trend (-39%); positive 6m trend. Backtest: this setup fired 7x historically, bounced 57% of the time (avg -1.7% over the hold). Sector thesis: outperforming Technology by 32pp \u2014 a relative leader in its group. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "LEN",
-      "company": "Lennar Corporation",
-      "score": 52.5,
-      "action": "Hold",
-      "quality_grade": "D",
-      "analyst_upside_%": 0.2,
-      "expected_gain_%": 0.1,
-      "hist_win_rate": 1.0,
-      "hist_avg_return_%": 4.65,
-      "hist_trades": 1,
-      "risk_flags": [
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        },
-        {
-          "level": "warn",
-          "text": "R:R 0.02 below 1.5 floor"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -18.4,
-        "vs_sector": -30.0,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -17.5,
-        "confirms": false
-      },
-      "position": {
-        "shares": 58,
-        "value": 3663.28,
-        "risk_$": 249.98,
-        "basis": "1.0% of $25,000 at $4.31/share stop distance"
-      },
-      "rr_pass": false,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 62.0,
-        "fundamental": 48.0,
-        "options": 42.0,
-        "momentum": 24.0,
-        "sentiment": 53.4
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 63.16,
-      "stop_loss": 58.85,
-      "target1": 68.91,
-      "target2": 63.26667,
-      "risk_reward": 0.02,
-      "exit_plan": {
-        "entry": 63.16,
-        "target": 72.25,
-        "stop": 57.71,
-        "horizon_days": 10,
-        "target_pct": 14.39,
-        "stop_pct": -8.63,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2026-12-24 $64 call ~$0.03 (14% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $63 put ~$0.03 (14% ann.)",
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 63.16,
-        "day_%": -0.3,
-        "week_%": -4.4,
-        "month_%": -27.2,
-        "rsi": 24.9,
-        "above_ema200": false,
-        "revenue_$B": 30.25,
-        "target": 63.26667,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "LEN scored 52.5/100. Setup: revenue $30.25B. Contributions \u2014 technical 62/100 (x0.35 = 21.7); fundamental 48/100 (x0.25 = 12.0); sentiment 53/100 (x0.25 = 13.3); options 42/100 (x0.10 = 4.2); momentum 24/100 (x0.05 = 1.2). Key drivers: deeply oversold (RSI 25); below EMA200; shrinking revenue; rich PEG (55.56); insiders net buyers (5,728,419 bought vs 0 sold) across 3 open-market transactions; 0.2% of float short; wide bid/ask (illiquid); negative 1y trend (-38%); lagging SPY by -18pp (3mo). Sector thesis: lagging Consumer Cyclical by 30pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "PRKS scored 52.0/100. Setup: revenue $1.64B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 62/100 (x0.25 = 15.5); sentiment 61/100 (x0.25 = 15.2); options 48/100 (x0.10 = 4.8); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; high gross margin (46%); +42% to the $45.30 mean target; 22.5% of float short; wide bid/ask (illiquid); liquid open interest; negative 1y trend (-9%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Cyclical by 10pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "AAP",
       "company": "Advance Auto Parts Inc.",
-      "score": 48.7,
+      "score": 49.7,
       "action": "Hold",
       "quality_grade": "F",
       "analyst_upside_%": 33.2,
@@ -4126,7 +4134,7 @@
       "subscores": {
         "technical": 54.0,
         "fundamental": 40.0,
-        "options": 52.0,
+        "options": 62.0,
         "momentum": 36.0,
         "sentiment": 51.3
       },
@@ -4173,8 +4181,8 @@
           "sitting 3% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2026-12-24 $37 call ~$0.03 (25% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $36 put ~$0.03 (25% ann.)",
+      "covered_call": "Sell 2026-12-31 $37 call ~$0.60 (100% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $36 put ~$0.50 (84% ann.)",
       "confidence": "Medium",
       "criteria_passed": [
         "revenue_over_1b",
@@ -4203,12 +4211,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "AAP scored 48.7/100. Setup: revenue $8.60B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 40/100 (x0.25 = 10.0); sentiment 51/100 (x0.25 = 12.8); options 52/100 (x0.10 = 5.2); momentum 36/100 (x0.05 = 1.8). Key drivers: oversold (RSI 33); below EMA200; negative free cash flow; high gross margin (45%); 25.3% of float short; +33% to the $48.43 mean target; solid CSP yield (25% ann.); wide bid/ask (illiquid); negative 1y trend (-6%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +2.2% over the hold). Sector thesis: lagging Consumer Cyclical by 14pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "AAP scored 49.7/100. Setup: revenue $8.60B. Contributions \u2014 technical 54/100 (x0.35 = 18.9); fundamental 40/100 (x0.25 = 10.0); sentiment 51/100 (x0.25 = 12.8); options 62/100 (x0.10 = 6.2); momentum 36/100 (x0.05 = 1.8). Key drivers: oversold (RSI 33); below EMA200; negative free cash flow; high gross margin (45%); 25.2% of float short; +33% to the $48.43 mean target; rich CSP yield (84% ann.); wide bid/ask (illiquid); negative 1y trend (-6%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Backtest: this setup fired 3x historically, bounced 67% of the time (avg +2.2% over the hold). Sector thesis: lagging Consumer Cyclical by 14pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "PZZA",
       "company": "Papa John's International, Inc.",
-      "score": 48.3,
+      "score": 48.1,
       "action": "Hold",
       "quality_grade": "D",
       "analyst_upside_%": 37.2,
@@ -4260,7 +4268,7 @@
         "fundamental": 49.0,
         "options": 62.0,
         "momentum": 30.0,
-        "sentiment": 54.5
+        "sentiment": 53.9
       },
       "weights": {
         "technical": 0.35,
@@ -4276,17 +4284,17 @@
       "risk_reward": 4.93,
       "exit_plan": {
         "entry": 16.86,
-        "target": 19.53,
-        "stop": 15.26,
+        "target": 19.54,
+        "stop": 15.25,
         "horizon_days": 10,
-        "target_pct": 15.86,
-        "stop_pct": -9.52,
+        "target_pct": 15.89,
+        "stop_pct": -9.53,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $18 call ~$0.62 (62% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $15 put ~$0.38 (41% ann.)",
+      "covered_call": "Sell 2027-01-15 $18 call ~$0.62 (64% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $15 put ~$0.38 (43% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -4315,12 +4323,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "PZZA scored 48.3/100. Setup: revenue $1.91B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 49/100 (x0.25 = 12.2); sentiment 54/100 (x0.25 = 13.6); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; high ROA (9%); +37% to the $23.12 mean target; 25.5% of float short; rich CSP yield (41% ann.); wide bid/ask (illiquid); negative 1y trend (-56%); lagging XLY by -22pp (3mo). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "PZZA scored 48.1/100. Setup: revenue $1.91B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 49/100 (x0.25 = 12.2); sentiment 54/100 (x0.25 = 13.5); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; positive free cash flow; high ROA (9%); +37% to the $23.12 mean target; 25.5% of float short; rich CSP yield (43% ann.); wide bid/ask (illiquid); negative 1y trend (-56%); lagging XLY by -22pp (3mo). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "HRL",
       "company": "Hormel Foods Corporation",
-      "score": 47.6,
+      "score": 47.4,
       "action": "Hold",
       "quality_grade": "C",
       "analyst_upside_%": 13.1,
@@ -4364,7 +4372,7 @@
         "fundamental": 58.0,
         "options": 62.0,
         "momentum": 36.0,
-        "sentiment": 41.7
+        "sentiment": 40.8
       },
       "weights": {
         "technical": 0.35,
@@ -4409,8 +4417,8 @@
           "sitting 7% of the way up the range"
         ]
       },
-      "covered_call": "Sell 2026-12-24 $19 call ~$0.03 (49% ann.)",
-      "cash_secured_put": "Sell 2026-12-24 $18 put ~$0.03 (49% ann.)",
+      "covered_call": "Sell 2026-12-31 $19 call ~$0.12 (41% ann.)",
+      "cash_secured_put": "Sell 2026-12-31 $18 put ~$0.12 (41% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -4439,120 +4447,12 @@
           "above_ema200"
         ]
       },
-      "reasoning": "HRL scored 47.6/100. Setup: revenue $12.06B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 58/100 (x0.25 = 14.5); sentiment 42/100 (x0.25 = 10.4); options 62/100 (x0.10 = 6.2); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; shrinking revenue; ratings cut: 2.50 \u2192 3.00 over the last quarter; 10 recent headlines lean positive (8 positive / 0 negative words); rich CSP yield (49% ann.); wide bid/ask (illiquid); negative 1y trend (-18%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Defensive by 14pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
-    },
-    {
-      "ticker": "KBH",
-      "company": "KB Home",
-      "score": 46.8,
-      "action": "Hold",
-      "quality_grade": "C",
-      "analyst_upside_%": 10.3,
-      "expected_gain_%": 4.1,
-      "hist_win_rate": 0,
-      "hist_avg_return_%": 0,
-      "hist_trades": 0,
-      "risk_flags": [
-        {
-          "level": "warn",
-          "text": "high short interest (23%)"
-        },
-        {
-          "level": "info",
-          "text": "near 52-week low (support test)"
-        }
-      ],
-      "rel_strength": {
-        "vs_spy": -10.0,
-        "vs_sector": -21.6,
-        "sector": "Consumer Cyclical",
-        "sector_etf": "XLY"
-      },
-      "mtf": {
-        "weekly_trend": "down",
-        "weekly_return_%": -10.5,
-        "confirms": false
-      },
-      "position": {
-        "shares": 100,
-        "value": 3990.0,
-        "risk_$": 249.0,
-        "basis": "1.0% of $25,000 at $2.49/share stop distance"
-      },
-      "rr_pass": true,
-      "csp_signal": {
-        "active": false,
-        "strength": null,
-        "suggested_strike": null,
-        "idea": null,
-        "reason": "no meaningful dip today"
-      },
-      "subscores": {
-        "technical": 42.0,
-        "fundamental": 58.0,
-        "options": 70.0,
-        "momentum": 30.0,
-        "sentiment": 36.3
-      },
-      "weights": {
-        "technical": 0.35,
-        "fundamental": 0.25,
-        "options": 0.1,
-        "momentum": 0.05,
-        "sentiment": 0.25
-      },
-      "entry": 39.9,
-      "stop_loss": 37.41,
-      "target1": 43.22,
-      "target2": 44.0,
-      "risk_reward": 1.65,
-      "exit_plan": {
-        "entry": 39.9,
-        "target": 45.16,
-        "stop": 36.75,
-        "horizon_days": 10,
-        "target_pct": 13.17,
-        "stop_pct": -7.9,
-        "trail_arms_at_pct": 8.0,
-        "trail_giveback_pct": 5.0
-      },
-      "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $40 call ~$1.50 (62% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $39 put ~$1.00 (43% ann.)",
-      "confidence": "Low",
-      "criteria_passed": [
-        "revenue_over_1b",
-        "pullback",
-        "oversold_rsi"
-      ],
-      "criteria_failed": [
-        "above_ema200"
-      ],
-      "metrics": {
-        "price": 39.9,
-        "day_%": 0.8,
-        "week_%": -1.7,
-        "month_%": -20.1,
-        "rsi": 36.7,
-        "above_ema200": false,
-        "revenue_$B": 5.03,
-        "target": 44.0,
-        "profile": "opportunity",
-        "passed": [
-          "revenue_over_1b",
-          "pullback",
-          "oversold_rsi"
-        ],
-        "failed": [
-          "above_ema200"
-        ]
-      },
-      "reasoning": "KBH scored 46.8/100. Setup: revenue $5.03B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 58/100 (x0.25 = 14.5); sentiment 36/100 (x0.25 = 9.1); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; shrinking revenue; attractive PEG (1.31); ratings cut: 2.87 \u2192 3.11 over the last quarter; 22.6% of float short; rich CSP yield (43% ann.); negative 1y trend (-28%); lagging XLY by -22pp (3mo). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "HRL scored 47.4/100. Setup: revenue $12.06B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 58/100 (x0.25 = 14.5); sentiment 41/100 (x0.25 = 10.2); options 62/100 (x0.10 = 6.2); momentum 36/100 (x0.05 = 1.8). Key drivers: below EMA200; positive free cash flow; shrinking revenue; ratings cut: 2.50 \u2192 3.00 over the last quarter; 10 recent headlines lean positive (9 positive / 0 negative words); rich CSP yield (41% ann.); wide bid/ask (illiquid); negative 1y trend (-18%); weekly trend contradicts (higher-timeframe downtrend \u2014 false-bounce risk). Sector thesis: lagging Consumer Defensive by 14pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "CCS",
       "company": "Century Communities, Inc.",
-      "score": 46.5,
+      "score": 46.8,
       "action": "Hold",
       "quality_grade": "F",
       "analyst_upside_%": 66.5,
@@ -4563,7 +4463,7 @@
       "risk_flags": [
         {
           "level": "warn",
-          "text": "high short interest (11%)"
+          "text": "high short interest (12%)"
         },
         {
           "level": "info",
@@ -4606,9 +4506,9 @@
       "subscores": {
         "technical": 42.0,
         "fundamental": 40.0,
-        "options": 52.0,
+        "options": 62.0,
         "momentum": 30.0,
-        "sentiment": 60.2
+        "sentiment": 57.6
       },
       "weights": {
         "technical": 0.35,
@@ -4633,8 +4533,8 @@
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $45 call ~$1.25 (48% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $40 put ~$0.70 (29% ann.)",
+      "covered_call": "Sell 2027-01-15 $45 call ~$1.25 (50% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $40 put ~$0.70 (30% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -4663,12 +4563,120 @@
           "above_ema200"
         ]
       },
-      "reasoning": "CCS scored 46.5/100. Setup: revenue $3.81B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 40/100 (x0.25 = 10.0); sentiment 60/100 (x0.25 = 15.1); options 52/100 (x0.10 = 5.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; negative free cash flow; shrinking revenue; +66% to the $72.00 mean target; 11.4% of float short; solid CSP yield (29% ann.); wide bid/ask (illiquid); negative 1y trend (-24%); sharp recent pullback (bounce setup). Sector thesis: lagging Real Estate by 38pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "CCS scored 46.8/100. Setup: revenue $3.81B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 40/100 (x0.25 = 10.0); sentiment 58/100 (x0.25 = 14.4); options 62/100 (x0.10 = 6.2); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; negative free cash flow; shrinking revenue; +66% to the $72.00 mean target; 12.4% of float short; rich CSP yield (30% ann.); wide bid/ask (illiquid); negative 1y trend (-24%); sharp recent pullback (bounce setup). Sector thesis: lagging Real Estate by 38pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+    },
+    {
+      "ticker": "KBH",
+      "company": "KB Home",
+      "score": 45.3,
+      "action": "Hold",
+      "quality_grade": "D",
+      "analyst_upside_%": 9.6,
+      "expected_gain_%": 3.8,
+      "hist_win_rate": 0,
+      "hist_avg_return_%": 0,
+      "hist_trades": 0,
+      "risk_flags": [
+        {
+          "level": "warn",
+          "text": "high short interest (20%)"
+        },
+        {
+          "level": "info",
+          "text": "near 52-week low (support test)"
+        }
+      ],
+      "rel_strength": {
+        "vs_spy": -10.0,
+        "vs_sector": -21.6,
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY"
+      },
+      "mtf": {
+        "weekly_trend": "down",
+        "weekly_return_%": -10.5,
+        "confirms": false
+      },
+      "position": {
+        "shares": 100,
+        "value": 3990.0,
+        "risk_$": 249.0,
+        "basis": "1.0% of $25,000 at $2.49/share stop distance"
+      },
+      "rr_pass": true,
+      "csp_signal": {
+        "active": false,
+        "strength": null,
+        "suggested_strike": null,
+        "idea": null,
+        "reason": "no meaningful dip today"
+      },
+      "subscores": {
+        "technical": 42.0,
+        "fundamental": 52.0,
+        "options": 70.0,
+        "momentum": 30.0,
+        "sentiment": 36.5
+      },
+      "weights": {
+        "technical": 0.35,
+        "fundamental": 0.25,
+        "options": 0.1,
+        "momentum": 0.05,
+        "sentiment": 0.25
+      },
+      "entry": 39.9,
+      "stop_loss": 37.41,
+      "target1": 43.22,
+      "target2": 43.71429,
+      "risk_reward": 1.53,
+      "exit_plan": {
+        "entry": 39.9,
+        "target": 45.16,
+        "stop": 36.75,
+        "horizon_days": 10,
+        "target_pct": 13.17,
+        "stop_pct": -7.9,
+        "trail_arms_at_pct": 8.0,
+        "trail_giveback_pct": 5.0
+      },
+      "entry_timing": null,
+      "covered_call": "Sell 2027-01-15 $40 call ~$1.50 (65% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $39 put ~$1.00 (45% ann.)",
+      "confidence": "Low",
+      "criteria_passed": [
+        "revenue_over_1b",
+        "pullback",
+        "oversold_rsi"
+      ],
+      "criteria_failed": [
+        "above_ema200"
+      ],
+      "metrics": {
+        "price": 39.9,
+        "day_%": 0.8,
+        "week_%": -1.7,
+        "month_%": -20.1,
+        "rsi": 36.7,
+        "above_ema200": false,
+        "revenue_$B": 5.03,
+        "target": 43.71429,
+        "profile": "opportunity",
+        "passed": [
+          "revenue_over_1b",
+          "pullback",
+          "oversold_rsi"
+        ],
+        "failed": [
+          "above_ema200"
+        ]
+      },
+      "reasoning": "KBH scored 45.3/100. Setup: revenue $5.03B. Contributions \u2014 technical 42/100 (x0.35 = 14.7); fundamental 52/100 (x0.25 = 13.0); sentiment 36/100 (x0.25 = 9.1); options 70/100 (x0.10 = 7.0); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; shrinking revenue; low leverage; ratings cut: 2.87 \u2192 3.11 over the last quarter; insiders net sellers (388,372 sold vs 0 bought) \u2014 weak evidence, selling has many innocent reasons across 8 open-market transactions; rich CSP yield (45% ann.); negative 1y trend (-28%); lagging XLY by -22pp (3mo). Sector thesis: lagging Consumer Cyclical by 22pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     },
     {
       "ticker": "WHR",
       "company": "Whirlpool Corporation",
-      "score": 40.4,
+      "score": 41.7,
       "action": "Reduce",
       "quality_grade": "F",
       "analyst_upside_%": 63.8,
@@ -4720,7 +4728,7 @@
         "fundamental": 22.0,
         "options": 68.0,
         "momentum": 30.0,
-        "sentiment": 40.5
+        "sentiment": 45.8
       },
       "weights": {
         "technical": 0.35,
@@ -4736,17 +4744,17 @@
       "risk_reward": 6.52,
       "exit_plan": {
         "entry": 21.15,
-        "target": 25.52,
+        "target": 25.51,
         "stop": 18.53,
         "horizon_days": 10,
-        "target_pct": 20.64,
+        "target_pct": 20.63,
         "stop_pct": -12.38,
         "trail_arms_at_pct": 8.0,
         "trail_giveback_pct": 5.0
       },
       "entry_timing": null,
-      "covered_call": "Sell 2027-01-15 $22 call ~$0.75 (59% ann.)",
-      "cash_secured_put": "Sell 2027-01-15 $20 put ~$0.62 (52% ann.)",
+      "covered_call": "Sell 2027-01-15 $22 call ~$0.75 (62% ann.)",
+      "cash_secured_put": "Sell 2027-01-15 $20 put ~$0.62 (54% ann.)",
       "confidence": "Low",
       "criteria_passed": [
         "revenue_over_1b",
@@ -4775,7 +4783,7 @@
           "above_ema200"
         ]
       },
-      "reasoning": "WHR scored 40.4/100. Setup: revenue $14.57B. Contributions \u2014 technical 47/100 (x0.35 = 16.4); fundamental 22/100 (x0.25 = 5.5); sentiment 40/100 (x0.25 = 10.1); options 68/100 (x0.10 = 6.8); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; MACD histogram turning up; negative free cash flow; unprofitable; 0.1% of float short; ratings cut: 3.31 \u2192 3.46 over the last quarter; rich CSP yield (52% ann.); wide bid/ask (illiquid); negative 1y trend (-70%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 0% of the time (avg -4.8% over the hold). Sector thesis: lagging Consumer Cyclical by 39pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
+      "reasoning": "WHR scored 41.7/100. Setup: revenue $14.57B. Contributions \u2014 technical 47/100 (x0.35 = 16.4); fundamental 22/100 (x0.25 = 5.5); sentiment 46/100 (x0.25 = 11.4); options 68/100 (x0.10 = 6.8); momentum 30/100 (x0.05 = 1.5). Key drivers: below EMA200; MACD histogram turning up; negative free cash flow; unprofitable; 0.0% of float short; ratings cut: 3.31 \u2192 3.46 over the last quarter; rich CSP yield (54% ann.); wide bid/ask (illiquid); negative 1y trend (-70%); sharp recent pullback (bounce setup). Backtest: this setup fired 3x historically, bounced 0% of the time (avg -4.8% over the hold). Sector thesis: lagging Consumer Cyclical by 39pp \u2014 the weakness is stock-specific, not just the group; check for company news before assuming a sector bounce fixes it. Multi-timeframe: the weekly trend is still down, so the daily bounce is counter-trend (be selective)."
     }
   ]
 }
