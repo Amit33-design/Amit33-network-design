@@ -5,19 +5,19 @@
     "benchmark": "SPY"
   },
   "start": "2026-06-30",
-  "end": "2026-12-24",
-  "trading_days": 125,
-  "days_invested": 124,
-  "trades": 731,
-  "distinct_names": 118,
+  "end": "2026-12-28",
+  "trading_days": 126,
+  "days_invested": 125,
+  "trades": 736,
+  "distinct_names": 119,
   "skipped_entries": 9,
-  "strategy_return_%": -13.72,
-  "benchmark_return_%": 0.47,
-  "alpha_%": -14.19,
+  "strategy_return_%": -14.61,
+  "benchmark_return_%": 0.25,
+  "alpha_%": -14.86,
   "max_drawdown_%": -35.44,
   "benchmark_max_drawdown_%": -11.62,
-  "trade_win_rate": 0.408,
-  "avg_trade_%": -2.52,
+  "trade_win_rate": 0.398,
+  "avg_trade_%": -2.59,
   "best_trade": {
     "ticker": "SNDK",
     "entry_date": "2026-08-03",
@@ -779,15 +779,21 @@
     },
     {
       "date": "2026-12-24",
-      "strategy": 0.86284,
+      "strategy": 0.8643,
       "benchmark": 1.00471,
+      "positions": 61
+    },
+    {
+      "date": "2026-12-28",
+      "strategy": 0.85389,
+      "benchmark": 1.00247,
       "positions": 61
     }
   ],
   "sweep": {
     "split_date": "2026-10-10",
     "train_days": 76,
-    "test_days": 76,
+    "test_days": 77,
     "grid": [
       {
         "top_n": 5,
@@ -853,18 +859,18 @@
     "out_of_sample": {
       "top_n": 5,
       "hold_days": 20,
-      "alpha_%": -19.98,
-      "strategy_return_%": -24.6,
-      "benchmark_return_%": -4.61,
-      "trades": 352
+      "alpha_%": -20.33,
+      "strategy_return_%": -25.16,
+      "benchmark_return_%": -4.83,
+      "trades": 357
     },
     "shipped_defaults_out_of_sample": {
       "top_n": 5,
       "hold_days": 10,
-      "alpha_%": -25.94,
-      "trades": 352
+      "alpha_%": -26.44,
+      "trades": 357
     },
     "held_up": false
   },
-  "generated": "2026-12-27T18:56:29+00:00"
+  "generated": "2026-12-28T23:52:08+00:00"
 }
